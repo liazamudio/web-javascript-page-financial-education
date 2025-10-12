@@ -1,0 +1,13 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos de caché y compilados
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de datos
+.DS_Store
+
+# Personalizar todo lo que sea necesario.
