@@ -45,3 +45,5 @@ Repositorio: `projectJS` (owner: aizamudio)
 ---
 
 Archivo generado automáticamente: README básico para la carpeta del proyecto.
+
+Revisar el proyecto subido a GitHub, comparar y dejar el que tenga menos fallas.
