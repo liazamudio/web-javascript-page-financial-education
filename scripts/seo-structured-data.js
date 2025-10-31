@@ -78,7 +78,7 @@ const courseSchema = {
     "@type": "Organization",
     "name": "Bursatech"
   },
-  "url": "https://bursatech.com/30000-anafun.html",
+  "url": "https://bursatech.com/analisis-fundamental.html",
   "courseCode": "AF-2024",
   "educationalCredentialAwarded": "Certificado en Análisis Fundamental",
   "hasCourseInstance": {
@@ -135,17 +135,17 @@ const educationalProgramSchema = {
       {
         "@type": "Course",
         "name": "Conceptos Básicos de Finanzas",
-        "url": "https://bursatech.com/10000-concepbas.html"
+        "url": "https://bursatech.com/conceptos-basicos.html"
       },
       {
         "@type": "Course", 
         "name": "Análisis Técnico",
-        "url": "https://bursatech.com/20000-anatec.html"
+        "url": "https://bursatech.com/analisis-tecnico.html"
       },
       {
         "@type": "Course",
         "name": "Análisis Fundamental",
-        "url": "https://bursatech.com/30000-anafun.html"
+        "url": "https://bursatech.com/analisis-fundamental.html"
       },
       {
         "@type": "Course",
@@ -242,13 +242,13 @@ const breadcrumbSchema = {
       "@type": "ListItem", 
       "position": 2,
       "name": "Análisis Fundamental",
-      "item": "https://bursatech.com/30000-anafun.html"
+      "item": "https://bursatech.com/analisis-fundamental.html"
     },
     {
       "@type": "ListItem",
       "position": 3, 
       "name": "Estados Financieros",
-      "item": "https://bursatech.com/30102-edofin.html"
+      "item": "https://bursatech.com/estados-financieros.html"
     }
   ]
 };

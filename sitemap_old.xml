@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- Página principal -->
+  <url>
+    <loc>https://bursatech.com/</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Página de inicio -->
+  <url>
+    <loc>https://bursatech.com/index.html</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Blog -->
+  <url>
+    <loc>https://bursatech.com/00000-blog.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Conceptos básicos -->
+  <url>
+    <loc>https://bursatech.com/10000-concepbas.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Análisis técnico -->
+  <url>
+    <loc>https://bursatech.com/20000-anatec.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Análisis fundamental -->
+  <url>
+    <loc>https://bursatech.com/30000-anafun.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Conceptos básicos de análisis fundamental -->
+  <url>
+    <loc>https://bursatech.com/30100-conbas.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Definición -->
+  <url>
+    <loc>https://bursatech.com/30101-definicion.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Estados financieros -->
+  <url>
+    <loc>https://bursatech.com/30102-edofin.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Razones financieras -->
+  <url>
+    <loc>https://bursatech.com/30103-razfin.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Análisis básico -->
+  <url>
+    <loc>https://bursatech.com/30104-anabas.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Análisis multi-empresarial -->
+  <url>
+    <loc>https://bursatech.com/30200-anamuem.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Análisis individual -->
+  <url>
+    <loc>https://bursatech.com/30201-anaind.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Comparación de empresas -->
+  <url>
+    <loc>https://bursatech.com/30202-compemp.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Múltiplos -->
+  <url>
+    <loc>https://bursatech.com/30203-multiplos.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Valuación empresarial -->
+  <url>
+    <loc>https://bursatech.com/30204-valuaciov.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Valuación de empresas -->
+  <url>
+    <loc>https://bursatech.com/30300-valemp.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Métodos de valuación -->
+  <url>
+    <loc>https://bursatech.com/30301-metval.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Valuación relativa -->
+  <url>
+    <loc>https://bursatech.com/30302-valrel.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Tasa de descuento -->
+  <url>
+    <loc>https://bursatech.com/30303-taxdesc.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Flujos de descuento -->
+  <url>
+    <loc>https://bursatech.com/30304-fludesc.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Estados básicos de análisis fundamental -->
+  <url>
+    <loc>https://bursatech.com/30401-ebasAF.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Estado de análisis multiempresarial -->
+  <url>
+    <loc>https://bursatech.com/30402-eaname.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Evaluación de empresas -->
+  <url>
+    <loc>https://bursatech.com/30403-evalemp.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Contacto -->
+  <url>
+    <loc>https://bursatech.com/400000-contacto.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Guía de programación JavaScript -->
+  <url>
+    <loc>https://bursatech.com/guiaProgJS/ejemplos.html</loc>
+    <lastmod>2024-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
