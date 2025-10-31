@@ -1,0 +1,221 @@
+# .htaccess para Bursatech - Optimizaciones SEO y Performance
+# Configuraciones para Apache Web Server
+
+# ==========================================
+# SEGURIDAD
+# ==========================================
+
+# Deshabilitar listado de directorios
+Options -Indexes
+
+# Bloquear acceso a archivos sensibles
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh|inc|bak)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Proteger wp-config.php si se usa WordPress
+<Files wp-config.php>
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Headers de seguridad
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+    Header always set X-Frame-Options SAMEORIGIN
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    
+    # HSTS para HTTPS (descomentar si usas SSL)
+    # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    
+    # CSP básico (personalizar según necesidades)
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; font-src 'self' https://cdn.jsdelivr.net; connect-src 'self' https://www.google-analytics.com;"
+</IfModule>
+
+# ==========================================
+# SEO Y REDIRECTS
+# ==========================================
+
+# Redirigir WWW a no-WWW (ajustar según preferencia)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Forzar HTTPS (descomentar si usas SSL)
+    # RewriteCond %{HTTPS} off
+    # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+    
+    # Redirigir www a no-www
+    RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+    RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+    
+    # Remover trailing slash de URLs (excepto directorios)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{THE_REQUEST} /+[^\s]*\?\s [OR]
+    RewriteCond %{THE_REQUEST} /+[^\s]*/$
+    RewriteRule ^(.*)/?$ /$1 [R=301,L]
+    
+    # Redirigir extensiones .html para URLs limpias
+    RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+([^.]+)\.html[\s?] [NC]
+    RewriteRule ^ /%1 [R=301,L]
+    
+    # Reescribir URLs limpias a archivos .html
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^([^.]+)$ $1.html [L]
+</IfModule>
+
+# ==========================================
+# COMPRESIÓN GZIP
+# ==========================================
+
+<IfModule mod_deflate.c>
+    # Comprimir archivos de texto
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/xml
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE text/javascript
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/x-javascript
+    AddOutputFilterByType DEFLATE application/json
+    AddOutputFilterByType DEFLATE application/ld+json
+    AddOutputFilterByType DEFLATE image/svg+xml
+    
+    # No comprimir estos tipos de archivo
+    SetEnvIfNoCase Request_URI \
+        \.(?:gif|jpe?g|png|zip|gz|pdf)$ no-gzip dont-vary
+</IfModule>
+
+# ==========================================
+# CACHE Y EXPIRES HEADERS
+# ==========================================
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    
+    # Imágenes - 1 año
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    
+    # CSS y JavaScript - 1 mes
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/javascript "access plus 1 month"
+    
+    # Fuentes - 1 año
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType font/otf "access plus 1 year"
+    ExpiresByType application/font-woff "access plus 1 year"
+    
+    # HTML - 1 día
+    ExpiresByType text/html "access plus 1 day"
+    
+    # XML y JSON - 1 día
+    ExpiresByType application/xml "access plus 1 day"
+    ExpiresByType text/xml "access plus 1 day"
+    ExpiresByType application/json "access plus 1 day"
+    
+    # Manifest - 1 semana
+    ExpiresByType application/manifest+json "access plus 1 week"
+    
+    # Archivos generales - 1 mes
+    ExpiresDefault "access plus 1 month"
+</IfModule>
+
+# Headers de cache alternativos
+<IfModule mod_headers.c>
+    # Cache para recursos estáticos
+    <FilesMatch "\.(css|js|png|jpg|jpeg|gif|webp|svg|woff|woff2|ttf|otf)$">
+        Header set Cache-Control "max-age=31536000, public, immutable"
+    </FilesMatch>
+    
+    # Cache para HTML
+    <FilesMatch "\.(html|htm)$">
+        Header set Cache-Control "max-age=86400, public, must-revalidate"
+    </FilesMatch>
+    
+    # No cache para archivos dinámicos
+    <FilesMatch "\.(php|cgi|pl)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+        Header set Pragma "no-cache"
+        Header set Expires 0
+    </FilesMatch>
+</IfModule>
+
+# ==========================================
+# OPTIMIZACIONES ADICIONALES
+# ==========================================
+
+# ETags
+<IfModule mod_headers.c>
+    Header unset ETag
+</IfModule>
+FileETag None
+
+# Seguimiento de referrers
+<IfModule mod_headers.c>
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Prefetch DNS
+<IfModule mod_headers.c>
+    <LocationMatch "^/$">
+        Header add Link "</styles/variables.css>; rel=preload; as=style"
+        Header add Link "</scripts/performance.js>; rel=preload; as=script"
+        Header add Link "//cdn.jsdelivr.net; rel=dns-prefetch"
+    </LocationMatch>
+</IfModule>
+
+# ==========================================
+# PÁGINAS DE ERROR PERSONALIZADAS
+# ==========================================
+
+ErrorDocument 404 /404.html
+ErrorDocument 403 /403.html
+ErrorDocument 500 /500.html
+
+# ==========================================
+# COMPRESIÓN BROTLI (si está disponible)
+# ==========================================
+
+<IfModule mod_brotli.c>
+    BrotliCompressionQuality 6
+    BrotliFilterNote Input instream
+    BrotliFilterNote Output outstream
+    BrotliFilterNote Ratio ratio
+    
+    LogFormat '"%r" %{outstream}n/%{instream}n (%{ratio}n%%)' brotli
+    
+    AddOutputFilterByType BROTLI_COMPRESS text/plain
+    AddOutputFilterByType BROTLI_COMPRESS text/html
+    AddOutputFilterByType BROTLI_COMPRESS text/css
+    AddOutputFilterByType BROTLI_COMPRESS text/javascript
+    AddOutputFilterByType BROTLI_COMPRESS application/javascript
+    AddOutputFilterByType BROTLI_COMPRESS application/json
+</IfModule>
+
+# ==========================================
+# MIME TYPES ADICIONALES
+# ==========================================
+
+<IfModule mod_mime.c>
+    AddType application/manifest+json .webmanifest
+    AddType application/x-web-app-manifest+json .webapp
+    AddType text/cache-manifest .appcache
+    AddType image/webp .webp
+    AddType font/woff .woff
+    AddType font/woff2 .woff2
+</IfModule>
