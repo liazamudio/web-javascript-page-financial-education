@@ -36,207 +36,691 @@
     <link rel="stylesheet" href="styles/course-page.css">
     <link rel="stylesheet" href="styles/calculator-tools.css">
 </head>
-  <body>
-      <!-- Esto es lo que se verá en el navegador web -->
-      <!-- Header con barra de navegación -->
-      <section class="fixed-header">
-        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-          <div class="container-fluid">
-            <a class="navbar-brand" href="#">
-              <img src="images/coltech-01.png" alt="Coltech"/>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav mx-auto">
-                <li class="nav-item">
-                      <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="00000-blog.html">Blog</a>
-                </li>
-                <li class="nav-item dropdown">
-                      <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                      <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                        Empezar a invertir
-                      </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                        <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                        <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                        <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">Acciones</a></li>
-                        <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">ETFs</a></li>
-                        <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                        <!-- <li><hr class="dropdown-divider"></li> -->
+
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+    
+    <!-- Header con navegación -->
+    <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Navegación principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html" aria-label="Bursatech - Inicio">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="index.html" role="menuitem">
+                                <i class="fas fa-home" aria-hidden="true"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="conceptos-basicos.html" role="menuitem">
+                                <i class="fas fa-book" aria-hidden="true"></i> Conceptos Básicos
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-tecnico.html" role="menuitem">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i> Análisis Técnico
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link active" href="analisis-fundamental.html" role="menuitem" aria-current="page">
+                                <i class="fas fa-calculator" aria-hidden="true"></i> Análisis Fundamental
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="calculadora-basica.html" role="menuitem">
+                                <i class="fas fa-tools" aria-hidden="true"></i> Herramientas
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="blog.html" role="menuitem">
+                                <i class="fas fa-blog" aria-hidden="true"></i> Blog
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="contacto.html" role="menuitem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i> Contacto
+                            </a>
+                        </li>
                     </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                      Análisis Técnico
-                    </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Introducción</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                      <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                      <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item dropdown">
-                      <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                        Análisis Fundamental
-                      </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                        <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                        <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                      </ul>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Ejemplos de interpretación
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                    <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                    <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="#">Contacto</a>
-                </li>
-              </ul>
-              <form class="d-flex">
-                <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                  <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                    <button class="btn btn-outline-success" type="submit">Buscar</button>
-                </form>
-              </form>
+                </div>
             </div>
-          </div>
         </nav>
-      </section>
+    </header>
 
-      <section>
-        <article>
-          <h1>Análisis Fundamental</h1>
-          <h2>Flujos descontadoso</h2>
-          <p>
-            Ahora que tenemos la tasa, casi tenemos los elementos suficientes para poder determinar el valor de una empresa dentro de un 
-            modelo de flujos descontados.
-          </p>
-          <p>Si entendemos que el valor presente de un proyecto se puede expresar con la siguiente fórmula:</p>
-          <!-- Elaborar e insertar gráfico con la formula -->
-          <p>
-            Nos quedamos con una complicación, ¿hasta qué año vamos a considerar los flujos de una empresa si consideramos que seguirá 
-            operando por más tiempo?
-          </p>
-          <p>
-            En este sentido, con base en uso de las matemáticas, podemos simplificar el valor de años lejanos a través de una perpetuidad. 
-            De tal forma, nos veremos en la necesidad de proyectar solo unos cuantos años, previo a que se normalicen los flujos, para 
-            asumir un comportamiento inercial hacia el futuro lejano.
-          </p>
-          <p>Comúnmente este ejercicio implica proyectar unos 5 o 10 años de flujo libre de efectivo a la firma (FCFF). Este flujo libre de 
-            efectivo a la firma considera todo el efectivo que se generará y servirá para el pago del servicio de la deuda, así como el 
-            costo implícito de los accionistas.</p>
-          <p>
-            Recordemos que determinar los flujos que una empresa logrará generar en el futuro pareciera un acto de adivinación. ¿Cómo saber 
-            cuánto va a vender esta empresa en 10 años, un año, mañana? Es complicado, ahora incorporemos costos, gastos, intereses, 
-            impuestos y políticas de dividendos.
-          </p>
-          <!-- Elaborar tabla de cálculo del FCFF-->
-          <p>
-            Ahora bien, si consideramos que estos son los flujos que proyectamos para la empresa LMN, el siguiente paso es calcular el 
-            valor de la perpetuidad (donde no consideraremos cambio en capital de trabajo por asumir que tiende a cero), con la siguiente 
-            fórmula:
-          </p>
-          <p>Valor perpetuidad = Flujo / (WAAC - g)</p>
-          <p>
-            Donde la ‘g‘ suele ser un valor pequeño, que representa el crecimiento constante, puede ir ligado al crecimiento poblacional, 
-            por ejemplo.
-          </p>
-          <!-- Elaborar minitabla de cálculo del WAAC -->
-          <p>Con estos valores el valor de la perpetuidad da: 164,724.</p>
-          <p>Ahora hay que traer estos flujos a valor presente, utilizando la WACC y nuestra primera fórmula.</p>
-          <!-- Elaborar tabla de periodos a descontar-->
-          <p>
-            Al valor presente de estos flujos (que van para accionistas y fondeadores) les restamos el valor actual de la deuda, para dejar 
-            el valor del capital o equity como remanente.
-          </p>
-          <p>Si dividimos este valor entre el número de acciones en circulación obtendremos el valor teórico de la acción.</p>
-          <!-- Elaborar tabla del precio teórico-->
-          <p>
-            Como verás, si cambias el valor de la WACC podrás obtener valores muy diferentes, es por eso que comúnmente se hacen tablas de 
-            sensibilidad donde se mueven tanto el valor de la WACC como la g (o crecimiento a perpetuidad), y nos dan una idea de los 
-            límites de dicha valuación.
-          </p>
-          <!-- Elaborra tabla final del capitulo-->
-          <p>Aquí puedes descargar un excel con más detalles sobre los ejemplos que se llevaron en estas 4 lecciones. </p>
-          <!-- descargar archivo de Excel y subirlo a la carpeta del proyecto. Planear en un futuro elaborar una página con los cálculos
-          de ese archivo-->
-        </article>
-
-        <article>
-          <h2>Conclusión</h2>
-          <p>
-            El análisis fundamental es una herramienta poderosa para entender el fondo de los que estamos comprando al invertir. Y en esta 
-            ocasión fuimos un paso más adelante para contextualizar estrategias de inversión sectoriales.
-          </p>
-          <p>
-            Una vez que aprendimos a utilizar los estados financieros y las razones financieras, vimos que existen parámetros muy específicos 
-            de determinadas industrias, con adaptaciones muy particulares.
-          </p>
-          <p>
-            En nuestro arsenal de herramientas para encontrar valor al momento de invertir, conocimos los múltiplos y su utilidad, ya que 
-            podemos identificar grandes empresas, pero el precio que estemos dispuestos a pagar será una variable importante en nuestro 
-            rendimiento.
-          </p>
-          <p>
-            Por último, logramos ligar la idea de riesgo y rendimiento en el contexto de la valuación, cual es la relación que existe entre 
-            estos dos para determinar el valor de un activo y tomar decisiones educadas al momento de invertir.
-          </p>
-        </article>
-      </section>
-
-      <!-- Pie de página-->
-      <footer>
-        <section class="pie-pagina">
-          <div class="container">
-            <div class="row">
-              <div class="col">
-                <h3>Contáctenos también por teléfono ¡lLamanos!</h3>
-                <p>55-xxxx-xxxx</p>
-              </div>
-              <div class="col">
-                <h3>Políticas de venta</h3>
-                <p>Políticas de venta</p>
-                <p>Aviso de privacidad</p>
-                <p>Términos y condiciones</p>
-                <p>Sobre nosotros</p>
-              </div>
-              <div class="col">
-                <h3>Servicios al cliente</h3>
-                <p>Política de devoluciones</p>
-                <p>Solicita tu factura</p>
-                <p>Facturación y formas de pago</p>
-                <p>PROFECO</p>
-              </div>
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        <!-- Breadcrumb -->
+        <nav aria-label="Navegación de ruta" class="breadcrumb-container">
+            <div class="container">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="analisis-fundamental.html">Análisis Fundamental</a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">Flujos Descontados</li>
+                </ol>
             </div>
-          </div>
+        </nav>
+
+        <!-- Hero section -->
+        <section class="course-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <div class="course-badge">
+                                <i class="fas fa-water"></i>
+                                Valuación de Empresas
+                            </div>
+                            <h1 class="hero-title">Flujos Descontados (DCF)</h1>
+                            <p class="hero-subtitle">
+                                Domina el método de valuación más utilizado por profesionales. Aprende a proyectar 
+                                flujos de efectivo, calcular tasas de descuento y determinar el valor intrínseco.
+                            </p>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <div class="stat-number">5</div>
+                                    <div class="stat-label">Pasos del DCF</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">60 min</div>
+                                    <div class="stat-label">Duración</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">⭐⭐⭐⭐</div>
+                                    <div class="stat-label">Nivel Avanzado</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Análisis de flujos de efectivo y valuación DCF" 
+                                 class="img-fluid rounded shadow-lg"
+                                 loading="eager">
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-      </footer>
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" 
-        integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-  </body>
+
+        <!-- Calculadora DCF -->
+        <section class="dcf-calculator">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fas fa-calculator text-primary"></i>
+                            Calculadora DCF Interactiva
+                        </h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="calculator-card dcf-tool">
+                            <h3><i class="fas fa-chart-area"></i> Valoración por Flujos Descontados</h3>
+                            <p>Calcula el valor presente de una empresa basado en sus flujos futuros</p>
+                            
+                            <div class="dcf-form">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="flujoInicial" class="form-label">Flujo de Efectivo Libre Año 1 ($)</label>
+                                        <input type="number" class="form-control" id="flujoInicial" placeholder="1,000,000" step="1000">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="tasaCrecimiento" class="form-label">Tasa de Crecimiento (%)</label>
+                                        <input type="number" class="form-control" id="tasaCrecimiento" placeholder="5" step="0.1">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="tasaDescuento" class="form-label">Tasa de Descuento (WACC) (%)</label>
+                                        <input type="number" class="form-control" id="tasaDescuento" placeholder="10" step="0.1">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="crecimientoTerminal" class="form-label">Crecimiento Terminal (%)</label>
+                                        <input type="number" class="form-control" id="crecimientoTerminal" placeholder="2.5" step="0.1">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="periodosProyeccion" class="form-label">Años de Proyección</label>
+                                        <select class="form-control" id="periodosProyeccion">
+                                            <option value="5">5 años</option>
+                                            <option value="10" selected>10 años</option>
+                                            <option value="15">15 años</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="accionesCirculacion" class="form-label">Acciones en Circulación</label>
+                                        <input type="number" class="form-control" id="accionesCirculacion" placeholder="100000000" step="1000000">
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="button" class="btn btn-primary btn-lg w-100" onclick="calcularDCF()">
+                                            <i class="fas fa-calculator"></i> Calcular Valor por Acción
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dcf-results" id="resultadosDCF" style="display: none;">
+                                <h4><i class="fas fa-chart-pie"></i> Resultados del DCF</h4>
+                                <div class="results-grid">
+                                    <div class="result-item">
+                                        <div class="result-label">Valor Presente de Flujos</div>
+                                        <div class="result-value" id="valorPresenteFlujos">$0</div>
+                                    </div>
+                                    <div class="result-item">
+                                        <div class="result-label">Valor Terminal</div>
+                                        <div class="result-value" id="valorTerminal">$0</div>
+                                    </div>
+                                    <div class="result-item">
+                                        <div class="result-label">Valor Total de la Empresa</div>
+                                        <div class="result-value highlighted" id="valorTotalEmpresa">$0</div>
+                                    </div>
+                                    <div class="result-item">
+                                        <div class="result-label">Valor por Acción</div>
+                                        <div class="result-value highlighted" id="valorPorAccion">$0</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="sensitivity-analysis" id="analisisSensibilidad">
+                                    <h5><i class="fas fa-chart-line"></i> Análisis de Sensibilidad</h5>
+                                    <div class="sensitivity-table">
+                                        <table class="table table-sm">
+                                            <thead>
+                                                <tr>
+                                                    <th>Escenario</th>
+                                                    <th>Tasa Descuento</th>
+                                                    <th>Valor por Acción</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="tablaSensibilidad">
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contenido del curso -->
+        <section class="course-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <!-- Módulo 1: Conceptos del DCF -->
+                        <div class="content-module">
+                            <div class="module-header">
+                                <div class="module-number">01</div>
+                                <div class="module-title">
+                                    <h2>¿Qué es el DCF?</h2>
+                                    <p>Fundamentos del método de flujos descontados</p>
+                                </div>
+                            </div>
+                            <div class="module-content">
+                                <p class="content-intro">
+                                    El Discounted Cash Flow (DCF) es un método de valuación que calcula el valor 
+                                    presente de los flujos de efectivo futuros que generará una empresa.
+                                </p>
+                                
+                                <div class="concept-grid">
+                                    <div class="concept-card">
+                                        <div class="concept-icon">
+                                            <i class="fas fa-coins"></i>
+                                        </div>
+                                        <h4>Flujo de Efectivo Libre</h4>
+                                        <p>Efectivo disponible después de inversiones en capital de trabajo y CAPEX</p>
+                                    </div>
+                                    <div class="concept-card">
+                                        <div class="concept-icon">
+                                            <i class="fas fa-percentage"></i>
+                                        </div>
+                                        <h4>Tasa de Descuento</h4>
+                                        <p>WACC - Costo promedio ponderado de capital</p>
+                                    </div>
+                                    <div class="concept-card">
+                                        <div class="concept-icon">
+                                            <i class="fas fa-infinity"></i>
+                                        </div>
+                                        <h4>Valor Terminal</h4>
+                                        <p>Valor de los flujos más allá del período de proyección</p>
+                                    </div>
+                                    <div class="concept-card">
+                                        <div class="concept-icon">
+                                            <i class="fas fa-present"></i>
+                                        </div>
+                                        <h4>Valor Presente</h4>
+                                        <p>Suma de todos los flujos descontados a valor actual</p>
+                                    </div>
+                                </div>
+
+                                <div class="formula-card">
+                                    <h4><i class="fas fa-equals"></i> Fórmula del DCF</h4>
+                                    <div class="formula">
+                                        <span class="formula-text">
+                                            DCF = Σ[FCF<sub>t</sub> / (1 + WACC)<sup>t</sup>] + [TV / (1 + WACC)<sup>n</sup>]
+                                        </span>
+                                    </div>
+                                    <div class="formula-legend">
+                                        <p><strong>Donde:</strong></p>
+                                        <ul>
+                                            <li>FCF<sub>t</sub> = Flujo de Efectivo Libre en el período t</li>
+                                            <li>WACC = Costo Promedio Ponderado de Capital</li>
+                                            <li>TV = Valor Terminal</li>
+                                            <li>n = Número de períodos de proyección</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Módulo 2: Pasos del DCF -->
+                        <div class="content-module">
+                            <div class="module-header">
+                                <div class="module-number">02</div>
+                                <div class="module-title">
+                                    <h2>Los 5 Pasos del DCF</h2>
+                                    <p>Metodología paso a paso</p>
+                                </div>
+                            </div>
+                            <div class="module-content">
+                                <div class="dcf-steps">
+                                    <div class="step-item">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h4>Proyectar Flujos de Efectivo Libre</h4>
+                                            <p>Estimar los FCF futuros basándose en:</p>
+                                            <ul>
+                                                <li>EBIT proyectado</li>
+                                                <li>Menos impuestos</li>
+                                                <li>Más depreciación</li>
+                                                <li>Menos CAPEX</li>
+                                                <li>Menos cambio en capital de trabajo</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h4>Calcular la Tasa de Descuento (WACC)</h4>
+                                            <p>Determinar el costo de capital:</p>
+                                            <ul>
+                                                <li>Costo de patrimonio (re)</li>
+                                                <li>Costo de deuda (rd)</li>
+                                                <li>Estructura de capital (E/V, D/V)</li>
+                                                <li>Tasa de impuestos</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h4>Calcular Valor Terminal</h4>
+                                            <p>Estimar valor después del período de proyección:</p>
+                                            <ul>
+                                                <li>Método de crecimiento perpetuo</li>
+                                                <li>Método de múltiplos de salida</li>
+                                                <li>Tasa de crecimiento terminal conservadora</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h4>Descontar Flujos a Valor Presente</h4>
+                                            <p>Aplicar la tasa de descuento:</p>
+                                            <ul>
+                                                <li>VPN de flujos explícitos</li>
+                                                <li>VPN del valor terminal</li>
+                                                <li>Suma total = Valor de empresa</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">5</div>
+                                        <div class="step-content">
+                                            <h4>Calcular Valor por Acción</h4>
+                                            <p>Obtener el valor de equity:</p>
+                                            <ul>
+                                                <li>Valor de empresa</li>
+                                                <li>Menos deuda neta</li>
+                                                <li>Dividir entre acciones en circulación</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Módulo 3: Consideraciones Importantes -->
+                        <div class="content-module">
+                            <div class="module-header">
+                                <div class="module-number">03</div>
+                                <div class="module-title">
+                                    <h2>Consideraciones Críticas</h2>
+                                    <p>Limitaciones y mejores prácticas</p>
+                                </div>
+                            </div>
+                            <div class="module-content">
+                                <div class="considerations-grid">
+                                    <div class="consideration-card warning">
+                                        <div class="consideration-icon">
+                                            <i class="fas fa-exclamation-triangle"></i>
+                                        </div>
+                                        <h4>Limitaciones del DCF</h4>
+                                        <ul>
+                                            <li>Sensible a supuestos</li>
+                                            <li>Dificultad para empresas en crecimiento</li>
+                                            <li>No considera volatilidad</li>
+                                            <li>Requiere proyecciones largas</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="consideration-card success">
+                                        <div class="consideration-icon">
+                                            <i class="fas fa-check-circle"></i>
+                                        </div>
+                                        <h4>Mejores Prácticas</h4>
+                                        <ul>
+                                            <li>Usar múltiples escenarios</li>
+                                            <li>Análisis de sensibilidad</li>
+                                            <li>Comparar con múltiplos</li>
+                                            <li>Revisar supuestos regularmente</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="consideration-card info">
+                                        <div class="consideration-icon">
+                                            <i class="fas fa-lightbulb"></i>
+                                        </div>
+                                        <h4>Cuándo Usar DCF</h4>
+                                        <ul>
+                                            <li>Empresas maduras con flujos estables</li>
+                                            <li>Cuando hay visibilidad del negocio</li>
+                                            <li>Para validar otras valuaciones</li>
+                                            <li>En decisiones de inversión importantes</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Navegación del curso -->
+                        <nav class="course-navigation" aria-label="Navegación del curso">
+                            <div class="nav-buttons">
+                                <a href="razones-financieras.html" class="btn btn-outline-primary btn-nav">
+                                    <i class="fas fa-arrow-left"></i>
+                                    Anterior: Razones Financieras
+                                </a>
+                                <a href="valuacion-relativa.html" class="btn btn-primary btn-nav">
+                                    Siguiente: Valuación Relativa
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </nav>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <div class="col-lg-4">
+                        <div class="course-sidebar">
+                            <!-- Progreso del curso -->
+                            <div class="progress-card">
+                                <h4><i class="fas fa-chart-pie"></i> Progreso del Curso</h4>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 80%"></div>
+                                </div>
+                                <p class="progress-text">80% completado</p>
+                            </div>
+
+                            <!-- Módulos del curso -->
+                            <div class="modules-card">
+                                <h4><i class="fas fa-list"></i> Módulos del Curso</h4>
+                                <ul class="modules-list">
+                                    <li class="module-item completed">
+                                        <a href="definicion-af.html">
+                                            <i class="fas fa-check-circle"></i>
+                                            Definición del AF
+                                        </a>
+                                    </li>
+                                    <li class="module-item completed">
+                                        <a href="estados-financieros.html">
+                                            <i class="fas fa-check-circle"></i>
+                                            Estados Financieros
+                                        </a>
+                                    </li>
+                                    <li class="module-item completed">
+                                        <a href="razones-financieras.html">
+                                            <i class="fas fa-check-circle"></i>
+                                            Razones Financieras
+                                        </a>
+                                    </li>
+                                    <li class="module-item current">
+                                        <a href="flujos-descontados.html">
+                                            <i class="fas fa-play-circle"></i>
+                                            Flujos Descontados
+                                        </a>
+                                    </li>
+                                    <li class="module-item">
+                                        <a href="valuacion-relativa.html">
+                                            <i class="far fa-circle"></i>
+                                            Valuación Relativa
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Herramientas rápidas -->
+                            <div class="tools-card">
+                                <h4><i class="fas fa-tools"></i> Herramientas DCF</h4>
+                                <ul class="tools-list">
+                                    <li>
+                                        <a href="#" class="tool-link">
+                                            <i class="fas fa-file-excel"></i>
+                                            Modelo DCF Excel
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="tool-link">
+                                            <i class="fas fa-calculator"></i>
+                                            Calculadora WACC
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="tool-link">
+                                            <i class="fas fa-chart-area"></i>
+                                            Análisis Sensibilidad
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bursatech" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">
+                                Tu plataforma líder en educación financiera y análisis bursátil. 
+                                Aprende, practica y domina las finanzas.
+                            </p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="row">
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Cursos</h4>
+                                        <nav aria-label="Enlaces de cursos">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="conceptos-basicos.html" class="footer-link">Conceptos Básicos</a></li>
+                                                <li><a href="analisis-tecnico.html" class="footer-link">Análisis Técnico</a></li>
+                                                <li><a href="analisis-fundamental.html" class="footer-link">Análisis Fundamental</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Herramientas</h4>
+                                        <nav aria-label="Enlaces de herramientas">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="calculadora-basica.html" class="footer-link">Calculadora Básica</a></li>
+                                                <li><a href="herramienta-multi-empresas.html" class="footer-link">Análisis Multi-empresarial</a></li>
+                                                <li><a href="evaluacion-empresas.html" class="footer-link">Evaluación Avanzada</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Soporte</h4>
+                                        <nav aria-label="Enlaces de soporte">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                                                <li><a href="blog.html" class="footer-link">Blog</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">
+                                    &copy; 2024 Bursatech. Todos los derechos reservados.
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="social-links">
+                                    <a href="#" class="social-link" aria-label="Facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="Twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="YouTube">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script>
+        // Calculadora DCF
+        function calcularDCF() {
+            const flujoInicial = parseFloat(document.getElementById('flujoInicial').value);
+            const tasaCrecimiento = parseFloat(document.getElementById('tasaCrecimiento').value) / 100;
+            const tasaDescuento = parseFloat(document.getElementById('tasaDescuento').value) / 100;
+            const crecimientoTerminal = parseFloat(document.getElementById('crecimientoTerminal').value) / 100;
+            const periodos = parseInt(document.getElementById('periodosProyeccion').value);
+            const acciones = parseFloat(document.getElementById('accionesCirculacion').value);
+            
+            if (!flujoInicial || !tasaDescuento || !acciones) {
+                alert('Por favor completa todos los campos requeridos');
+                return;
+            }
+            
+            // Calcular valor presente de flujos
+            let valorPresenteFlujos = 0;
+            let flujos = [];
+            
+            for (let i = 1; i <= periodos; i++) {
+                const flujo = flujoInicial * Math.pow(1 + tasaCrecimiento, i);
+                const valorPresente = flujo / Math.pow(1 + tasaDescuento, i);
+                valorPresenteFlujos += valorPresente;
+                flujos.push({ año: i, flujo: flujo, vp: valorPresente });
+            }
+            
+            // Calcular valor terminal
+            const flujoTerminal = flujoInicial * Math.pow(1 + tasaCrecimiento, periodos) * (1 + crecimientoTerminal);
+            const valorTerminalBruto = flujoTerminal / (tasaDescuento - crecimientoTerminal);
+            const valorTerminal = valorTerminalBruto / Math.pow(1 + tasaDescuento, periodos);
+            
+            // Valor total de la empresa
+            const valorTotalEmpresa = valorPresenteFlujos + valorTerminal;
+            const valorPorAccion = valorTotalEmpresa / acciones;
+            
+            // Mostrar resultados
+            document.getElementById('valorPresenteFlujos').textContent = formatCurrency(valorPresenteFlujos);
+            document.getElementById('valorTerminal').textContent = formatCurrency(valorTerminal);
+            document.getElementById('valorTotalEmpresa').textContent = formatCurrency(valorTotalEmpresa);
+            document.getElementById('valorPorAccion').textContent = formatCurrency(valorPorAccion);
+            
+            // Análisis de sensibilidad
+            const tablaSensibilidad = document.getElementById('tablaSensibilidad');
+            tablaSensibilidad.innerHTML = '';
+            
+            const escenarios = [
+                { nombre: 'Optimista', ajuste: -0.02 },
+                { nombre: 'Base', ajuste: 0 },
+                { nombre: 'Pesimista', ajuste: 0.02 }
+            ];
+            
+            escenarios.forEach(escenario => {
+                const tasaAjustada = tasaDescuento + escenario.ajuste;
+                let vpFlujos = 0;
+                for (let i = 1; i <= periodos; i++) {
+                    const flujo = flujoInicial * Math.pow(1 + tasaCrecimiento, i);
+                    vpFlujos += flujo / Math.pow(1 + tasaAjustada, i);
+                }
+                const vtAjustado = valorTerminalBruto / Math.pow(1 + tasaAjustada, periodos);
+                const valorPorAccionAjustado = (vpFlujos + vtAjustado) / acciones;
+                
+                const row = tablaSensibilidad.insertRow();
+                row.innerHTML = `
+                    <td class="fw-bold">${escenario.nombre}</td>
+                    <td>${(tasaAjustada * 100).toFixed(1)}%</td>
+                    <td class="fw-bold">${formatCurrency(valorPorAccionAjustado)}</td>
+                `;
+            });
+            
+            document.getElementById('resultadosDCF').style.display = 'block';
+        }
+        
+        function formatCurrency(value) {
+            return new Intl.NumberFormat('es-MX', {
+                style: 'currency',
+                currency: 'USD',
+                minimumFractionDigits: 0,
+                maximumFractionDigits: 0
+            }).format(value);
+        }
+    </script>
+    <script src="scripts/course-progress.js" defer></script>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>

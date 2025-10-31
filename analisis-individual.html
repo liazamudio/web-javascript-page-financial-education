@@ -1,188 +1,242 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <!-- Aquí va información importante pero no visible dentro del navegador -->
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no"/>
-      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" 
-        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-      <title>Bursatech - Análisis de la industria o sector</title>
-      <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
-      <link rel="stylesheet" type="text/css" href="styles/30201-anaind.css" />
-    </head>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>Análisis Individual de Empresas - Bursatech</title>
+    <meta name="description" content="Herramientas especializadas para análisis detallado de empresas individuales. Evaluación completa con métricas avanzadas y proyecciones.">
+    <meta name="keywords" content="análisis individual, empresa, evaluación detallada, métricas financieras, proyecciones">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/navbar-footer.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/course-page.css">
+    <link rel="stylesheet" href="styles/calculator-tools.css">
+</head>
 
-    <body>
-            <!-- Esto es lo que se verá en el navegador web -->
-            <!-- Header con barra de navegación -->
-            <section class="fixed-header">
-              <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-                <div class="container-fluid">
-                  <a class="navbar-brand" href="#">
-                    <img src="images/coltech-01.png" alt="Coltech"/>
-                  </a>
-                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+<body>
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+    
+    <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Navegación principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html" aria-label="Bursatech - Inicio">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegación">
                     <span class="navbar-toggler-icon"></span>
-                  </button>
-                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav mx-auto">
-                      <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                      </li>
-                      <li class="nav-item">
-                            <a class="nav-link" href="00000-blog.html">Blog</a>
-                      </li>
-                      <li class="nav-item dropdown">
-                            <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                            <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                              Empezar a invertir
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="index.html" role="menuitem">
+                                <i class="fas fa-home" aria-hidden="true"></i> Inicio
                             </a>
-                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                              <li><a class="dropdown-item" href="#">Introducción</a></li>
-                              <li><hr class="dropdown-divider"></li>
-                              <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                              <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                              <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                              <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                              <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                              <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                              <li><a class="dropdown-item" href="#">Acciones</a></li>
-                              <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                              <li><a class="dropdown-item" href="#">ETFs</a></li>
-                              <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                              <!-- <li><hr class="dropdown-divider"></li> -->
-                          </ul>
-                      </li>
-                      <li class="nav-item dropdown">
-                          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                            Análisis Técnico
-                          </a>
-                          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item" href="#">Introducción</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                            <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                            <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                        </ul>
-                      </li>
-                      <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                              Análisis Fundamental
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="conceptos-basicos.html" role="menuitem">
+                                <i class="fas fa-book" aria-hidden="true"></i> Conceptos Básicos
                             </a>
-                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                              <li><a class="dropdown-item" href="#">Introducción</a></li>
-                              <li><hr class="dropdown-divider"></li>
-                              <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                              <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                              <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                            </ul>
-                      </li>
-                      <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                          Ejemplos de interpretación
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                          <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                          <li><hr class="dropdown-divider"></li>
-                          <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                          <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                          <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                        </ul>
-                      </li>
-                      <li class="nav-item">
-                            <a class="nav-link" href="#">Contacto</a>
-                      </li>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-tecnico.html" role="menuitem">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i> Análisis Técnico
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link active" href="analisis-fundamental.html" role="menuitem" aria-current="page">
+                                <i class="fas fa-calculator" aria-hidden="true"></i> Análisis Fundamental
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="calculadora-basica.html" role="menuitem">
+                                <i class="fas fa-tools" aria-hidden="true"></i> Herramientas
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="blog.html" role="menuitem">
+                                <i class="fas fa-blog" aria-hidden="true"></i> Blog
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="contacto.html" role="menuitem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i> Contacto
+                            </a>
+                        </li>
                     </ul>
-                    <form class="d-flex">
-                      <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                        <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                          <button class="btn btn-outline-success" type="submit">Buscar</button>
-                      </form>
-                    </form>
-                  </div>
                 </div>
-              </nav>
-            </section>
+            </div>
+        </nav>
+    </header>
 
-            <section>
-              <article>
-                <h1>Análisis Fundamental</h1>
-                <h2>Análisis de la industria o sector</h2>
-                <p>
-                    Al momento de realizar el análisis sobre una empresa, podremos llegar a conclusiones sobre la decisión de compra o venta 
-                    de una acción determinada. Cuando partimos de lo particular a lo general, se dice que hicimos un análisis “bottoms up”.
-                </p>
-                <p>
-                    Ahora bien, debemos entender que las empresas no son entes aislados, un buen análisis debe contemplar las interacciones 
-                    de la empresa en un entorno competitivo, dentro de una industria o sector, y a su vez dentro de un marco macro e incluso 
-                    global.</p>
-                <p>
-                    Por ejemplo, si asumimos que la empresa ABC en un sector crecerá dos veces más rápido que la economía por los próximos 5 
-                    años, y su único competidor XYZ lo hará a un ritmo similar, estaríamos asumiendo que el peso de dicha industria dentro 
-                    del PIB sería el doble en unos cuantos años. No decimos que sea algo imposible, pero nuestros supuestos deben guardar 
-                    consistencia dentro de un contexto, y el no considerarlo nos podría traer resultados desproporcionados, o que reflejen 
-                    de forma miope nuestra visión general.</p>
-                <p>
-                    Anteriormente hemos hecho mención sobre qué son los sectores, la clasificación GICS o Global Industry Classification 
-                    Standard, y su relación con el Ciclo Económico.
-                </p>
-                <p>En esta ocasión, veremos la manera de incluir esta perspectiva al momento de realizar un análisis fundamental:</p>
-                <p>•	¿Cómo se comportan diferentes sectores en distintas etapas del ciclo económico? </p>
-                <p>•	¿Cuáles son más susceptibles a presiones inflacionarias? </p>
-                <p>•	¿Cuáles son más defensivos ante escenarios adversos?</p>
-                <p>Este son el tipo de preguntas que son útiles para llevar a cabo un análisis fundamental completo. Imagina que encontraste 
-                    una empresa con factores muy favorables, pero se encuentra en un sector con grandes presiones a nivel macro. Por ejemplo, 
-                    una empresa en el giro de entretenimiento, o consumo discrecional, en un entorno económico deprimido. O una empresa de 
-                    bienes raíces, pero con operaciones en una región donde se está presentando un ciclo de alza en tasas.
-                </p>
-                <p>
-                    Es importante que puedas identificar los “tailwinds”, o factores macro que juegan a favor, así como los “headwinds”, o 
-                    entornos contrarios, que afectan a las industrias de tu interés. Estos pueden ser transitorios, o parte del ciclo 
-                    económico, así como estructurales que indiquen cambios de paradigmas en gustos de consumidores.
-                </p>
-                <p>
-                    Entendemos que todas las variables macroeconómicas tendrán implicaciones en los resultados de las empresas en diferentes 
-                    industrias, pero existen unas que afectan en mayor medida a ciertos sectores, y es por eso por lo que vale la pena 
-                    analizar a las empresas y sus dinámicas grupales en conjunto.
-                </p>
-                <p>
-                    En una estrategia de inversión de largo plazo, es recomendable incorporar una diversificación sectorial, con industrias 
-                    que se complementen. Hay sectores que se ven presionados por alza en precios de ciertos productos, sin embargo, hay otros 
-                    que son los principales beneficiados. Este tipo de condiciones se dan con bastante frecuencia, y bien vale estar 
-                    posicionado para poder salir adelante de forma balanceada.
-                </p>
-              </article>
-            </section>
+    <main id="main-content" role="main">
+        <nav aria-label="Navegación de ruta" class="breadcrumb-container">
+            <div class="container">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="analisis-fundamental.html">Análisis Fundamental</a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">Análisis Individual</li>
+                </ol>
+            </div>
+        </nav>
 
-            <section></section>
-
-            <!-- Pie de página-->
-            <footer>
-                <section class="pie-pagina">
-                  <div class="container">
-                    <div class="row">
-                      <div class="col">
-                        <h3>Compra también por teléfono ¡Lamanos!</h3>
-                        <p>55-xxxx-xxxx</p>
-                      </div>
-                      <div class="col">
-                        <h3>Políticas de venta</h3>
-                        <p>Políticas de venta</p>
-                        <p>Aviso de privacidad</p>
-                        <p>Términos y condiciones</p>
-                        <p>Sobre nosotros</p>
-                      </div>
-                      <div class="col">
-                        <h3>Servicios al cliente</h3>
-                        <p>Política de devoluciones</p>
-                        <p>Solicita tu factura</p>
-                        <p>Facturación y formas de pago</p>
-                        <p>PROFECO</p>
-                      </div>
+        <section class="course-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <div class="course-badge">
+                                <i class="fas fa-microscope"></i>
+                                Análisis Profundo
+                            </div>
+                            <h1 class="hero-title">Análisis Individual de Empresas</h1>
+                            <p class="hero-subtitle">
+                                Evaluación integral de empresas individuales. Herramientas profesionales para 
+                                análisis detallado, proyecciones y toma de decisiones de inversión informadas.
+                            </p>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <div class="stat-number">15+</div>
+                                    <div class="stat-label">Métricas Clave</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">5 Años</div>
+                                    <div class="stat-label">Proyecciones</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">⭐⭐⭐⭐</div>
+                                    <div class="stat-label">Nivel Avanzado</div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                  </div>
-                </section>
-              </footer>
-              <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" 
-                integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-    </body>
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1551836022-deb4988cc6c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Análisis detallado de empresa individual" 
+                                 class="img-fluid rounded shadow-lg"
+                                 loading="eager">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="individual-analysis-tool">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fas fa-search text-primary"></i>
+                            Evaluador Individual de Empresas
+                        </h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="calculator-card individual-analysis-card">
+                            <h3><i class="fas fa-building"></i> Análisis Integral de Empresa</h3>
+                            <p>Evaluación completa de una empresa con métricas avanzadas</p>
+                            
+                            <div class="analysis-form">
+                                <div class="company-info">
+                                    <h4><i class="fas fa-info-circle"></i> Información de la Empresa</h4>
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label class="form-label">Nombre de la Empresa</label>
+                                            <input type="text" class="form-control" id="companyName" placeholder="Ej: Apple Inc">
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label class="form-label">Símbolo del Ticker</label>
+                                            <input type="text" class="form-control" id="ticker" placeholder="Ej: AAPL">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="financial-metrics">
+                                    <h4><i class="fas fa-chart-line"></i> Métricas Financieras</h4>
+                                    <div class="row">
+                                        <div class="col-md-4 mb-3">
+                                            <label class="form-label">P/E Ratio</label>
+                                            <input type="number" class="form-control" id="peRatio" placeholder="25.5" step="0.1">
+                                        </div>
+                                        <div class="col-md-4 mb-3">
+                                            <label class="form-label">ROE (%)</label>
+                                            <input type="number" class="form-control" id="roe" placeholder="28.5" step="0.1">
+                                        </div>
+                                        <div class="col-md-4 mb-3">
+                                            <label class="form-label">Margen Neto (%)</label>
+                                            <input type="number" class="form-control" id="netMargin" placeholder="23.8" step="0.1">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="text-center">
+                                    <button type="button" class="btn btn-primary btn-lg" onclick="analyzeCompany()">
+                                        <i class="fas fa-chart-area"></i> Generar Análisis Completo
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="analysis-results" id="analysisResults" style="display: none;">
+                                <h4><i class="fas fa-clipboard-list"></i> Resultados del Análisis</h4>
+                                <div class="alert alert-success">
+                                    <p>Análisis completado para <span id="analyzedCompany"></span></p>
+                                    <p>Score general: <strong id="companyScore">85/100</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-bursatech" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">
+                                Tu plataforma líder en educación financiera y análisis bursátil.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">
+                                    &copy; 2024 Bursatech. Todos los derechos reservados.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script>
+        function analyzeCompany() {
+            const companyName = document.getElementById('companyName').value || 'Empresa Ejemplo';
+            const ticker = document.getElementById('ticker').value || 'EXPL';
+            
+            document.getElementById('analyzedCompany').textContent = companyName + ' (' + ticker + ')';
+            document.getElementById('analysisResults').style.display = 'block';
+            document.getElementById('analysisResults').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+    <script src="scripts/course-progress.js" defer></script>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>

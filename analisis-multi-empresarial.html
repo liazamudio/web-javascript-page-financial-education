@@ -1,164 +1,471 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <!-- Aquí va información importante pero no visible dentro del navegador -->
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no"/>
-      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" 
-        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-      <title>Bursatech - Análisis multi empresarial</title>
-      <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
-      <link rel="stylesheet" type="text/css" href="styles/30200-anamuem.css" />
-    </head>
+﻿<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <!-- Meta tags bÃ¡sicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    
+    <!-- SEO Meta Tags -->
+    <title>AnÃ¡lisis Multi-Empresarial | ComparaciÃ³n de Empresas - Bursatech</title>
+    <meta name="description" content="ðŸ¢ Herramientas avanzadas para anÃ¡lisis y comparaciÃ³n de mÃºltiples empresas. EvalÃºa sectores completos y encuentra las mejores oportunidades de inversiÃ³n.">
+    <meta name="keywords" content="anÃ¡lisis multi-empresarial, comparaciÃ³n empresas, sector analysis, screening empresas, inversiÃ³n">
+    <meta name="author" content="Bursatech">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="AnÃ¡lisis Multi-Empresarial - Bursatech">
+    <meta property="og:description" content="Compara mÃºltiples empresas simultÃ¡neamente y toma decisiones de inversiÃ³n informadas con nuestras herramientas profesionales.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://bursatech.com/analisis-multi-empresarial.html">
+    <meta property="og:image" content="https://bursatech.com/images/og-multi-empresarial.jpg">
+    <meta property="og:site_name" content="Bursatech">
+    
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- CSS Files -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/navbar-footer.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/course-page.css">
+    <link rel="stylesheet" href="styles/calculator-tools.css">
+</head>
 
-    <body>
-            <!-- Esto es lo que se verá en el navegador web -->
-            <!-- Header con barra de navegación -->
-            <section class="fixed-header">
-              <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-                <div class="container-fluid">
-                  <a class="navbar-brand" href="#">
-                    <img src="images/coltech-01.png" alt="Coltech"/>
-                  </a>
-                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+    
+    <!-- Header con navegaciÃ³n -->
+    <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="NavegaciÃ³n principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html" aria-label="Bursatech - Inicio">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegaciÃ³n">
                     <span class="navbar-toggler-icon"></span>
-                  </button>
-                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav mx-auto">
-                      <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                      </li>
-                      <li class="nav-item">
-                            <a class="nav-link" href="00000-blog.html">Blog</a>
-                      </li>
-                      <li class="nav-item dropdown">
-                            <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                            <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                              Empezar a invertir
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="index.html" role="menuitem">
+                                <i class="fas fa-home" aria-hidden="true"></i> Inicio
                             </a>
-                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                              <li><a class="dropdown-item" href="#">Introducción</a></li>
-                              <li><hr class="dropdown-divider"></li>
-                              <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                              <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                              <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                              <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                              <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                              <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                              <li><a class="dropdown-item" href="#">Acciones</a></li>
-                              <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                              <li><a class="dropdown-item" href="#">ETFs</a></li>
-                              <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                              <!-- <li><hr class="dropdown-divider"></li> -->
-                          </ul>
-                      </li>
-                      <li class="nav-item dropdown">
-                          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                            Análisis Técnico
-                          </a>
-                          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item" href="#">Introducción</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                            <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                            <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                        </ul>
-                      </li>
-                      <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                              Análisis Fundamental
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="conceptos-basicos.html" role="menuitem">
+                                <i class="fas fa-book" aria-hidden="true"></i> Conceptos BÃ¡sicos
                             </a>
-                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                              <li><a class="dropdown-item" href="#">Introducción</a></li>
-                              <li><hr class="dropdown-divider"></li>
-                              <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                              <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                              <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                            </ul>
-                      </li>
-                      <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                          Ejemplos de interpretación
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                          <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                          <li><hr class="dropdown-divider"></li>
-                          <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                          <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                          <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                        </ul>
-                      </li>
-                      <li class="nav-item">
-                            <a class="nav-link" href="#">Contacto</a>
-                      </li>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-tecnico.html" role="menuitem">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i> AnÃ¡lisis TÃ©cnico
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link active" href="analisis-fundamental.html" role="menuitem" aria-current="page">
+                                <i class="fas fa-calculator" aria-hidden="true"></i> AnÃ¡lisis Fundamental
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="calculadora-basica.html" role="menuitem">
+                                <i class="fas fa-tools" aria-hidden="true"></i> Herramientas
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="blog.html" role="menuitem">
+                                <i class="fas fa-blog" aria-hidden="true"></i> Blog
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="contacto.html" role="menuitem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i> Contacto
+                            </a>
+                        </li>
                     </ul>
-                    <form class="d-flex">
-                      <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                        <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                          <button class="btn btn-outline-success" type="submit">Buscar</button>
-                      </form>
-                    </form>
-                  </div>
                 </div>
-              </nav>
-            </section>
+            </div>
+        </nav>
+    </header>
 
-            <section>
-              <article>
-                <h1>Análisis multi empresarial</h1>
-                <p>
-                    En el primer módulo de análisis fundamental pudimos establecer la relación que existe entre el precio de las acciones, o instrumentos 
-                    financieros, y el desempeño operativo de la empresa, o entidad, en su día a día.
-                </p>
-                <p>
-                    El foco del análisis fundamental es asignar a este desempeño una causalidad, y poder determinar cuáles serán las acciones que verán 
-                    un mejor comportamiento con base en las expectativas operativas, o incluso condiciones actuales, que no se ven reflejadas correctamente 
-                    en el precio.
-                </p>
-                <p>
-                    En este segundo módulo veremos los distintos sectores que conforman el mercado accionario mexicano, algunas herramientas para la 
-                    selección de activos, así como una introducción a la valuación de empresas.
-                </p>
-                <p>
-                    Destacaremos el rol de la valuación de empresas como resultado final de un análisis fundamental profundo, y pieza central para la 
-                    decisión de inversión.
-                </p>
-                <p>Este módilo lo dividiremos en las siguientes partes:</p>
-                <p>- Análisis de la industria o sector</p>
-                <p>- Comparación de empresas</p>
-                <p>- Multiplos</p>
-                <p>- Valuación</p>
-              </article>
-            </section>
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        <!-- Breadcrumb -->
+        <nav aria-label="NavegaciÃ³n de ruta" class="breadcrumb-container">
+            <div class="container">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="analisis-fundamental.html">AnÃ¡lisis Fundamental</a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">AnÃ¡lisis Multi-Empresarial</li>
+                </ol>
+            </div>
+        </nav>
 
-    <!-- Pie de página-->
-    <footer>
-      <section class="pie-pagina">
+        <!-- Hero section -->
+        <section class="course-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <div class="course-badge">
+                                <i class="fas fa-building"></i>
+                                Herramientas Avanzadas
+                            </div>
+                            <h1 class="hero-title">AnÃ¡lisis Multi-Empresarial</h1>
+                            <p class="hero-subtitle">
+                                Compara mÃºltiples empresas simultÃ¡neamente. Herramientas profesionales para anÃ¡lisis 
+                                sectorial, screening y evaluaciÃ³n comparativa de oportunidades de inversiÃ³n.
+                            </p>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <div class="stat-number">5+</div>
+                                    <div class="stat-label">Empresas SimultÃ¡neas</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">20+</div>
+                                    <div class="stat-label">MÃ©tricas</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">â­â­â­â­</div>
+                                    <div class="stat-label">Nivel Avanzado</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="AnÃ¡lisis comparativo de mÃºltiples empresas" 
+                                 class="img-fluid rounded shadow-lg"
+                                 loading="eager">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Herramienta de ComparaciÃ³n -->
+        <section class="comparison-tool">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fas fa-balance-scale text-primary"></i>
+                            Comparador de Empresas
+                        </h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="calculator-card comparison-tool-card">
+                            <h3><i class="fas fa-chart-bar"></i> AnÃ¡lisis Comparativo Multi-Empresarial</h3>
+                            <p>Compara hasta 5 empresas usando mÃºltiples mÃ©tricas financieras</p>
+                            
+                            <div class="comparison-form">
+                                <div class="companies-input">
+                                    <h4><i class="fas fa-plus-circle"></i> Agregar Empresas</h4>
+                                    <div class="row" id="companiesContainer">
+                                        <div class="col-md-6 mb-3">
+                                            <div class="company-input">
+                                                <label class="form-label">Empresa 1 *</label>
+                                                <input type="text" class="form-control company-name" placeholder="Ej: Apple Inc (AAPL)" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <div class="company-input">
+                                                <label class="form-label">Empresa 2 *</label>
+                                                <input type="text" class="form-control company-name" placeholder="Ej: Microsoft (MSFT)" required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn btn-outline-primary" onclick="addCompany()">
+                                        <i class="fas fa-plus"></i> Agregar Empresa
+                                    </button>
+                                </div>
+
+                                <div class="metrics-selection">
+                                    <h4><i class="fas fa-check-square"></i> Seleccionar MÃ©tricas</h4>
+                                    <div class="row">
+                                        <div class="col-md-4">
+                                            <h5>Rentabilidad</h5>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="roe" checked>
+                                                <label class="form-check-label" for="roe">ROE (%)</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="roa" checked>
+                                                <label class="form-check-label" for="roa">ROA (%)</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="margenNeto" checked>
+                                                <label class="form-check-label" for="margenNeto">Margen Neto (%)</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <h5>ValuaciÃ³n</h5>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="pe" checked>
+                                                <label class="form-check-label" for="pe">P/E Ratio</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="pb" checked>
+                                                <label class="form-check-label" for="pb">P/B Ratio</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="evEbitda">
+                                                <label class="form-check-label" for="evEbitda">EV/EBITDA</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <h5>Crecimiento</h5>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="crecimientoVentas" checked>
+                                                <label class="form-check-label" for="crecimientoVentas">Crecimiento Ventas (%)</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="crecimientoEPS">
+                                                <label class="form-check-label" for="crecimientoEPS">Crecimiento EPS (%)</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="text-center">
+                                    <button type="button" class="btn btn-primary btn-lg" onclick="generateComparison()">
+                                        <i class="fas fa-chart-bar"></i> Generar ComparaciÃ³n
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="comparison-results" id="comparisonResults" style="display: none;">
+                                <h4><i class="fas fa-table"></i> Resultados de ComparaciÃ³n</h4>
+                                <div class="table-responsive">
+                                    <table class="table table-hover comparison-table">
+                                        <thead>
+                                            <tr id="tableHeader">
+                                                <th>MÃ©trica</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="tableBody">
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <div class="ranking-section">
+                                    <h5><i class="fas fa-trophy"></i> Ranking General</h5>
+                                    <div id="rankingResults" class="ranking-cards"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bursatech" role="contentinfo">
         <div class="container">
-          <div class="row">
-            <div class="col">
-              <h3>Contáctenos también por teléfono ¡Llamanos!</h3>
-              <p>55-xxxx-xxxx</p>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">
+                                Tu plataforma lÃ­der en educaciÃ³n financiera y anÃ¡lisis bursÃ¡til. 
+                                Aprende, practica y domina las finanzas.
+                            </p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="row">
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Cursos</h4>
+                                        <nav aria-label="Enlaces de cursos">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="conceptos-basicos.html" class="footer-link">Conceptos BÃ¡sicos</a></li>
+                                                <li><a href="analisis-tecnico.html" class="footer-link">AnÃ¡lisis TÃ©cnico</a></li>
+                                                <li><a href="analisis-fundamental.html" class="footer-link">AnÃ¡lisis Fundamental</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Herramientas</h4>
+                                        <nav aria-label="Enlaces de herramientas">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="calculadora-basica.html" class="footer-link">Calculadora BÃ¡sica</a></li>
+                                                <li><a href="herramienta-multi-empresas.html" class="footer-link">AnÃ¡lisis Multi-empresarial</a></li>
+                                                <li><a href="evaluacion-empresas.html" class="footer-link">EvaluaciÃ³n Avanzada</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Soporte</h4>
+                                        <nav aria-label="Enlaces de soporte">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                                                <li><a href="blog.html" class="footer-link">Blog</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">
+                                    &copy; 2024 Bursatech. Todos los derechos reservados.
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="social-links">
+                                    <a href="#" class="social-link" aria-label="Facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="Twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="YouTube">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="col">
-              <h3>Políticas de venta</h3>
-              <p>Políticas de venta</p>
-              <p>Aviso de privacidad</p>
-              <p>Términos y condiciones</p>
-              <p>Sobre nosotros</p>
-            </div>
-            <div class="col">
-              <h3>Servicios al cliente</h3>
-              <p>Política de devoluciones</p>
-              <p>Solicita tu factura</p>
-              <p>Facturación y formas de pago</p>
-              <p>PROFECO</p>
-            </div>
-          </div>
         </div>
-      </section>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" 
-      integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-  </body>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script>
+        let companyCount = 2;
+        const maxCompanies = 5;
+
+        function addCompany() {
+            if (companyCount >= maxCompanies) {
+                alert('MÃ¡ximo 5 empresas permitidas');
+                return;
+            }
+            
+            companyCount++;
+            const container = document.getElementById('companiesContainer');
+            const newCompany = document.createElement('div');
+            newCompany.className = 'col-md-6 mb-3';
+            newCompany.innerHTML = 
+                <div class="company-input">
+                    <label class="form-label">Empresa </label>
+                    <div class="input-group">
+                        <input type="text" class="form-control company-name" placeholder="Ej: Tesla (TSLA)">
+                        <button class="btn btn-outline-danger" type="button" onclick="removeCompany(this)">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+            ;
+            container.appendChild(newCompany);
+        }
+
+        function removeCompany(button) {
+            button.closest('.col-md-6').remove();
+            companyCount--;
+        }
+
+        function generateComparison() {
+            const companies = Array.from(document.querySelectorAll('.company-name'))
+                .map(input => input.value.trim())
+                .filter(name => name !== '');
+            
+            if (companies.length < 2) {
+                alert('Ingresa al menos 2 empresas para comparar');
+                return;
+            }
+
+            // Datos simulados para demostraciÃ³n
+            const sampleData = {
+                'Apple Inc (AAPL)': { roe: 61.9, roa: 20.1, margenNeto: 23.5, pe: 28.5, pb: 12.2, crecimientoVentas: 8.1 },
+                'Microsoft (MSFT)': { roe: 43.8, roa: 16.9, margenNeto: 36.2, pe: 31.2, pb: 11.8, crecimientoVentas: 12.3 },
+                'Tesla (TSLA)': { roe: 28.1, roa: 7.5, margenNeto: 15.0, pe: 65.2, pb: 12.4, crecimientoVentas: 51.4 },
+                'Amazon (AMZN)': { roe: 21.9, roa: 6.8, margenNeto: 7.1, pe: 54.8, pb: 8.1, crecimientoVentas: 21.7 },
+                'Alphabet (GOOGL)': { roe: 20.8, roa: 13.2, margenNeto: 21.0, pe: 24.1, pb: 5.2, crecimientoVentas: 13.0 }
+            };
+
+            // Generar tabla de comparaciÃ³n
+            const tableHeader = document.getElementById('tableHeader');
+            const tableBody = document.getElementById('tableBody');
+            
+            // Limpiar tabla
+            tableHeader.innerHTML = '<th>MÃ©trica</th>';
+            tableBody.innerHTML = '';
+
+            // Agregar headers de empresas
+            companies.forEach(company => {
+                tableHeader.innerHTML += <th></th>;
+            });
+
+            // Obtener mÃ©tricas seleccionadas
+            const selectedMetrics = {};
+            document.querySelectorAll('.form-check-input:checked').forEach(checkbox => {
+                selectedMetrics[checkbox.id] = checkbox.nextElementSibling.textContent;
+            });
+
+            // Generar filas de datos
+            Object.keys(selectedMetrics).forEach(metricKey => {
+                const row = tableBody.insertRow();
+                row.innerHTML = <td class="fw-bold"></td>;
+                
+                companies.forEach(company => {
+                    const data = sampleData[company] || {};
+                    const value = data[metricKey] || 'N/A';
+                    row.innerHTML += <td></td>;
+                });
+            });
+
+            // Mostrar resultados
+            document.getElementById('comparisonResults').style.display = 'block';
+            document.getElementById('comparisonResults').scrollIntoView({ behavior: 'smooth' });
+
+            // Generar ranking simulado
+            generateRanking(companies);
+        }
+
+        function generateRanking(companies) {
+            const rankingContainer = document.getElementById('rankingResults');
+            rankingContainer.innerHTML = '';
+
+            companies.forEach((company, index) => {
+                const rankCard = document.createElement('div');
+                rankCard.className = 'ranking-card';
+                rankCard.innerHTML = 
+                    <div class="rank-position"></div>
+                    <div class="rank-company"></div>
+                    <div class="rank-score">Score: </div>
+                ;
+                rankingContainer.appendChild(rankCard);
+            });
+        }
+    </script>
+    <script src="scripts/course-progress.js" defer></script>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>

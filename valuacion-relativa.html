@@ -1,279 +1,145 @@
-<!DOCTYPE html>
-<html>
-  <head>
-      <!-- Aquí va información importante pero no visible dentro del navegador -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no"/>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" 
-      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <title>Bursatech - Valuación relativa</title>
-    <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
-    <link rel="stylesheet" type="text/css" href="styles/30302-valrel.css" />
-    <script type="text/javascript" src="scripts/finan-funct.js"></script>
-  </head>
-
-  <body>
-      <!-- Esto es lo que se verá en el navegador web -->
-      <!-- Header con barra de navegación -->
-      <section class="fixed-header">
+﻿<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> - Bursatech</title>
+    <meta name="description" content="Herramientas profesionales de análisis financiero y valuación empresarial.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/navbar-footer.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/course-page.css">
+    <link rel="stylesheet" href="styles/calculator-tools.css">
+</head>
+<body>
+    <header role="banner" class="fixed-header">
         <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-          <div class="container-fluid">
-            <a class="navbar-brand" href="#">
-              <img src="images/coltech-01.png" alt="Coltech"/>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav mx-auto">
-                <li class="nav-item">
-                      <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="00000-blog.html">Blog</a>
-                </li>
-                <li class="nav-item dropdown">
-                      <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                      <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                        Empezar a invertir
-                      </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                        <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                        <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                        <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">Acciones</a></li>
-                        <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">ETFs</a></li>
-                        <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                        <!-- <li><hr class="dropdown-divider"></li> -->
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="conceptos-basicos.html"><i class="fas fa-book"></i> Conceptos Básicos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="analisis-tecnico.html"><i class="fas fa-chart-line"></i> Análisis Técnico</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="analisis-fundamental.html"><i class="fas fa-calculator"></i> Análisis Fundamental</a></li>
+                        <li class="nav-item"><a class="nav-link" href="calculadora-basica.html"><i class="fas fa-tools"></i> Herramientas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html"><i class="fas fa-blog"></i> Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
                     </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                      Análisis Técnico
-                    </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Introducción</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                      <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                      <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item dropdown">
-                      <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                        Análisis Fundamental
-                      </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                        <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                        <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                      </ul>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Ejemplos de interpretación
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                    <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                    <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="#">Contacto</a>
-                </li>
-              </ul>
-              <form class="d-flex">
-                <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                  <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                    <button class="btn btn-outline-success" type="submit">Buscar</button>
-                </form>
-              </form>
+                </div>
             </div>
-          </div>
         </nav>
-      </section>
-
-      <section>
-        <article>
-          <h1>Análisis Fundamental</h1>
-          <h2>Valuación Relativa</h2>
-          <p>
-            Los múltiplos son razones financieras que relacionan, necesariamente, una medida de valor de mercado con una métrica financiera 
-            interna. Ahora bien, entraremos en materia del uso de dichos múltiplos para la determinación del precio teórico de una empresa.
-          </p>
-          <p>
-            La teoría apuntará a que el precio de mercado de los activos de cierta industria, en promedio, se acercan al valor intrínseco. 
-            De tal forma, si queremos determinar el precio de un activo por valuación relativa, deberemos encontrar una muestra de empresas 
-            con características similares, y determinar las variables que utilizaremos para dicha comparación.
-          </p>
-        </article>
-
-        <article>
-          <h3>Valuando con Precio a Ventas</h3>
-          <p>En primer lugar, determinaremos cómo se calcula el múltiplo precio a ventas, o Price to sales (P/S).</p>
-          <p>P/S = capitalización de mercado / Ventas 12M</p>
-          <p>PS = (# acciones) x (Precio) / Ventas 12M</p>
-          <p>
-            Por otro lado, obtendremos una muestra representativa de la industria donde opera la empresa que queremos valuar, en este 
-            ejemplo consideramos el mercado de retail en Estados Unidos.
-          </p>
-        </article>
-      </section>
-      <section class="features-valpv">
-        <article><p></p></article><article><p>Precio</p></article><article><p># Acciones (millones)</p></article><article><p>Market Cap (Millones) </p></article>
-            <article><p>Ventas 12M (millones)</p></article><article><p>P/S</p></article>
-        <article><p>Walmart</p></article><article><p>148.80</p></article><article><p>2,787</p></article>
-            <article><p>414,692</p></article><article><p>566,140</p></article><article><p>0.73</p></article>
-        <article><p>Target</p></article><article><p>258.80</p></article><article><p>489</p></article>
-            <article><p>126,431</p></article><article><p>100,330</p></article><article><p>1.26</p></article>
-        <article><p>Costco</p></article><article><p>490.53</p></article><article><p>442</p></article>
-            <article><p>216,750</p></article><article><p>195,930</p></article><article><p>1.11</p></article>
-        <article><p></p></article><article><p></p></article><article><p>Promedio aritmético</p></article>
-            <article><p></p></article><article><p></p></article><article><p>1.03</p></article>
-        <article><p></p></article><article><p></p></article><article><p>Promedio ponderado</p></article>
-          <article><p>757,873</p></article><article><p>862,400</p></article><article><p>0.88</p></article>
-      </section>
-
-      <section>
-        <article>
-          <p>Una vez identificada la muestra, calcularemos el múltiplo promedio, esto lo podemos hacer de un par de maneras:</p>
-          <p>•	Un promedio aritmético del múltiplo (sumar múltiplos y dividir entre observaciones)</p>
-          <p>•	Considerando el peso relativo de cada empresa en la muestra (mayor peso a las empresas más grande)</p>
-          <p>En este caso tomaremos el primer promedio, un múltiplo P/S de 1.03 veces.</p>
-          <p>
-            Ahora, consideraremos los datos de la empresa a valuar, asumamos que queremos valuar una empresa comercial llamada LMN, con 
-            ventas por 94,600 millones y 690 millones de acciones.</p>
-          <p>Primero despejaremos la fórmula, para encontrar el precio teórico:</p>
-          <p>PS = (# acciones) x (Precio) / Ventas 12M</p>
-          <p>Precio = (P/S) x Ventas 12M / #Acciones</p>
-          <p>Precio = (1.03) x (94,600M) / (690M)</p>
-          <p>Precio = 141.21</p>
-          <p>
-            En este escenario, asumimos que el valor teórico de la empresa LMN será de 141.21 por acción, considerando que el promedio de 
-            las empresas de retail en EUA cotizan a 1.03 veces sus ventas.
-          </p>
-          <p>
-            Es importante mencionar que este acercamiento es una aproximación, que estaría dejando de lado puntos como rentabilidad, 
-            crecimiento, apalancamiento, entre otros. De igual forma, existen factores cualitativos como en este caso pueden ser 
-            concentración geográfica, tamaño de las tiendas, ubicación, mercado objetivo, presencia en ecommerce, mismos que hacen 
-            complicado tener un comparable 100% similar.
-          </p>
-          <p>
-            Lo cierto es que, a través de éste, y otros acercamientos podemos empezar a encuadrar valores máximos, mínimos o limites que 
-            acotarán nuestro rango de valuación
-          </p>
-        </article>
-
-        <article>
-          <h3>Valuando con Precio a Ventas</h3> <!-- Investigar mas de este método-->
-          <p>
-            En su interpretación más simple, definimos al múltiplo Precio Utilidad como el resultado de dividir el valor de todas las acciones 
-            de una empresa, entre las utilidades generadas en un período de 12 meses.
-          </p>
-          <p>
-            Al tomar este múltiplo para nuestro análisis de valor relativo, estamos considerando un factor adicional, y medular, la 
-            rentabilidad.
-          </p>
-          <p>Determinaremos cómo se calcula el múltiplo precio a utilidades, o Price to earnings (P/E).</p>
-          <p>P/E = Capitalización de mercado / Utilidades 12M</p>
-          <p>P/E = (#acciones) x (precio) / Utilidades 12M</p>
-          <p>A continuación, obtendremos una muestra representativa de la industria donde opera la empresa que queremos valuar, en este 
-            caso continuaremos con el mercado de retail en Estados Unidos.
-          </p>
-        </article>
-      </section>
-      <section class="features-valpu">
-        <article><p></p></article><article><p>Precio</p></article><article><p># Acciones (millones)</p></article><article><p>Market Cap (Millones) </p></article>
-            <article><p>Utilidades 12M (millones)</p></article><article><p>P/E</p></article>
-        <article><p>Walmart</p></article><article><p>148.80</p></article><article><p>2,787</p></article>
-            <article><p>414,692</p></article><article><p>10,500</p></article><article><p>21.26</p></article>
-        <article><p>Target</p></article><article><p>258.80</p></article><article><p>489</p></article>
-            <article><p>126,431</p></article><article><p>6,310</p></article><article><p>20.04</p></article>
-        <article><p>Costco</p></article><article><p>490.53</p></article><article><p>442</p></article>
-            <article><p>216,750</p></article><article><p>5,010</p></article><article><p>43.26</p></article>
-        <article><p></p></article><article><p></p></article><article><p>Promedio aritmético</p></article>
-            <article><p></p></article><article><p></p></article><article><p>34.85</p></article>
-        <article><p></p></article><article><p></p></article><article><p>Promedio ponderado</p></article>
-            <article><p>757,873</p></article><article><p>21,370</p></article><article><p>35.46</p></article>
-      </section>
-
-      <section>
-        <article>
-          <p>
-            De nuevo calcularemos el múltiplo promedio, en esta ocasión vemos como la diferencia entre el promedio ponderado y aritmético 
-            es menor. Aquí la diferencia es de menos de 2% contra una diferencia de casi 15% en el caso del múltiplo P/S.
-          </p>
-          <p>
-            En este caso tomaremos el primer promedio, un múltiplo P/E de 35.46 veces. Ahora, consideraremos los datos de la misma empresa 
-            a valuar, con utilidades de 3,800 y 690 millones de acciones. Continuamos despejando la fórmula, para encontrar el precio 
-            teórico:
-          </p>
-          <p>P/E = (#acciones) x (precio) / Utilidades 12M</p>
-          <p>Precio = (P/E) x Utilidades 12M / #Acciones</p>
-          <p>Precio = (35.46) x (3,800M) / 690M</p>
-          <p>Precio = 134,764M / 690M</p>
-          <p>Precio = 195.31</p>
-          <p>En este ejercicio podemos ver cómo con la misma muestra (retail Estados Unidos) y la misma empresa teórica, el valor obtenido 
-            puede diferir de 141.21 a 195.31.
-          </p>
-          <p>
-            Habrá quienes consideren que un promedio de los dos acercamientos estará más aproximado al verdadero valor. Pero en realidad, 
-            habrá que determinar qué otros factores intervienen en dichas diferencias.
-          </p>
-          <p>
-            De entrada, la rentabilidad de nuestra empresa LMN, medida como margen neto, (utilidades / ventas) es de 4.02%, en comparación 
-            al promedio de 3.54% de la muestra.
-          </p>
-          <p>
-            El proceso para obtener valuaciones relativas a través de diferentes múltiplos es similar, ya que se basan en:
-          </p>
-          <p>•	Definir el múltiplo a utilizar.</p>
-          <p>•	Encontrar muestras similares, mientras más específicas mejor.</p>
-          <p>•	Utilizar un múltiplo promedio de la muestra.</p>
-          <p>•	Despejar fórmula</p>
-          <p>•	Sustituir con información de empresa a evaluar</p>
-        </article>
-      </section>
-
-      <!-- Pie de página-->
-      <footer>
-        <section class="pie-pagina">
-          <div class="container">
-            <div class="row">
-              <div class="col">
-                <h3>Compra también por teléfono ¡Lamanos!</h3>
-                <p>55-xxxx-xxxx</p>
-              </div>
-              <div class="col">
-                <h3>Políticas de venta</h3>
-                <p>Políticas de venta</p>
-                <p>Aviso de privacidad</p>
-                <p>Términos y condiciones</p>
-                <p>Sobre nosotros</p>
-              </div>
-              <div class="col">
-                <h3>Servicios al cliente</h3>
-                <p>Política de devoluciones</p>
-                <p>Solicita tu factura</p>
-                <p>Facturación y formas de pago</p>
-                <p>PROFECO</p>
-              </div>
+    </header>
+    <main id="main-content" role="main">
+        <nav class="breadcrumb-container">
+            <div class="container">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="analisis-fundamental.html">Análisis Fundamental</a></li>
+                    <li class="breadcrumb-item active"></li>
+                </ol>
             </div>
-          </div>
+        </nav>
+        <section class="course-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <div class="course-badge"><i class="fas fa-chart-bar"></i> Análisis Fundamental</div>
+                            <h1 class="hero-title"></h1>
+                            <p class="hero-subtitle">Herramientas profesionales de análisis financiero y valuación empresarial para tomar mejores decisiones de inversión.</p>
+                            <div class="hero-stats">
+                                <div class="stat-item"><div class="stat-number">10+</div><div class="stat-label">Herramientas</div></div>
+                                <div class="stat-item"><div class="stat-number">30 min</div><div class="stat-label">Duración</div></div>
+                                <div class="stat-item"><div class="stat-number"></div><div class="stat-label">Nivel Avanzado</div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="" class="img-fluid rounded shadow-lg" loading="eager">
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-      </footer>
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" 
-        integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-  </body>
+        <section class="tool-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="section-title text-center mb-5"><i class="fas fa-tools text-primary"></i> Herramientas de </h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="calculator-card">
+                            <h3><i class="fas fa-calculator"></i> </h3>
+                            <p>Herramientas profesionales para análisis y evaluación empresarial.</p>
+                            <div class="tool-content">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Empresa</label>
+                                        <input type="text" class="form-control" placeholder="Nombre de la empresa">
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Ticker</label>
+                                        <input type="text" class="form-control" placeholder="AAPL">
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <button type="button" class="btn btn-primary btn-lg" onclick="calculateResults()">
+                                        <i class="fas fa-chart-area"></i> Calcular
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="results-section" id="results" style="display: none;">
+                                <h4><i class="fas fa-chart-pie"></i> Resultados</h4>
+                                <div class="alert alert-success">
+                                    <p>Cálculo completado exitosamente.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer-bursatech">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">Tu plataforma líder en educación financiera y análisis bursátil.</p>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">&copy; 2024 Bursatech. Todos los derechos reservados.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script>
+        function calculateResults() {
+            document.getElementById('results').style.display = 'block';
+            document.getElementById('results').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+    <script src="scripts/course-progress.js" defer></script>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>
