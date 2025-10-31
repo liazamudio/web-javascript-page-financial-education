@@ -1,157 +1,428 @@
-<!-- blog.html -->
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta
-            name="viewport"
-            content="width=device-width,initial-scale=1.0,user-scalable=no"
-        />
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-        <title>Bursatech - Blog</title>
-        <link rel="stylesheet" type="text/css" href="styles/00000-blog.css" />
-        <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
-    </head>
-    <body>
-        <section class="fixed-header">
-            <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-              <div class="container-fluid">
-                <a class="navbar-brand" href="#">
-                  <img src="images/coltech-01.png" alt="Coltech"/>
+<html lang="es-MX">
+<head>
+    <!-- Meta tags básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    
+    <!-- SEO Meta Tags -->
+    <title>Blog Financiero | Noticias y Análisis de Mercados - Bursatech</title>
+    <meta name="description" content="📰 Mantente informado con nuestro blog financiero. Análisis de mercados, estrategias de inversión, noticias económicas y consejos de expertos.">
+    <meta name="keywords" content="blog financiero, noticias mercados, análisis bursátil, estrategias inversión, educación financiera, tendencias económicas">
+    <meta name="author" content="Bursatech">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Blog Financiero - Bursatech">
+    <meta property="og:description" content="Noticias, análisis y estrategias financieras actualizadas. Tu fuente confiable de información para tomar mejores decisiones de inversión.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bursatech.com/blog.html">
+    <meta property="og:image" content="https://bursatech.com/images/og-blog.jpg">
+    <meta property="og:site_name" content="Bursatech">
+    
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- CSS Files -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/navbar-footer.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/education-sections.css">
+    <link rel="stylesheet" href="styles/blog-styles.css">
+</head>
+
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+    
+    <!-- Header con navegación -->
+    <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Navegación principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html" aria-label="Bursatech - Inicio">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
                 </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                  <span class="navbar-toggler-icon"></span>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                  <ul class="navbar-nav mx-auto">
-                    <li class="nav-item">
-                          <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                    </li>
-                    <li class="nav-item">
-                          <a class="nav-link" href="00000-blog.html">Blog</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                          <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                          <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                            Empezar a invertir
-                          </a>
-                          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item" href="#">Introducción</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                            <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                            <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                            <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                            <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                            <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                            <li><a class="dropdown-item" href="#">Acciones</a></li>
-                            <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                            <li><a class="dropdown-item" href="#">ETFs</a></li>
-                            <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                            <!-- <li><hr class="dropdown-divider"></li> -->
-                        </ul>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                          Análisis Técnico
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                          <li><a class="dropdown-item" href="#">Introducción</a></li>
-                          <li><hr class="dropdown-divider"></li>
-                          <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                          <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                          <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                      </ul>
-                    </li>
-                    <li class="nav-item dropdown">
-                          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                            Análisis Fundamental
-                          </a>
-                          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item" href="#">Introducción</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                            <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                            <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                          </ul>
-                    </li>
-                    <li class="nav-item dropdown">
-                      <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                        Ejemplos de interpretación
-                      </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                        <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                        <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                      </ul>
-                  </li>
-                    <li class="nav-item">
-                          <a class="nav-link" href="#">Contacto</a>
-                    </li>
-                  </ul>
-                  <form class="d-flex">
-                    <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                      <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                        <button class="btn btn-outline-success" type="submit">Buscar</button>
-                    </form>
-                  </form>
+                    <ul class="navbar-nav mx-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="index.html" role="menuitem">
+                                <i class="fas fa-home" aria-hidden="true"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="conceptos-basicos.html" role="menuitem">
+                                <i class="fas fa-book" aria-hidden="true"></i> Conceptos Básicos
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-tecnico.html" role="menuitem">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i> Análisis Técnico
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-fundamental.html" role="menuitem">
+                                <i class="fas fa-calculator" aria-hidden="true"></i> Análisis Fundamental
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="calculadora-basica.html" role="menuitem">
+                                <i class="fas fa-tools" aria-hidden="true"></i> Herramientas
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link active" href="blog.html" role="menuitem" aria-current="page">
+                                <i class="fas fa-blog" aria-hidden="true"></i> Blog
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="contacto.html" role="menuitem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i> Contacto
+                            </a>
+                        </li>
+                    </ul>
                 </div>
-              </div>
-            </nav>
-          </section>
-        <section class="main-blog">
-            <h1>Uso de las Tecnologías de la Información</h1>
-            <img src="images/man_working_on_two_notebooks_2.jpg" alt="imagen capterra"/>
-            <p>El uso de las tecnologías de la información han cobrado una mayor con las conexiones a internet ya que, 
-                gracias a este, <strong>hay una gran interconectividad</strong> en áreas tan distintas como el trabajo,
-                la casa o la escuela...
-            </p>
-            <p>
-                Tener equipo moderno le va a ayudar a disfrutar al máximo todos esos beneficios que nos va a proporcionar
-                las etcnologías de la información como lo es conectividad, información a la mano o aplicaciónes de todo tipo
-                que van desde programas administativos, reproductores de video, navegadores, organizadores personales, etc.
-            </p>
-            <h4>
-                ¿Deseas conocer mas acera de los usos de las Tecnologías de la inforrmación? Por favor introduce tu correo electrónico.
-            </h4>
-            <form>
-                <input type="email" />
-                <button type="submit" class="email-boton">
-                    Enviar &rarr;
-                </button>
-            </form>
-            <p class="texto-promocional">Lo último de tecnología <strong>a tu alcance.</strong></p>
-        </section>
+            </div>
+        </nav>
+    </header>
 
-            <!-- Pie de página-->
-        <footer>
-            <section class="pie-pagina">
-                <div class="container">
-                    <div class="row">
-                        <div class="col">
-                            <h3>Contáctenos también por teléfono ¡Llamanos!</h3>
-                            <p>55-xxxx-xxxx</p>
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        <!-- Hero section del blog -->
+        <section class="blog-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <h1 class="hero-title">
+                                <i class="fas fa-newspaper text-primary"></i>
+                                Blog Financiero
+                            </h1>
+                            <p class="hero-subtitle">
+                                Análisis de mercados, estrategias de inversión y noticias financieras actualizadas. 
+                                Mantente informado con contenido de calidad de nuestros expertos.
+                            </p>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <div class="stat-number">200+</div>
+                                    <div class="stat-label">Artículos</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">50K+</div>
+                                    <div class="stat-label">Lectores</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">Weekly</div>
+                                    <div class="stat-label">Actualizaciones</div>
+                                </div>
+                            </div>
                         </div>
-                        <div class="col">
-                            <h3>Políticas de venta</h3>
-                            <p>Políticas de venta</p>
-                            <p>Aviso de privacidad</p>
-                            <p>Términos y condiciones</p>
-                            <p>Sobre nosotros</p>
-                        </div>
-                        <div class="col">
-                            <h3>Servicios al cliente</h3>
-                            <p>Política de devoluciones</p>
-                            <p>Solicita tu factura</p>
-                            <p>Facturación y formas de pago</p>
-                            <p>PROFECO</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Análisis financiero y noticias de mercado" 
+                                 class="img-fluid rounded shadow-lg"
+                                 loading="eager">
                         </div>
                     </div>
                 </div>
-            </section>
-        </footer>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-    </body>
+            </div>
+        </section>
+
+        <!-- Artículos destacados -->
+        <section class="featured-articles">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fas fa-star text-primary"></i>
+                            Artículos Destacados
+                        </h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-8">
+                        <article class="featured-article-main">
+                            <div class="article-image">
+                                <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                     alt="Mercados financieros 2024" 
+                                     class="img-fluid rounded">
+                                <div class="article-category">Análisis de Mercados</div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">
+                                    <a href="#" class="article-link">Perspectivas del Mercado para 2024: Oportunidades y Riesgos</a>
+                                </h3>
+                                <p class="article-excerpt">
+                                    Un análisis completo de las tendencias macroeconómicas que definirán los mercados financieros 
+                                    en 2024. Exploramos sectores con mayor potencial y estrategias defensivas.
+                                </p>
+                                <div class="article-meta">
+                                    <div class="author-info">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                             alt="Carlos Martínez" class="author-avatar">
+                                        <div>
+                                            <div class="author-name">Carlos Martínez</div>
+                                            <div class="article-date">15 de Octubre, 2024</div>
+                                        </div>
+                                    </div>
+                                    <div class="article-stats">
+                                        <span class="read-time"><i class="fas fa-clock"></i> 8 min lectura</span>
+                                        <span class="article-likes"><i class="fas fa-heart"></i> 234</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="featured-articles-sidebar">
+                            <article class="featured-article-small">
+                                <div class="article-image-small">
+                                    <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         alt="Estrategias de inversión" class="img-fluid rounded">
+                                    <div class="article-category-small">Estrategias</div>
+                                </div>
+                                <div class="article-content-small">
+                                    <h4><a href="#" class="article-link">Dollar-Cost Averaging: La Estrategia que Funciona</a></h4>
+                                    <div class="article-meta-small">
+                                        <span class="author-name-small">Ana García</span>
+                                        <span class="article-date-small">12 Oct</span>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="featured-article-small">
+                                <div class="article-image-small">
+                                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         alt="Análisis de empresas" class="img-fluid rounded">
+                                    <div class="article-category-small">Análisis</div>
+                                </div>
+                                <div class="article-content-small">
+                                    <h4><a href="#" class="article-link">Cómo Evaluar una Empresa Antes de Invertir</a></h4>
+                                    <div class="article-meta-small">
+                                        <span class="author-name-small">Miguel Torres</span>
+                                        <span class="article-date-small">10 Oct</span>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="featured-article-small">
+                                <div class="article-image-small">
+                                    <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         alt="Gestión de riesgo" class="img-fluid rounded">
+                                    <div class="article-category-small">Riesgo</div>
+                                </div>
+                                <div class="article-content-small">
+                                    <h4><a href="#" class="article-link">Gestión de Riesgo en Carteras de Inversión</a></h4>
+                                    <div class="article-meta-small">
+                                        <span class="author-name-small">Laura Ruiz</span>
+                                        <span class="article-date-small">8 Oct</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categorías del blog -->
+        <section class="blog-categories">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fas fa-tags text-primary"></i>
+                            Categorías
+                        </h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="category-card">
+                            <div class="category-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Análisis de Mercados</h3>
+                            <p>Informes semanales sobre tendencias y movimientos del mercado</p>
+                            <div class="category-stats">
+                                <span class="post-count">45 artículos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="category-card">
+                            <div class="category-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h3>Estrategias de Inversión</h3>
+                            <p>Técnicas y metodologías probadas para invertir mejor</p>
+                            <div class="category-stats">
+                                <span class="post-count">38 artículos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="category-card">
+                            <div class="category-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Educación Financiera</h3>
+                            <p>Conceptos básicos y avanzados explicados de forma simple</p>
+                            <div class="category-stats">
+                                <span class="post-count">52 artículos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="category-card">
+                            <div class="category-icon">
+                                <i class="fas fa-newspaper"></i>
+                            </div>
+                            <h3>Noticias Económicas</h3>
+                            <p>Las últimas noticias que impactan los mercados financieros</p>
+                            <div class="category-stats">
+                                <span class="post-count">67 artículos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter signup -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <div class="newsletter-card">
+                            <div class="newsletter-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h2>Mantente Informado</h2>
+                            <p>Recibe análisis semanales y actualizaciones del mercado directamente en tu correo</p>
+                            <form class="newsletter-form">
+                                <div class="input-group">
+                                    <input type="email" class="form-control" placeholder="Tu dirección de email" required>
+                                    <button type="submit" class="btn btn-primary">
+                                        <i class="fas fa-paper-plane"></i>
+                                        Suscribirse
+                                    </button>
+                                </div>
+                            </form>
+                            <div class="newsletter-benefits">
+                                <div class="benefit-item">
+                                    <i class="fas fa-check text-success"></i>
+                                    <span>Análisis semanal gratuito</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-check text-success"></i>
+                                    <span>Sin spam, cancela cuando quieras</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-check text-success"></i>
+                                    <span>Acceso a contenido exclusivo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bursatech" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">
+                                Tu plataforma líder en educación financiera y análisis bursátil. 
+                                Aprende, practica y domina las finanzas.
+                            </p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="row">
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Cursos</h4>
+                                        <nav aria-label="Enlaces de cursos">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="conceptos-basicos.html" class="footer-link">Conceptos Básicos</a></li>
+                                                <li><a href="analisis-tecnico.html" class="footer-link">Análisis Técnico</a></li>
+                                                <li><a href="analisis-fundamental.html" class="footer-link">Análisis Fundamental</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Herramientas</h4>
+                                        <nav aria-label="Enlaces de herramientas">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="calculadora-basica.html" class="footer-link">Calculadora Básica</a></li>
+                                                <li><a href="herramienta-multi-empresas.html" class="footer-link">Análisis Multi-empresarial</a></li>
+                                                <li><a href="evaluacion-empresas.html" class="footer-link">Evaluación Avanzada</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Soporte</h4>
+                                        <nav aria-label="Enlaces de soporte">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                                                <li><a href="blog.html" class="footer-link">Blog</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">
+                                    &copy; 2024 Bursatech. Todos los derechos reservados.
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="social-links">
+                                    <a href="#" class="social-link" aria-label="Facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="Twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="YouTube">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>

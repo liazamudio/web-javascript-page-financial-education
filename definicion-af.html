@@ -1,160 +1,632 @@
 <!DOCTYPE html>
-<html>
-  <head>
-      <!-- Aquí va información importante pero no visible dentro del navegador -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no"/>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" 
-      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <title>Bursatech - Definición de Análisis Fundamental</title>
-    <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
-    <link rel="stylesheet" type="text/css" href="styles/30101-definicion.css" />
-  </head>
-  <body>
-    <!-- Esto es lo que se verá en el navegador web -->
-      <!-- Header con barra de navegación -->
-      <section class="fixed-header">
-        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-          <div class="container-fluid">
-            <a class="navbar-brand" href="#">
-              <img src="images/coltech-01.png" alt="Coltech"/>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav mx-auto">
-                <li class="nav-item">
-                      <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="00000-blog.html">Blog</a>
-                </li>
-                <li class="nav-item dropdown">
-                      <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                      <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                        Empezar a invertir
-                      </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                        <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                        <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                        <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">Acciones</a></li>
-                        <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">ETFs</a></li>
-                        <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                        <!-- <li><hr class="dropdown-divider"></li> -->
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                      Análisis Técnico
-                    </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Introducción</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                      <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                      <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item dropdown">
-                      <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                        Análisis Fundamental
-                      </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                        <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                        <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                      </ul>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Ejemplos de interpretación
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                    <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                    <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="#">Contacto</a>
-                </li>
-              </ul>
-              <form class="d-flex">
-                <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                  <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                    <button class="btn btn-outline-success" type="submit">Buscar</button>
-                </form>
-              </form>
-            </div>
-          </div>
-        </nav>
-      </section>
-      
-      <section> <!-- Trabajar en el estilo e insertar imágen de ser posible -->
-        <article>
-          <h1>Análisis Fundamental</h1>
-          <h2>Definición</h2>
-          <p>
-              La labor del análisis fundamental comprende en entender a las empresas desde adentro, conocer sus finanzas, estrategias y 
-              perspectivas con la finalidad de poder emitir un juicio sobre el comportamiento de sus acciones o emisiones transaccionadas 
-              en el mercado.
-          </p>
-          <p>
-             Debemos de tener en cuenta que cuando se compran activos financieros, estamos parte de distintas empresas, o entidades
-              públicas, y el comportamiento en el precio de estos instrumentos estará de alguna manera ligado al desempeño operativo de 
-              dichas entidades.
-          </p>
-          <p>
-              Al comprar acciones se compra el derecho a ser dueño y participar de los beneficios que genere una empresa. Es por eso que 
-              adquiere mucha importancia el conocer qué hay en esta entidad de la que uno se vuelve inversionista o accionista.
-          </p>
-          <p>
-              Mas adelante veremos ma sinfoormación de los estados financieros, qué información contiene y cómo interpretarlos. Y también 
-              sabrémos de donde obtendremos información de la estrategia de dichas empresas.
-          </p>
-        </article>
-      </section>
+<html lang="es-MX">
+<head>
+    <!-- Meta tags básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    
+    <!-- SEO Meta Tags -->
+    <title>¿Qué es el Análisis Fundamental? | Definición y Conceptos - Bursatech</title>
+    <meta name="description" content="📊 Aprende qué es el análisis fundamental, sus fundamentos teóricos y cómo aplicarlo para evaluar el valor intrínseco de las empresas e inversiones.">
+    <meta name="keywords" content="análisis fundamental, definición, valor intrínseco, evaluación empresas, fundamentos teóricos, metodología análisis">
+    <meta name="author" content="Bursatech">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Definición del Análisis Fundamental - Bursatech">
+    <meta property="og:description" content="Comprende los fundamentos del análisis fundamental y aprende a evaluar el verdadero valor de las inversiones.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://bursatech.com/definicion-af.html">
+    <meta property="og:image" content="https://bursatech.com/images/og-analisis-fundamental.jpg">
+    <meta property="og:site_name" content="Bursatech">
+    
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- CSS Files -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/navbar-footer.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/course-page.css">
+</head>
 
-    <!-- Pie de página-->
-    <footer>
-      <section class="pie-pagina">
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+    
+    <!-- Header con navegación -->
+    <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Navegación principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html" aria-label="Bursatech - Inicio">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="index.html" role="menuitem">
+                                <i class="fas fa-home" aria-hidden="true"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="conceptos-basicos.html" role="menuitem">
+                                <i class="fas fa-book" aria-hidden="true"></i> Conceptos Básicos
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-tecnico.html" role="menuitem">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i> Análisis Técnico
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link active" href="analisis-fundamental.html" role="menuitem" aria-current="page">
+                                <i class="fas fa-calculator" aria-hidden="true"></i> Análisis Fundamental
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="calculadora-basica.html" role="menuitem">
+                                <i class="fas fa-tools" aria-hidden="true"></i> Herramientas
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="blog.html" role="menuitem">
+                                <i class="fas fa-blog" aria-hidden="true"></i> Blog
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="contacto.html" role="menuitem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i> Contacto
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb-section">
         <div class="container">
-          <div class="row">
-            <div class="col">
-              <h3>Contáctenos también por teléfono ¡Llamanos!</h3>
-              <p>55-xxxx-xxxx</p>
-            </div>
-            <div class="col">
-              <h3>Políticas de venta</h3>
-              <p>Políticas de venta</p>
-              <p>Aviso de privacidad</p>
-              <p>Términos y condiciones</p>
-              <p>Sobre nosotros</p>
-            </div>
-            <div class="col">
-              <h3>Servicios al cliente</h3>
-              <p>Política de devoluciones</p>
-              <p>Solicita tu factura</p>
-              <p>Facturación y formas de pago</p>
-              <p>PROFECO</p>
-            </div>
-          </div>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="analisis-fundamental.html">Análisis Fundamental</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Definición</li>
+                </ol>
+            </nav>
         </div>
-      </section>
+    </section>
+
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        <!-- Hero section -->
+        <section class="course-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <div class="hero-content">
+                            <div class="course-category">
+                                <i class="fas fa-calculator"></i>
+                                Análisis Fundamental
+                            </div>
+                            <h1 class="hero-title">
+                                ¿Qué es el Análisis Fundamental?
+                            </h1>
+                            <p class="hero-subtitle">
+                                Descubre los fundamentos teóricos del análisis fundamental y aprende a 
+                                evaluar el valor intrínseco de las empresas a través de un enfoque metodológico 
+                                basado en datos financieros y económicos.
+                            </p>
+                            <div class="course-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock text-primary"></i>
+                                    <span>Lectura: 15 min</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-signal text-primary"></i>
+                                    <span>Nivel: Intermedio</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users text-primary"></i>
+                                    <span>2,340 estudiantes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="hero-visual">
+                            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Análisis fundamental de empresas" 
+                                 class="img-fluid rounded shadow-lg"
+                                 loading="eager">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contenido del curso -->
+        <section class="course-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <!-- Definición principal -->
+                        <article class="content-section">
+                            <div class="section-header">
+                                <h2>
+                                    <i class="fas fa-lightbulb text-primary"></i>
+                                    Definición del Análisis Fundamental
+                                </h2>
+                            </div>
+                            <div class="section-content">
+                                <div class="definition-card">
+                                    <div class="definition-icon">
+                                        <i class="fas fa-quote-left"></i>
+                                    </div>
+                                    <blockquote class="definition-text">
+                                        El <strong>análisis fundamental</strong> es una metodología de evaluación de inversiones 
+                                        que busca determinar el <em>valor intrínseco</em> de un activo financiero mediante 
+                                        el examen exhaustivo de factores económicos, financieros y cualitativos que pueden 
+                                        influir en su precio.
+                                    </blockquote>
+                                </div>
+                                
+                                <p class="lead">
+                                    A diferencia del análisis técnico, que se enfoca en patrones de precios, 
+                                    el análisis fundamental examina la <strong>salud financiera real</strong> 
+                                    de una empresa y su potencial de crecimiento futuro.
+                                </p>
+                            </div>
+                        </article>
+
+                        <!-- Principios fundamentales -->
+                        <article class="content-section">
+                            <div class="section-header">
+                                <h2>
+                                    <i class="fas fa-foundation text-primary"></i>
+                                    Principios Fundamentales
+                                </h2>
+                            </div>
+                            <div class="section-content">
+                                <div class="principles-grid">
+                                    <div class="principle-card">
+                                        <div class="principle-icon">
+                                            <i class="fas fa-gem"></i>
+                                        </div>
+                                        <h3>Valor Intrínseco</h3>
+                                        <p>
+                                            Todo activo financiero tiene un valor real basado en sus 
+                                            fundamentos económicos, independiente de su precio de mercado.
+                                        </p>
+                                    </div>
+                                    <div class="principle-card">
+                                        <div class="principle-icon">
+                                            <i class="fas fa-balance-scale"></i>
+                                        </div>
+                                        <h3>Eficiencia del Mercado</h3>
+                                        <p>
+                                            Los mercados pueden ser ineficientes a corto plazo, 
+                                            creando oportunidades cuando el precio difiere del valor real.
+                                        </p>
+                                    </div>
+                                    <div class="principle-card">
+                                        <div class="principle-icon">
+                                            <i class="fas fa-chart-line"></i>
+                                        </div>
+                                        <h3>Convergencia</h3>
+                                        <p>
+                                            A largo plazo, el precio de mercado tiende a converger 
+                                            hacia el valor intrínseco del activo.
+                                        </p>
+                                    </div>
+                                    <div class="principle-card">
+                                        <div class="principle-icon">
+                                            <i class="fas fa-search"></i>
+                                        </div>
+                                        <h3>Análisis Integral</h3>
+                                        <p>
+                                            Requiere examinar factores cuantitativos y cualitativos 
+                                            para obtener una visión completa del valor.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Metodología -->
+                        <article class="content-section">
+                            <div class="section-header">
+                                <h2>
+                                    <i class="fas fa-cogs text-primary"></i>
+                                    Metodología del Análisis
+                                </h2>
+                            </div>
+                            <div class="section-content">
+                                <div class="methodology-flow">
+                                    <div class="flow-step">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h4>Análisis Macroeconómico</h4>
+                                            <p>Evaluación del entorno económico general, políticas monetarias y tendencias sectoriales.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flow-arrow">
+                                        <i class="fas fa-arrow-down"></i>
+                                    </div>
+                                    <div class="flow-step">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h4>Análisis Sectorial</h4>
+                                            <p>Estudio de la industria, competencia, regulaciones y perspectivas de crecimiento del sector.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flow-arrow">
+                                        <i class="fas fa-arrow-down"></i>
+                                    </div>
+                                    <div class="flow-step">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h4>Análisis de la Empresa</h4>
+                                            <p>Examen detallado de estados financieros, modelo de negocio y ventajas competitivas.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flow-arrow">
+                                        <i class="fas fa-arrow-down"></i>
+                                    </div>
+                                    <div class="flow-step">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h4>Valoración</h4>
+                                            <p>Aplicación de métodos de valuación para determinar el valor intrínseco del activo.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Enfoques principales -->
+                        <article class="content-section">
+                            <div class="section-header">
+                                <h2>
+                                    <i class="fas fa-compass text-primary"></i>
+                                    Enfoques Principales
+                                </h2>
+                            </div>
+                            <div class="section-content">
+                                <div class="approaches-tabs">
+                                    <ul class="nav nav-tabs" id="approachTabs" role="tablist">
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link active" id="top-down-tab" data-bs-toggle="tab" data-bs-target="#top-down" type="button" role="tab">
+                                                <i class="fas fa-layer-group"></i>
+                                                Top-Down
+                                            </button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="bottom-up-tab" data-bs-toggle="tab" data-bs-target="#bottom-up" type="button" role="tab">
+                                                <i class="fas fa-building"></i>
+                                                Bottom-Up
+                                            </button>
+                                        </li>
+                                    </ul>
+                                    <div class="tab-content" id="approachTabsContent">
+                                        <div class="tab-pane fade show active" id="top-down" role="tabpanel">
+                                            <div class="approach-content">
+                                                <h4>Enfoque Top-Down (De arriba hacia abajo)</h4>
+                                                <p>Comienza con el análisis del entorno macroeconómico y gradualmente se enfoca en sectores específicos y empresas individuales.</p>
+                                                <div class="approach-steps">
+                                                    <div class="step-item">
+                                                        <i class="fas fa-globe"></i>
+                                                        <span>Economía Global</span>
+                                                    </div>
+                                                    <div class="step-arrow">→</div>
+                                                    <div class="step-item">
+                                                        <i class="fas fa-flag"></i>
+                                                        <span>Economía Nacional</span>
+                                                    </div>
+                                                    <div class="step-arrow">→</div>
+                                                    <div class="step-item">
+                                                        <i class="fas fa-industry"></i>
+                                                        <span>Sector Industrial</span>
+                                                    </div>
+                                                    <div class="step-arrow">→</div>
+                                                    <div class="step-item">
+                                                        <i class="fas fa-building"></i>
+                                                        <span>Empresa Individual</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="bottom-up" role="tabpanel">
+                                            <div class="approach-content">
+                                                <h4>Enfoque Bottom-Up (De abajo hacia arriba)</h4>
+                                                <p>Se centra inicialmente en empresas individuales y sus fundamentos, considerando el contexto macroeconómico como secundario.</p>
+                                                <div class="approach-features">
+                                                    <div class="feature-item">
+                                                        <i class="fas fa-microscope text-primary"></i>
+                                                        <div>
+                                                            <h5>Análisis Detallado</h5>
+                                                            <p>Examen exhaustivo de la empresa específica</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="feature-item">
+                                                        <i class="fas fa-shield-alt text-primary"></i>
+                                                        <div>
+                                                            <h5>Ventajas Competitivas</h5>
+                                                            <p>Identificación de fortalezas únicas de la empresa</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="feature-item">
+                                                        <i class="fas fa-chart-area text-primary"></i>
+                                                        <div>
+                                                            <h5>Proyecciones Financieras</h5>
+                                                            <p>Modelos financieros basados en fundamentos específicos</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Diferencias clave -->
+                        <article class="content-section">
+                            <div class="section-header">
+                                <h2>
+                                    <i class="fas fa-exchange-alt text-primary"></i>
+                                    Análisis Fundamental vs. Técnico
+                                </h2>
+                            </div>
+                            <div class="section-content">
+                                <div class="comparison-table">
+                                    <div class="table-responsive">
+                                        <table class="table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Aspecto</th>
+                                                    <th><i class="fas fa-calculator text-primary"></i> Fundamental</th>
+                                                    <th><i class="fas fa-chart-line text-info"></i> Técnico</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td><strong>Enfoque</strong></td>
+                                                    <td>Valor intrínseco de la empresa</td>
+                                                    <td>Patrones de precios y volumen</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Datos Utilizados</strong></td>
+                                                    <td>Estados financieros, ratios, economía</td>
+                                                    <td>Gráficos, indicadores técnicos</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Horizonte Temporal</strong></td>
+                                                    <td>Largo plazo (meses/años)</td>
+                                                    <td>Corto a mediano plazo (días/semanas)</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Objetivo</strong></td>
+                                                    <td>Determinar si está sobre/subvaluada</td>
+                                                    <td>Predecir movimientos de precios</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Fortaleza</strong></td>
+                                                    <td>Comprensión profunda del negocio</td>
+                                                    <td>Timing de entrada y salida</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <div class="col-lg-4">
+                        <aside class="course-sidebar">
+                            <!-- Progreso -->
+                            <div class="sidebar-card">
+                                <h3>
+                                    <i class="fas fa-route text-primary"></i>
+                                    Tu Progreso
+                                </h3>
+                                <div class="progress-info">
+                                    <div class="progress mb-3">
+                                        <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                    <p class="progress-text">1 de 4 lecciones completadas</p>
+                                </div>
+                            </div>
+
+                            <!-- Navegación del curso -->
+                            <div class="sidebar-card">
+                                <h3>
+                                    <i class="fas fa-list text-primary"></i>
+                                    Contenido del Curso
+                                </h3>
+                                <div class="course-navigation">
+                                    <a href="definicion-af.html" class="nav-item active">
+                                        <div class="nav-icon">
+                                            <i class="fas fa-check-circle text-success"></i>
+                                        </div>
+                                        <div class="nav-content">
+                                            <h4>1. Definición</h4>
+                                            <p>Fundamentos teóricos</p>
+                                        </div>
+                                    </a>
+                                    <a href="estados-financieros.html" class="nav-item">
+                                        <div class="nav-icon">
+                                            <i class="fas fa-circle text-muted"></i>
+                                        </div>
+                                        <div class="nav-content">
+                                            <h4>2. Estados Financieros</h4>
+                                            <p>Análisis de reportes</p>
+                                        </div>
+                                    </a>
+                                    <a href="razones-financieras.html" class="nav-item">
+                                        <div class="nav-icon">
+                                            <i class="fas fa-circle text-muted"></i>
+                                        </div>
+                                        <div class="nav-content">
+                                            <h4>3. Razones Financieras</h4>
+                                            <p>Ratios y métricas</p>
+                                        </div>
+                                    </a>
+                                    <a href="valuacion-empresas.html" class="nav-item">
+                                        <div class="nav-icon">
+                                            <i class="fas fa-circle text-muted"></i>
+                                        </div>
+                                        <div class="nav-content">
+                                            <h4>4. Valuación</h4>
+                                            <p>Métodos de valoración</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Recursos adicionales -->
+                            <div class="sidebar-card">
+                                <h3>
+                                    <i class="fas fa-tools text-primary"></i>
+                                    Herramientas
+                                </h3>
+                                <div class="tools-list">
+                                    <a href="calculadora-basica.html" class="tool-item">
+                                        <i class="fas fa-calculator"></i>
+                                        <span>Calculadora Financiera</span>
+                                    </a>
+                                    <a href="analisis-individual.html" class="tool-item">
+                                        <i class="fas fa-chart-bar"></i>
+                                        <span>Análisis Individual</span>
+                                    </a>
+                                    <a href="comparacion-empresas.html" class="tool-item">
+                                        <i class="fas fa-balance-scale"></i>
+                                        <span>Comparación de Empresas</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+
+                <!-- Navegación del curso -->
+                <div class="row">
+                    <div class="col-12">
+                        <nav class="course-navigation-bottom">
+                            <div class="nav-buttons">
+                                <a href="analisis-fundamental.html" class="btn btn-outline-primary">
+                                    <i class="fas fa-arrow-left"></i>
+                                    Curso Principal
+                                </a>
+                                <a href="estados-financieros.html" class="btn btn-primary">
+                                    Siguiente: Estados Financieros
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bursatech" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">
+                                Tu plataforma líder en educación financiera y análisis bursátil. 
+                                Aprende, practica y domina las finanzas.
+                            </p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="row">
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Cursos</h4>
+                                        <nav aria-label="Enlaces de cursos">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="conceptos-basicos.html" class="footer-link">Conceptos Básicos</a></li>
+                                                <li><a href="analisis-tecnico.html" class="footer-link">Análisis Técnico</a></li>
+                                                <li><a href="analisis-fundamental.html" class="footer-link">Análisis Fundamental</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Herramientas</h4>
+                                        <nav aria-label="Enlaces de herramientas">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="calculadora-basica.html" class="footer-link">Calculadora Básica</a></li>
+                                                <li><a href="herramienta-multi-empresas.html" class="footer-link">Análisis Multi-empresarial</a></li>
+                                                <li><a href="evaluacion-empresas.html" class="footer-link">Evaluación Avanzada</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Soporte</h4>
+                                        <nav aria-label="Enlaces de soporte">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                                                <li><a href="blog.html" class="footer-link">Blog</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">
+                                    &copy; 2024 Bursatech. Todos los derechos reservados.
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="social-links">
+                                    <a href="#" class="social-link" aria-label="Facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="Twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="YouTube">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" 
-      integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-  </body>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script src="scripts/course-progress.js" defer></script>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>

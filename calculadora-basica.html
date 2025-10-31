@@ -1,325 +1,495 @@
-<!-- blog.html -->
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta
-            name="viewport"
-            content="width=device-width,initial-scale=1.0,user-scalable=no"
-        />
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-        <title>Bursatech - Ejemplos de interpretación de resultados</title>
-        <link rel="stylesheet" type="text/css" href="styles/30401-ebasAF.css" />
-        <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
-        <script>
-          function inicializar(){
-            let btnSumaBalGral;
-            btnSumaBalGral= document.getElementById("btnSumarBalGral");
-            btnSumaBalGral.addEventListener("click", btnSumaBGClic);
+<html lang="es-MX">
+<head>
+    <!-- Meta tags básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    
+    <!-- SEO Meta Tags -->
+    <title>Calculadoras Financieras | Herramientas de Análisis - Bursatech</title>
+    <meta name="description" content="🧮 Herramientas financieras interactivas: calculadora de ratios, análisis de estados financieros, evaluación de empresas y más. Gratis y fácil de usar.">
+    <meta name="keywords" content="calculadora financiera, ratios financieros, análisis estados financieros, herramientas inversión, calculadora empresarial">
+    <meta name="author" content="Bursatech">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Calculadoras Financieras - Bursatech">
+    <meta property="og:description" content="Herramientas interactivas para análisis financiero. Calcula ratios, evalúa empresas y analiza estados financieros de forma profesional.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bursatech.com/calculadora-basica.html">
+    <meta property="og:image" content="https://bursatech.com/images/og-calculadoras.jpg">
+    <meta property="og:site_name" content="Bursatech">
+    
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- CSS Files -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/navbar-footer.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/education-sections.css">
+    <link rel="stylesheet" href="styles/calculator-tools.css">
+</head>
 
-            let btnSumaEdoRes;
-            btnSumaEdoRes = document.getElementById("btnSumarEdoRes");
-            btnSumaEdoRes.addEventListener("click", btnSumaERClic);
-          }
-            function btnSumaBGClic(){
-              //alert("Hola");
-              let repTotACC = tActCir;
-              document.getElementById("resTotACC").textContent = repTotACC;
-              //let repTotACC = document.getElementById("resTotACC")
-              //let newToACC = document.createTextNode(tActCirc);
-              //repTotACC.appendChild(newToACC);
-
-              let repTotAF = get.getElementById("resTotAF");
-              let repTotAT = get.getElementById("resTotAT");
-              let repTotActivo = get.getElementById("resTotActivo");
-              let repTotPasCP = get.getElementById("resTotPasCP");
-              let repTotPasLP = get.getElementById("resTotPasLP");
-              let repTotPasivo = get.getElementById("resTotPasivo");
-              let repTotCapital = get.getElementById("resTotCapital");
-              let repActivo = get.getElementById("compActivo");
-              let repPasiv = get.getElementById("compPasivo");
-              let repCapital = get.getElementById("compCapital");
-              let repObs = get.getElementById("compObs");
-            }
-            /*function btnSumaERClic() {
-              let =get.getElementById();
-              let =get.getElementById();
-              let =get.getElementById();
-              let =get.getElementById();
-              let =get.getElementById();
-              let =get.getElementById();
-            }*/
-        </script>
-    </head>
-    <body onload="inicializar()">
-      <section class="fixed-header">
-        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-          <div class="container-fluid">
-            <a class="navbar-brand" href="#">
-              <img src="images/coltech-01.png" alt="Coltech"/>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav mx-auto">
-                <li class="nav-item">
-                  <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="00000-blog.html">Blog</a>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Empezar a invertir
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Introducción</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                    <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                    <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                    <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                    <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                    <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                    <li><a class="dropdown-item" href="#">Acciones</a></li>
-                    <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                    <li><a class="dropdown-item" href="#">ETFs</a></li>
-                    <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                      <!-- <li><hr class="dropdown-divider"></li> -->
-                  </ul>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Análisis Técnico
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Introducción</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                    <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                    <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Análisis Fundamental
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Introducción</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                    <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                    <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Ejemplos de interpretación
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                    <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                    <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#">Contacto</a>
-                </li>
-              </ul>
-              <form class="d-flex">
-                <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                  <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                  <button class="btn btn-outline-success" type="submit">Buscar</button>
-                </form>
-              </form>
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+    
+    <!-- Header con navegación -->
+    <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Navegación principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html" aria-label="Bursatech - Inicio">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="index.html" role="menuitem">
+                                <i class="fas fa-home" aria-hidden="true"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="conceptos-basicos.html" role="menuitem">
+                                <i class="fas fa-book" aria-hidden="true"></i> Conceptos Básicos
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-tecnico.html" role="menuitem">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i> Análisis Técnico
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-fundamental.html" role="menuitem">
+                                <i class="fas fa-calculator" aria-hidden="true"></i> Análisis Fundamental
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link active" href="calculadora-basica.html" role="menuitem" aria-current="page">
+                                <i class="fas fa-tools" aria-hidden="true"></i> Herramientas
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="blog.html" role="menuitem">
+                                <i class="fas fa-blog" aria-hidden="true"></i> Blog
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="contacto.html" role="menuitem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i> Contacto
+                            </a>
+                        </li>
+                    </ul>
+                </div>
             </div>
-          </div>
         </nav>
-      </section>
+    </header>
 
-      <section class="main-ebasAF">
-        <article>
-          <h1>Ejemplos de interpretación de resultados</h1>
-          <h2>Análisis Fundamental</h2>
-        </article>
-      </section>
-      <section>
-        <article>
-          <h3>Balance General</h3>
-        </article>
-      </section>
-      <section class="features-balgral">
-        <article><p></p></article>
-            <article><p>Ejemplo 1</p></article><article><p>Ejemplo 2</p></article>
-        <article><h3>Activo</h3></article>
-            <article><p></p></article><article><p></p></article>
-        <article><h4>Activo Corto Plazo</h4></article>
-            <article><p></p></article><article><p></p></article>
-        <article><p>Efectivo</p></article>
-            <article><p>-</p></article><article><input type="number" id ="capEfectivo"></article>
-        <article><p>Cuentas por Cobrar</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capCxC"></article>
-        <article><p>Inventarios</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capInven"></article>
-        <article><h4>Total Activo Corto Plazo</h4></article>
-            <article><h4>-</h4></article><article><h4 id="resTotACC">-</h4></article>
-        <article><h4>Activo Fijo</h4></article>
-            <article><p></p></article><article><p></p></article>
-        <article><p>Planta y equipo</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capPlaEq"></article>
-        <article><p>Edificios</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capEdificios"></article>
-        <article><p>Inversiones</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capInvers"></article>
-        <article><h4>Total Activo Fijo</h4></article>
-            <article><h4>-</h4></article><article><h4 id = "resTotAF">-</h4></article>
-        <article><h4>Activos Intangibles</h4></article>
-            <article><p></p></article><article><p></p></article>
-        <article><p>Marcas</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capMarcas"></article>
-        <article><p>Patentes</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capPatent"></article>
-        <article><p>Crédito Mercantil</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capCreMer"></article>
-        <article><h4>Total Activos Intangibles</h4></article>
-            <article><h4>-</h4></article><article><h4 id = "resTotAT">-</h4></article>
-        <article><h3>Total Activo</h3></article>
-            <article><h3>-</h3></article><article><h3 id = "resTotActivo">-</h3></article>
-        <article><h3>Pasivo</h3></article>
-            <article><p></p></article><article><p></p></article>
-        <article><h4>Pasivo a Corto Plazo</h4></article>
-            <article><p></p></article><article><p></p></article>
-        <article><p>Proveedores</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capProvee"></article>
-        <article><p>Acreedores</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capAcree"></article>
-        <article><p>Deuda Bancaria</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capDBCP"></article>
-        <article><h4>Total Pasivo a Corto Plazo</h4></article>
-            <article><h4>-</h4></article><article><h4 id = "resTotPasCP">-</h4></article>
-        <article><h4>Pasivo de Largo Plazo</h4></article>
-            <article><p></p></article><article><p></p></article>
-        <article><p>Deuda Bancaria</p></article>
-            <article><p>-</p></article><article><input type="number" id ="capDBLP"></article>
-        <article><p>Deuda Bursátil</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capDeuBur"></article>
-        <article><h4>Total Pasivo de Largo Plazo</h4></article>
-            <article><h4>-</h4></article><article><h4 id = "resTotPasLP">-</h4></article>
-        <article><h3>Total Pasivo</h3></article>
-            <article><h3>-</h3></article><article><h3 id="resTotPasivo">-</h3></article>
-        <article><h3>Capital</h3></article>
-            <article><p></p></article><article><p></p></article>
-        <article><p>Capital Contribuido</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capCapCon"></article>
-        <article><p>Utilidades Retenidas</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capUtiRet"></article>
-        <article><h3>Total Capital</h3></article>
-            <article><h3>-</h3></article><article><h3 id="resTotCapital">-</h3></article>
-
-        <article><p></p></article><article><p></p></article><article><p></p></article>
-        <article><p>Resumen</p></article>
-            <article><p>Ejemplo 1</p></article><article><p>Ejemplo 2</p></article>
-        <article><p>Activo (=)</p></article>
-            <article><p>-</p></article><article><p id="compActivo">-</p></article>
-        <article><p>Pasivo</p></article>
-            <article><p>-</p></article><article><p id = "compPasivo">-</p></article>
-        <article><p>(+) Capital)</p></article>
-            <article><p>-</p></article><article><p id = "compCapital">-</p></article>
-        <article><p>Observaciones</p></article>
-            <article><p id="compObs">-</p></article>
-            <a>
-              <button type="submit" class="balGral-boton" id="btnSumarBalGral">
-                Calcular &rarr;
-              </button>
-            </a>
-      </section>
-      <section>
-        <article>
-          <h3>Estado de Resultados</h3>
-        </article>
-      </section>
-
-      <section class="features-EstRes">
-        <article><p>Ingresos:</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capIngresos"></article>
-        <article><p>(-) Costos:</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capCostos"></article>
-        <article><p>(=) Utilidad Bruta:</p></article>
-            <article><p>-</p></article><article><p id = "resUtiBru">-</p></article>
-        <article><p>(-) Gastos:</p></article>
-              <article><p>-</p></article><article><input type="number" id = "capGastos"></article>
-        <article><p>(=) Utilidad Operativa:</p></article>
-            <article><p>-</p></article><article><p id = "resUtiOpe">-</p></article>
-        <article><p>(-) Intereses y Financieros:</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capIntFin"></article>
-        <article><p>(=) Utilidad Antes de Impuestos:</p></article>
-            <article><p>-</p></article><article><p id = "resUAI">-</p></article>
-        <article><p>(-) Impuestos:</p></article>
-            <article><p>-</p></article><article><input type="number" id = "capImpuestos"></article>
-        <article><p>(=) Utilidad Neta:</p></article>
-            <article><p>-</p></article><article><p ir = "resUtiNeta">-</p></article>
-        <article><p>-</p></article>
-            <article><p>-</p></article>
-            <article>
-              <a>
-                <button type="submit" class="estRes-boton" id="btnSumarEdoRes">
-                  Calcular &rarr;
-                </button>
-              </a>
-            </article>
-      </section>
-
-      <section>
-        <article>
-          <h3>Flujo de efectivo</h3>
-          <p>Pendiente</p>
-        </article>
-      </section>
-      <section>
-        <article>
-          <h3>Razones Financieras</h3>
-          <p>Pendiente</p>
-        </article>
-      </section>
-          <!-- Ejemplo de botón
-            <form>
-                <input type="email" />
-                <button type="submit" class="email-boton">
-                    Enviar &rarr;
-                </button>
-            </form>
-          -->
-            <!-- Pie de página-->
-      <footer>
-            <section class="pie-pagina">
-                <div class="container">
-                    <div class="row">
-                        <div class="col">
-                            <h3>Contáctenos también por teléfono ¡Llamanos!</h3>
-                            <p>55-xxxx-xxxx</p>
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        <!-- Hero section -->
+        <section class="tools-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <h1 class="hero-title">
+                                <i class="fas fa-calculator text-primary"></i>
+                                Calculadoras Financieras
+                            </h1>
+                            <p class="hero-subtitle">
+                                Herramientas profesionales para análisis financiero. Calcula ratios, evalúa empresas 
+                                y analiza estados financieros con precisión y facilidad.
+                            </p>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <div class="stat-number">15+</div>
+                                    <div class="stat-label">Calculadoras</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">5000+</div>
+                                    <div class="stat-label">Usuarios Activos</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">100%</div>
+                                    <div class="stat-label">Gratis</div>
+                                </div>
+                            </div>
                         </div>
-                        <div class="col">
-                            <h3>Políticas de venta</h3>
-                            <p>Políticas de venta</p>
-                            <p>Aviso de privacidad</p>
-                            <p>Términos y condiciones</p>
-                            <p>Sobre nosotros</p>
-                        </div>
-                        <div class="col">
-                            <h3>Servicios al cliente</h3>
-                            <p>Política de devoluciones</p>
-                            <p>Solicita tu factura</p>
-                            <p>Facturación y formas de pago</p>
-                            <p>PROFECO</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Calculadoras y análisis financiero" 
+                                 class="img-fluid rounded shadow-lg"
+                                 loading="eager">
                         </div>
                     </div>
                 </div>
-            </section>
-        </footer>
-        <script src="scripts/30401-ebasAF.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-    </body>
+            </div>
+        </section>
+
+        <!-- Calculadoras principales -->
+        <section class="calculators-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fas fa-tools text-primary"></i>
+                            Herramientas Disponibles
+                        </h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <!-- Calculadora de Ratios Financieros -->
+                    <div class="col-lg-6">
+                        <div class="calculator-card">
+                            <div class="calculator-header">
+                                <div class="calculator-icon">
+                                    <i class="fas fa-chart-pie"></i>
+                                </div>
+                                <h3>Calculadora de Ratios Financieros</h3>
+                                <p>Analiza la salud financiera de cualquier empresa con ratios clave</p>
+                            </div>
+                            <div class="calculator-body">
+                                <form class="ratio-calculator" id="ratioForm">
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="activoCirculante" class="form-label">Activo Circulante ($)</label>
+                                            <input type="number" class="form-control" id="activoCirculante" placeholder="100,000">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="pasivoCirculante" class="form-label">Pasivo Circulante ($)</label>
+                                            <input type="number" class="form-control" id="pasivoCirculante" placeholder="50,000">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="inventarios" class="form-label">Inventarios ($)</label>
+                                            <input type="number" class="form-control" id="inventarios" placeholder="20,000">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="ventasNetas" class="form-label">Ventas Netas ($)</label>
+                                            <input type="number" class="form-control" id="ventasNetas" placeholder="500,000">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="utilidadNeta" class="form-label">Utilidad Neta ($)</label>
+                                            <input type="number" class="form-control" id="utilidadNeta" placeholder="50,000">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="patrimonio" class="form-label">Patrimonio ($)</label>
+                                            <input type="number" class="form-control" id="patrimonio" placeholder="200,000">
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn btn-primary w-100 mt-4" onclick="calcularRatios()">
+                                        <i class="fas fa-calculator"></i>
+                                        Calcular Ratios
+                                    </button>
+                                </form>
+                                <div id="ratioResults" class="ratio-results mt-4" style="display: none;">
+                                    <h4>Resultados del Análisis</h4>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <div class="ratio-result-card">
+                                                <div class="ratio-name">Liquidez Corriente</div>
+                                                <div class="ratio-value" id="liquidezCorriente">-</div>
+                                                <div class="ratio-interpretation" id="liquidezInterpretation">-</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="ratio-result-card">
+                                                <div class="ratio-name">Prueba Ácida</div>
+                                                <div class="ratio-value" id="pruebaAcida">-</div>
+                                                <div class="ratio-interpretation" id="acidaInterpretation">-</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="ratio-result-card">
+                                                <div class="ratio-name">ROE</div>
+                                                <div class="ratio-value" id="roe">-</div>
+                                                <div class="ratio-interpretation" id="roeInterpretation">-</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="ratio-result-card">
+                                                <div class="ratio-name">Margen Neto</div>
+                                                <div class="ratio-value" id="margenNeto">-</div>
+                                                <div class="ratio-interpretation" id="margenInterpretation">-</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Calculadora de Valoración -->
+                    <div class="col-lg-6">
+                        <div class="calculator-card">
+                            <div class="calculator-header">
+                                <div class="calculator-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h3>Calculadora de Valoración DCF</h3>
+                                <p>Valora empresas usando el método de flujos de caja descontados</p>
+                            </div>
+                            <div class="calculator-body">
+                                <form class="dcf-calculator" id="dcfForm">
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="flujoCaja" class="form-label">Flujo de Caja Libre ($)</label>
+                                            <input type="number" class="form-control" id="flujoCaja" placeholder="100,000">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="crecimiento" class="form-label">Tasa de Crecimiento (%)</label>
+                                            <input type="number" class="form-control" id="crecimiento" placeholder="5" step="0.1">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="descuento" class="form-label">Tasa de Descuento (%)</label>
+                                            <input type="number" class="form-control" id="descuento" placeholder="10" step="0.1">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="periodos" class="form-label">Períodos de Proyección</label>
+                                            <input type="number" class="form-control" id="periodos" placeholder="5" min="1" max="20">
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="valorTerminal" class="form-label">Múltiplo Valor Terminal</label>
+                                            <input type="number" class="form-control" id="valorTerminal" placeholder="10" step="0.1">
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn btn-success w-100 mt-4" onclick="calcularDCF()">
+                                        <i class="fas fa-chart-area"></i>
+                                        Calcular Valoración
+                                    </button>
+                                </form>
+                                <div id="dcfResults" class="dcf-results mt-4" style="display: none;">
+                                    <h4>Valoración Empresa</h4>
+                                    <div class="valuation-summary">
+                                        <div class="valuation-item">
+                                            <span class="valuation-label">Valor Presente Flujos:</span>
+                                            <span class="valuation-value" id="valorPresente">$0</span>
+                                        </div>
+                                        <div class="valuation-item">
+                                            <span class="valuation-label">Valor Terminal:</span>
+                                            <span class="valuation-value" id="valorTerminalResult">$0</span>
+                                        </div>
+                                        <div class="valuation-item total">
+                                            <span class="valuation-label">Valor Total Empresa:</span>
+                                            <span class="valuation-value" id="valorTotal">$0</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Herramientas adicionales -->
+                <div class="row g-4 mt-4">
+                    <div class="col-12">
+                        <h3 class="text-center mb-4">Herramientas Adicionales</h3>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="tool-card">
+                            <div class="tool-icon">
+                                <i class="fas fa-balance-scale"></i>
+                            </div>
+                            <h4>Comparador de Empresas</h4>
+                            <p>Compara múltiples empresas lado a lado</p>
+                            <a href="comparacion-empresas.html" class="btn btn-outline-primary">
+                                <i class="fas fa-arrow-right"></i>
+                                Usar Herramienta
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="tool-card">
+                            <div class="tool-icon">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                            </div>
+                            <h4>Análisis Estados Financieros</h4>
+                            <p>Carga y analiza estados financieros completos</p>
+                            <a href="estados-financieros.html" class="btn btn-outline-primary">
+                                <i class="fas fa-arrow-right"></i>
+                                Usar Herramienta
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="tool-card">
+                            <div class="tool-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <h4>Evaluación Avanzada</h4>
+                            <p>Análisis completo con múltiples metodologías</p>
+                            <a href="evaluacion-empresas.html" class="btn btn-outline-primary">
+                                <i class="fas fa-arrow-right"></i>
+                                Usar Herramienta
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bursatech" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">
+                                Tu plataforma líder en educación financiera y análisis bursátil. 
+                                Aprende, practica y domina las finanzas.
+                            </p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="row">
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Cursos</h4>
+                                        <nav aria-label="Enlaces de cursos">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="conceptos-basicos.html" class="footer-link">Conceptos Básicos</a></li>
+                                                <li><a href="analisis-tecnico.html" class="footer-link">Análisis Técnico</a></li>
+                                                <li><a href="analisis-fundamental.html" class="footer-link">Análisis Fundamental</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Herramientas</h4>
+                                        <nav aria-label="Enlaces de herramientas">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="calculadora-basica.html" class="footer-link">Calculadora Básica</a></li>
+                                                <li><a href="herramienta-multi-empresas.html" class="footer-link">Análisis Multi-empresarial</a></li>
+                                                <li><a href="evaluacion-empresas.html" class="footer-link">Evaluación Avanzada</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Soporte</h4>
+                                        <nav aria-label="Enlaces de soporte">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                                                <li><a href="blog.html" class="footer-link">Blog</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">
+                                    &copy; 2024 Bursatech. Todos los derechos reservados.
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="social-links">
+                                    <a href="#" class="social-link" aria-label="Facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="Twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="YouTube">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para calculadoras -->
+    <script>
+        function calcularRatios() {
+            const activoCirculante = parseFloat(document.getElementById('activoCirculante').value) || 0;
+            const pasivoCirculante = parseFloat(document.getElementById('pasivoCirculante').value) || 0;
+            const inventarios = parseFloat(document.getElementById('inventarios').value) || 0;
+            const ventasNetas = parseFloat(document.getElementById('ventasNetas').value) || 0;
+            const utilidadNeta = parseFloat(document.getElementById('utilidadNeta').value) || 0;
+            const patrimonio = parseFloat(document.getElementById('patrimonio').value) || 0;
+
+            // Liquidez Corriente
+            const liquidezCorriente = pasivoCirculante > 0 ? (activoCirculante / pasivoCirculante) : 0;
+            document.getElementById('liquidezCorriente').textContent = liquidezCorriente.toFixed(2);
+            document.getElementById('liquidezInterpretation').textContent = 
+                liquidezCorriente >= 2 ? 'Excelente' : liquidezCorriente >= 1.5 ? 'Buena' : liquidezCorriente >= 1 ? 'Aceptable' : 'Deficiente';
+
+            // Prueba Ácida
+            const pruebaAcida = pasivoCirculante > 0 ? ((activoCirculante - inventarios) / pasivoCirculante) : 0;
+            document.getElementById('pruebaAcida').textContent = pruebaAcida.toFixed(2);
+            document.getElementById('acidaInterpretation').textContent = 
+                pruebaAcida >= 1 ? 'Excelente' : pruebaAcida >= 0.8 ? 'Buena' : pruebaAcida >= 0.5 ? 'Aceptable' : 'Deficiente';
+
+            // ROE
+            const roe = patrimonio > 0 ? ((utilidadNeta / patrimonio) * 100) : 0;
+            document.getElementById('roe').textContent = roe.toFixed(2) + '%';
+            document.getElementById('roeInterpretation').textContent = 
+                roe >= 15 ? 'Excelente' : roe >= 10 ? 'Buena' : roe >= 5 ? 'Aceptable' : 'Deficiente';
+
+            // Margen Neto
+            const margenNeto = ventasNetas > 0 ? ((utilidadNeta / ventasNetas) * 100) : 0;
+            document.getElementById('margenNeto').textContent = margenNeto.toFixed(2) + '%';
+            document.getElementById('margenInterpretation').textContent = 
+                margenNeto >= 20 ? 'Excelente' : margenNeto >= 10 ? 'Buena' : margenNeto >= 5 ? 'Aceptable' : 'Deficiente';
+
+            document.getElementById('ratioResults').style.display = 'block';
+        }
+
+        function calcularDCF() {
+            const flujoCaja = parseFloat(document.getElementById('flujoCaja').value) || 0;
+            const crecimiento = parseFloat(document.getElementById('crecimiento').value) / 100 || 0;
+            const descuento = parseFloat(document.getElementById('descuento').value) / 100 || 0;
+            const periodos = parseInt(document.getElementById('periodos').value) || 5;
+            const valorTerminal = parseFloat(document.getElementById('valorTerminal').value) || 10;
+
+            let valorPresente = 0;
+            let flujoActual = flujoCaja;
+
+            // Calcular valor presente de flujos proyectados
+            for (let i = 1; i <= periodos; i++) {
+                flujoActual = flujoActual * (1 + crecimiento);
+                valorPresente += flujoActual / Math.pow(1 + descuento, i);
+            }
+
+            // Calcular valor terminal
+            const valorTerminalResult = (flujoActual * valorTerminal) / Math.pow(1 + descuento, periodos);
+            const valorTotal = valorPresente + valorTerminalResult;
+
+            document.getElementById('valorPresente').textContent = '$' + valorPresente.toLocaleString('en-US', {maximumFractionDigits: 0});
+            document.getElementById('valorTerminalResult').textContent = '$' + valorTerminalResult.toLocaleString('en-US', {maximumFractionDigits: 0});
+            document.getElementById('valorTotal').textContent = '$' + valorTotal.toLocaleString('en-US', {maximumFractionDigits: 0});
+
+            document.getElementById('dcfResults').style.display = 'block';
+        }
+    </script>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>

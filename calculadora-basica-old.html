@@ -1,0 +1,325 @@
+<!-- blog.html -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width,initial-scale=1.0,user-scalable=no"
+        />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+        <title>Bursatech - Ejemplos de interpretación de resultados</title>
+        <link rel="stylesheet" type="text/css" href="styles/30401-ebasAF.css" />
+        <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
+        <script>
+          function inicializar(){
+            let btnSumaBalGral;
+            btnSumaBalGral= document.getElementById("btnSumarBalGral");
+            btnSumaBalGral.addEventListener("click", btnSumaBGClic);
+
+            let btnSumaEdoRes;
+            btnSumaEdoRes = document.getElementById("btnSumarEdoRes");
+            btnSumaEdoRes.addEventListener("click", btnSumaERClic);
+          }
+            function btnSumaBGClic(){
+              //alert("Hola");
+              let repTotACC = tActCir;
+              document.getElementById("resTotACC").textContent = repTotACC;
+              //let repTotACC = document.getElementById("resTotACC")
+              //let newToACC = document.createTextNode(tActCirc);
+              //repTotACC.appendChild(newToACC);
+
+              let repTotAF = get.getElementById("resTotAF");
+              let repTotAT = get.getElementById("resTotAT");
+              let repTotActivo = get.getElementById("resTotActivo");
+              let repTotPasCP = get.getElementById("resTotPasCP");
+              let repTotPasLP = get.getElementById("resTotPasLP");
+              let repTotPasivo = get.getElementById("resTotPasivo");
+              let repTotCapital = get.getElementById("resTotCapital");
+              let repActivo = get.getElementById("compActivo");
+              let repPasiv = get.getElementById("compPasivo");
+              let repCapital = get.getElementById("compCapital");
+              let repObs = get.getElementById("compObs");
+            }
+            /*function btnSumaERClic() {
+              let =get.getElementById();
+              let =get.getElementById();
+              let =get.getElementById();
+              let =get.getElementById();
+              let =get.getElementById();
+              let =get.getElementById();
+            }*/
+        </script>
+    </head>
+    <body onload="inicializar()">
+      <section class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+              <img src="images/coltech-01.png" alt="Coltech"/>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="00000-blog.html">Blog</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+                    Empezar a invertir
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="#">Introducción</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
+                    <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
+                    <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
+                    <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
+                    <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
+                    <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
+                    <li><a class="dropdown-item" href="#">Acciones</a></li>
+                    <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
+                    <li><a class="dropdown-item" href="#">ETFs</a></li>
+                    <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
+                      <!-- <li><hr class="dropdown-divider"></li> -->
+                  </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+                    Análisis Técnico
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="#">Introducción</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
+                    <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
+                    <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+                    Análisis Fundamental
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="#">Introducción</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
+                    <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
+                    <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+                    Ejemplos de interpretación
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
+                    <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
+                    <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Contacto</a>
+                </li>
+              </ul>
+              <form class="d-flex">
+                <form class="form-inline my-2 my-lg-0 actions justify-content-end">
+                  <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
+                  <button class="btn btn-outline-success" type="submit">Buscar</button>
+                </form>
+              </form>
+            </div>
+          </div>
+        </nav>
+      </section>
+
+      <section class="main-ebasAF">
+        <article>
+          <h1>Ejemplos de interpretación de resultados</h1>
+          <h2>Análisis Fundamental</h2>
+        </article>
+      </section>
+      <section>
+        <article>
+          <h3>Balance General</h3>
+        </article>
+      </section>
+      <section class="features-balgral">
+        <article><p></p></article>
+            <article><p>Ejemplo 1</p></article><article><p>Ejemplo 2</p></article>
+        <article><h3>Activo</h3></article>
+            <article><p></p></article><article><p></p></article>
+        <article><h4>Activo Corto Plazo</h4></article>
+            <article><p></p></article><article><p></p></article>
+        <article><p>Efectivo</p></article>
+            <article><p>-</p></article><article><input type="number" id ="capEfectivo"></article>
+        <article><p>Cuentas por Cobrar</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capCxC"></article>
+        <article><p>Inventarios</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capInven"></article>
+        <article><h4>Total Activo Corto Plazo</h4></article>
+            <article><h4>-</h4></article><article><h4 id="resTotACC">-</h4></article>
+        <article><h4>Activo Fijo</h4></article>
+            <article><p></p></article><article><p></p></article>
+        <article><p>Planta y equipo</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capPlaEq"></article>
+        <article><p>Edificios</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capEdificios"></article>
+        <article><p>Inversiones</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capInvers"></article>
+        <article><h4>Total Activo Fijo</h4></article>
+            <article><h4>-</h4></article><article><h4 id = "resTotAF">-</h4></article>
+        <article><h4>Activos Intangibles</h4></article>
+            <article><p></p></article><article><p></p></article>
+        <article><p>Marcas</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capMarcas"></article>
+        <article><p>Patentes</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capPatent"></article>
+        <article><p>Crédito Mercantil</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capCreMer"></article>
+        <article><h4>Total Activos Intangibles</h4></article>
+            <article><h4>-</h4></article><article><h4 id = "resTotAT">-</h4></article>
+        <article><h3>Total Activo</h3></article>
+            <article><h3>-</h3></article><article><h3 id = "resTotActivo">-</h3></article>
+        <article><h3>Pasivo</h3></article>
+            <article><p></p></article><article><p></p></article>
+        <article><h4>Pasivo a Corto Plazo</h4></article>
+            <article><p></p></article><article><p></p></article>
+        <article><p>Proveedores</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capProvee"></article>
+        <article><p>Acreedores</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capAcree"></article>
+        <article><p>Deuda Bancaria</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capDBCP"></article>
+        <article><h4>Total Pasivo a Corto Plazo</h4></article>
+            <article><h4>-</h4></article><article><h4 id = "resTotPasCP">-</h4></article>
+        <article><h4>Pasivo de Largo Plazo</h4></article>
+            <article><p></p></article><article><p></p></article>
+        <article><p>Deuda Bancaria</p></article>
+            <article><p>-</p></article><article><input type="number" id ="capDBLP"></article>
+        <article><p>Deuda Bursátil</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capDeuBur"></article>
+        <article><h4>Total Pasivo de Largo Plazo</h4></article>
+            <article><h4>-</h4></article><article><h4 id = "resTotPasLP">-</h4></article>
+        <article><h3>Total Pasivo</h3></article>
+            <article><h3>-</h3></article><article><h3 id="resTotPasivo">-</h3></article>
+        <article><h3>Capital</h3></article>
+            <article><p></p></article><article><p></p></article>
+        <article><p>Capital Contribuido</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capCapCon"></article>
+        <article><p>Utilidades Retenidas</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capUtiRet"></article>
+        <article><h3>Total Capital</h3></article>
+            <article><h3>-</h3></article><article><h3 id="resTotCapital">-</h3></article>
+
+        <article><p></p></article><article><p></p></article><article><p></p></article>
+        <article><p>Resumen</p></article>
+            <article><p>Ejemplo 1</p></article><article><p>Ejemplo 2</p></article>
+        <article><p>Activo (=)</p></article>
+            <article><p>-</p></article><article><p id="compActivo">-</p></article>
+        <article><p>Pasivo</p></article>
+            <article><p>-</p></article><article><p id = "compPasivo">-</p></article>
+        <article><p>(+) Capital)</p></article>
+            <article><p>-</p></article><article><p id = "compCapital">-</p></article>
+        <article><p>Observaciones</p></article>
+            <article><p id="compObs">-</p></article>
+            <a>
+              <button type="submit" class="balGral-boton" id="btnSumarBalGral">
+                Calcular &rarr;
+              </button>
+            </a>
+      </section>
+      <section>
+        <article>
+          <h3>Estado de Resultados</h3>
+        </article>
+      </section>
+
+      <section class="features-EstRes">
+        <article><p>Ingresos:</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capIngresos"></article>
+        <article><p>(-) Costos:</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capCostos"></article>
+        <article><p>(=) Utilidad Bruta:</p></article>
+            <article><p>-</p></article><article><p id = "resUtiBru">-</p></article>
+        <article><p>(-) Gastos:</p></article>
+              <article><p>-</p></article><article><input type="number" id = "capGastos"></article>
+        <article><p>(=) Utilidad Operativa:</p></article>
+            <article><p>-</p></article><article><p id = "resUtiOpe">-</p></article>
+        <article><p>(-) Intereses y Financieros:</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capIntFin"></article>
+        <article><p>(=) Utilidad Antes de Impuestos:</p></article>
+            <article><p>-</p></article><article><p id = "resUAI">-</p></article>
+        <article><p>(-) Impuestos:</p></article>
+            <article><p>-</p></article><article><input type="number" id = "capImpuestos"></article>
+        <article><p>(=) Utilidad Neta:</p></article>
+            <article><p>-</p></article><article><p ir = "resUtiNeta">-</p></article>
+        <article><p>-</p></article>
+            <article><p>-</p></article>
+            <article>
+              <a>
+                <button type="submit" class="estRes-boton" id="btnSumarEdoRes">
+                  Calcular &rarr;
+                </button>
+              </a>
+            </article>
+      </section>
+
+      <section>
+        <article>
+          <h3>Flujo de efectivo</h3>
+          <p>Pendiente</p>
+        </article>
+      </section>
+      <section>
+        <article>
+          <h3>Razones Financieras</h3>
+          <p>Pendiente</p>
+        </article>
+      </section>
+          <!-- Ejemplo de botón
+            <form>
+                <input type="email" />
+                <button type="submit" class="email-boton">
+                    Enviar &rarr;
+                </button>
+            </form>
+          -->
+            <!-- Pie de página-->
+      <footer>
+            <section class="pie-pagina">
+                <div class="container">
+                    <div class="row">
+                        <div class="col">
+                            <h3>Contáctenos también por teléfono ¡Llamanos!</h3>
+                            <p>55-xxxx-xxxx</p>
+                        </div>
+                        <div class="col">
+                            <h3>Políticas de venta</h3>
+                            <p>Políticas de venta</p>
+                            <p>Aviso de privacidad</p>
+                            <p>Términos y condiciones</p>
+                            <p>Sobre nosotros</p>
+                        </div>
+                        <div class="col">
+                            <h3>Servicios al cliente</h3>
+                            <p>Política de devoluciones</p>
+                            <p>Solicita tu factura</p>
+                            <p>Facturación y formas de pago</p>
+                            <p>PROFECO</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </footer>
+        <script src="scripts/30401-ebasAF.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    </body>
+</html>
