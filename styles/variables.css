@@ -1,25 +1,31 @@
 /* Variables CSS modernas y sistema de diseño */
 
 :root {
-    /* Colores principales */
-    --color-primary: #025157;
-    --color-secondary: #67b54b;
-    --color-accent: chartreuse;
-    --color-navy: navy;
-    --color-background: #fffbf7;
+    /* Colores principales - Paleta educación financiera */
+    --color-primary: #1e40af;        /* Azul profesional y confiable */
+    --color-secondary: #10b981;      /* Verde éxito y crecimiento */
+    --color-accent: #f59e0b;         /* Dorado para destacar */
+    --color-navy: #1e3a8a;          /* Azul más oscuro */
+    --color-background: #f8fafc;     /* Fondo muy suave */
     --color-white: #ffffff;
     
-    /* Colores de texto */
-    --color-text-primary: #343434;
-    --color-text-secondary: #7e7e7e;
-    --color-text-light: #fffbf7;
-    --color-text-muted: #6c757d;
+    /* Colores de texto mejorados para legibilidad */
+    --color-text-primary: #1f2937;   /* Gris oscuro más suave que negro */
+    --color-text-secondary: #6b7280; /* Gris medio para texto secundario */
+    --color-text-light: #f9fafb;     /* Texto claro */
+    --color-text-muted: #9ca3af;     /* Texto atenuado */
     
-    /* Colores de estado */
-    --color-success: #28a745;
-    --color-danger: #dc3545;
-    --color-warning: #ffc107;
-    --color-info: #17a2b8;
+    /* Colores específicos para finanzas */
+    --color-profit: #059669;         /* Verde para ganancias */
+    --color-loss: #dc2626;           /* Rojo para pérdidas */
+    --color-neutral: #6b7280;        /* Gris para neutral */
+    --color-gold: #d97706;           /* Dorado para premium */
+    
+    /* Colores de estado mejorados */
+    --color-success: #10b981;
+    --color-danger: #ef4444;
+    --color-warning: #f59e0b;
+    --color-info: #3b82f6;
     
     /* Tipografía */
     --font-family-primary: 'Alegreya', serif;
