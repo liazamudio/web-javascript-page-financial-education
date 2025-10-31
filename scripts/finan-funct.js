@@ -1,649 +1,795 @@
-/* Funciones predefinidas que podrían ser utiles
-- parsefloat();
-- toFixed();
-- toString();
-*/
+/**
+ * Funciones Financieras Modernizadas - ES6+
+ * Módulo para cálculos de análisis fundamental y técnico
+ * @author Bursatech
+ * @version 2.0.0
+ */
 
-/* ---------------------------------------------------------------------------------------------
-Cuentas de Balance General - En desarrollo*/
-let efectivo;
-let ctasXCob;       /* Cuentas por cobrar */
-let inventario;
-let actCirc;        /* Activo Circulante */
-let plantEq;        /* Planta y equipo */
-let edificios;
-let inversiones;
-let actFijo;        /* Activo Fijo */
-let marcas;
-let patentes;
-let credMerc;       /* Crédito Mercantil */
-let actInt;         /* Activos intangibles */
-let totAct;         /* Total Activo */
-let activo;
-let proveedores;
-let aceedores;
-let deuBanc;        /* Deuda Bancaria */
-let pasCtoPlaz;     /* Pasivo a Corto Plazo */
-let deuBanLP;       /* Deuda Bancaria a Largo Plazo */
-let deuBur;         /* Deuda Bursátil */
-let pasLP;          /* Pasivo de Largo Plazo */
-let totPas;         /* Total Pasivo */
-let pasivo;
-let capContri;      /* Capital Contribuido */
-let utilTRet;       /* Utilidades Retenidas */
-let totCap;         /* Total Capital */
-let capital;
-let capCont;        /* Capital Contable */
+// Funciones utilitarias modernas
+const formatCurrency = (amount, currency = 'MXN') => {
+    return new Intl.NumberFormat('es-MX', {
+        style: 'currency',
+        currency: currency,
+        minimumFractionDigits: 2
+    }).format(amount);
+};
 
-     /* Definición de array */ //Incluirlo después
+const formatPercentage = (value, decimals = 2) => {
+    return new Intl.NumberFormat('es-MX', {
+        style: 'percent',
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals
+    }).format(value);
+};
 
-    /* Funciones */
+const roundToDecimals = (num, decimals = 2) => {
+    return Math.round(num * Math.pow(10, decimals)) / Math.pow(10, decimals);
+};
 
-    /* Activo Circulante o Activo a Corto Plazo */
-actCirc = function activoCirc(efectivo, ctasXCob, inventario) {return efectivo + ctasXCob + inventario;}
-let tActCir = actCirc(efectivo, ctasXCob, inventario);      //console.log(tActCir);
-    /*Activo Fijo */
-actFijo = function activoFijo(plantEq, edificios, inversiones) {return plantEq + edificios + inversiones;}
-let tActFijo = actFijo(plantEq, edificios, inversiones);    //console.log(tActFijo);
-    /* Activo Intangible */
-actInt = function activoInt(marcas, patentes, credMerc){return marcas + patentes + credMerc;}
-let tActInt = actInt(marcas, patentes, credMerc);           //console.log(tActInt);
-    /* Total Activo */
-totAct = function totActivo(tActCir, tActFijo, tActInt) {return tActCir + tActFijo + tActInt;}
-let tTotAct = totAct(tActCir, tActFijo, tActInt);           //console.log(tTotAct)
-    /* Pasivo a Corto Plazo */
-pasCtoPlaz = function pasivoCP(proveedores, aceedores, deuBanc) {return proveedores + aceedores + deuBanc;}
-let tPasCP = pasCtoPlaz(proveedores, aceedores, deuBanc);   //console.log(tPasCP);
-    /*  Determinación del Pasivo de Largo Plazo */
-pasLP = function pasivoLP (deuBanLP, deuBur) {return deuBanLP + deuBur;}
-let tPasLP = pasLP(deuBanLP, deuBur);                       //console.log(tPasLP);
-    /* Determinación del Total Pasivo */
-totPas = function totPasivo(tPasCP, tPasLP) {return tPasCP + tPasLP;}
-let tTotPas = totPas(tPasCP, tPasLP)                        //console.log(tTotPas);
-    /* Determinación del Total Capital */
-totCap = function totCapital(capContri, utilTRet) {return capContri + utilTRet;}
-let tTotCap = totCap(capContri, utilTRet)                   //console.log(tTotCap);
+// ===========================================================================================
+// CUENTAS DE BALANCE GENERAL - Modernizado con ES6+
+// ===========================================================================================
 
-/* Validación de totales*/
-let mensajeBG = function validaTotBG(tTotAct, tTotPas, tTotCap) {return tTotAct = (tTotPas + tTotCap) ? "Las cuentas cuadran" : "Las cuentas no cuadran";}
-let validaBG = mensajeBG(tTotAct, tTotPas, tTotCap);        //console.log(validaBG);
+/**
+ * Clase para manejar datos del Balance General
+ */
+class BalanceGeneral {
+    constructor() {
+        this.activos = {
+            circulante: {
+                efectivo: 0,
+                cuentasPorCobrar: 0,
+                inventario: 0
+            },
+            fijo: {
+                plantaEquipo: 0,
+                edificios: 0,
+                inversiones: 0
+            },
+            intangible: {
+                marcas: 0,
+                patentes: 0,
+                creditoMercantil: 0
+            }
+        };
+        
+        this.pasivos = {
+            cortoplazo: {
+                proveedores: 0,
+                acreedores: 0,
+                deudaBancaria: 0
+            },
+            largoplazo: {
+                deudaBancariaLP: 0,
+                deudaBursatil: 0
+            }
+        };
+        
+        this.capital = {
+            contribuido: 0,
+            utilidadesRetenidas: 0
+        };
+    }
 
-/* ---------------------------------------------------------------------------------------------
-Cuentas de Estado de Resultados - En desarrollo */
-let ingresos;
-let costos;
-let utilBrut;       /* Utilidad Bruta */
-let gastos;
-let utilOper;       /* Utilidad OOerativa */
-let interFinan;     /* Intereses y Financieros */
-let utilAntImp;     /* Utilidad antes de Impuestos */
-let impuestos;
-let utilNeta;       /* Utilidad Neta */
+    // Getters para totales usando arrow functions
+    get activoCirculante() {
+        const { efectivo, cuentasPorCobrar, inventario } = this.activos.circulante;
+        return efectivo + cuentasPorCobrar + inventario;
+    }
 
-    /* definición de array */
-/*Incluirlo después */
+    get activoFijo() {
+        const { plantaEquipo, edificios, inversiones } = this.activos.fijo;
+        return plantaEquipo + edificios + inversiones;
+    }
 
-    /* Definición de funciones */
+    get activoIntangible() {
+        const { marcas, patentes, creditoMercantil } = this.activos.intangible;
+        return marcas + patentes + creditoMercantil;
+    }
 
-/* Utilidad Bruta */
-utilBrut = function utilidadBruta(ingresos, costos){return ingresos - costos;}
-let tUtiBru = utilBrut(ingresos, costos);       //console.log(tUtiBru);
-/* Utilidad Operativa*/
-utilOper = function utilidadOper(tUtiBru, gastos) {return tUtiBru - gastos;}
-let tUtiOpe = utilOper(tUtiBru, gastos);        //console.log(tUtiOpe);
-/* Utilidad Antes de Impuestos */
-utilAntImp = function utilidadAI(tUtiOpe, interFinan) {return tUtiOpe - interFinan;}
-let tUtiAI = utilAntImp(tUtiOpe, interFinan)     //console.log(tUtiAI);
-/* Utilidad Neta */
-utilNeta = function utilidadNeta(tUtiAI, impuestos) {return tUtiAI - impuestos;}
-let tUtiNeta = utilNeta(tUtiAI, impuestos);     /*console.log(tUtiNeta); */
+    get totalActivo() {
+        return this.activoCirculante + this.activoFijo + this.activoIntangible;
+    }
 
-/* ---------------------------------------------------------------------------------------------
-Flujo de efectivo - Pendiente */
-let fluOper;        /* Flujo de Operación */
-let depreAmor;      /* Depreciación y Amortización */
-let intPag;         /* Intereses Pagados */
-let impEFePag;      /* Impuestos fectivamente pagados */
-let cambCapTrab;    /* Cambio en capital de trabajo */
-let fluInv;         /* Flujo de inversión */
-let gtosInv;        /* Gastos de inversión */
-let ingVtaAct;      /* Ingresos por ventas de activos */
-let fluFin;         /* Flujo de Financiamiento */
-let prestamos;
-let ingColAcc;      /* Ingresos por colocación de acciones */
-let pagPres;        /* Pago de prestamos*/
-let pagDiv;         /* Pago de dividendos */
-    /* Definición de array */
-/*Incluirlo después */
+    get pasivoCortoplazo() {
+        const { proveedores, acreedores, deudaBancaria } = this.pasivos.cortoplazo;
+        return proveedores + acreedores + deudaBancaria;
+    }
 
-    /* Definición de funciones */
+    get pasivoLargoplazo() {
+        const { deudaBancariaLP, deudaBursatil } = this.pasivos.largoplazo;
+        return deudaBancariaLP + deudaBursatil;
+    }
 
-/* Flujo de Operación */
-//fluOper = function flowOper(utilOper, depreAmor, intPag, impEFePag, cambCapTrab) {return utilOper + depreAmor - intPag - impEFePag - cambCapTrab;}
-//    console.log(fluOper(utilOper, depreAmor, intPag, impEFePag, cambCapTrab));
+    get totalPasivo() {
+        return this.pasivoCortoplazo + this.pasivoLargoplazo;
+    }
 
-/* Determinación del Flujo de Inversión */
-//fluInv = function flowInv(fluOper, gtosInv, ingVtaAct) {return fluOper - gtosInv + ingVtaAct;}
-//    console.log(fluInv(fluOper, gtosInv, ingVtaAct));
+    get totalCapital() {
+        const { contribuido, utilidadesRetenidas } = this.capital;
+        return contribuido + utilidadesRetenidas;
+    }
 
-/* Determinación del Flujo de Financiamiento */
-//fluFin = function flowFin(fluInv, prestamos, ingColAcc, pagPres, pagDiv) {return fluInv + prestamos + ingColAcc - pagPres - pagDiv;}
-//console.log(fluFin(fluInv, prestamos, ingColAcc, pagPres, pagDiv));
+    // Validación del balance
+    validateBalance() {
+        const isBalanced = Math.abs(this.totalActivo - (this.totalPasivo + this.totalCapital)) < 0.01;
+        return {
+            isBalanced,
+            message: isBalanced ? "✅ Las cuentas cuadran" : "❌ Las cuentas no cuadran",
+            totalActivo: this.totalActivo,
+            totalPasivoCapital: this.totalPasivo + this.totalCapital,
+            diferencia: this.totalActivo - (this.totalPasivo + this.totalCapital)
+        };
+    }
 
-/* ---------------------------------------------------------------------------------------------
-Razones financieras - Pendiente */
-    /* Definición de variables */
-
-//let mgnCostos;      /* Margen de Costos */
-//let mgnBruto;       /* Margen Bruto */
-//let mgnGastos;      /* Margen de Gastos */
-//let mgnOper;        /* Margen Operativo */
-//let mgnFin;         /* Margen Financiero */
-//let mgnFinanEF;     /* Margen Financiero en empresas financieras*/
-//let mgnUAI;         /* Margen de Utilidad Antes de Impuestos */
-//let mgnNeto;        /* Margen de Utilidad Neta */
-//let ARTO;           /* Rotación de Cuentas por Cobrar */
-
-//let diasCxC;        /* Días de Cuentas por Cobrar */
-//let ITO;            /* Rotación de Inventarios */
-
-//let diasInven;      /* Días de inventario */
-//let APTO            /* Rotación de Proveedores */
-
-//let diasProveed;    /* Días de Proveedores */
-//let currRatio;      /* Current Ratio */
-//let prueAcido;      /* Prueba del Ácido */
-//let cobInt;         /* Cobertura de Intereses */
-//let intereses;
-//let apalancamiento;
-//let rotActivos;     /* Rotación Activos */
-//let RetorCap;       /* Retorno sobre Capital */
-
-
-    /*Definición de funciones */
-        /* Rentabilidad */
-            /* Margen de Costos */
-//mgnCostos = function margCostos(costos, ingresos) {return costos / ingresos;}
-//    console.log(mgnCostos(costos, ingresos));
-            /* Margen Bruto */
-//mgnBruto = function margBruto(utilBrut, ingresos) {return utilBrut / ingresos;}
-//    console.log(mgnBruto(utilBrut, ingresos))
-            /* Margen de Gastos */
-//mgnGastos = function margGastos(gastos, ingresos) {return gastos / ingresos;}
-//    console.log(mgnGastos(gastos, ingresos));
-            /* Margen Operativo */
-//mgnOper = function margOper(utilOper, ingresos) {return utilOper / ingresos;}
-//    console.log(mgnOper(utilOper, ingresos));
-            /* Margen Financiero */
-//mgnFin = function margFin(interFinan, ingresos) {return interFinan / ingresos;}
-//    console.log(mgnFin(interFinan, ingresos));
-            /* */
-//mgnUAI = function margUAI(utilAntImp, ingresos) {return utilAntImp / ingresos;}
-//    console.log(mgnUAI(utilAntImp, ingresos));
-            /* */
-//let mgnImp = function margImp(impuestos, ingresos) {return impuestos / ingresos;}
-//    console.log(mgnImp(impuestos, ingresos));
-            /* Margen Neto */
-//mgnNeto = function margNeto(utilNeta, ingresos) {return utilNeta / ingresos;}
-//    console.log(mgnNeto(utilNeta, ingresos));
-            /* Validación del Margen Neto */
-//let mensajeVMN = function validaTotales(utilNeta) {return utilNeta < 0 ? "Rentabilidad Negativa" : "Rentabilidad Positiva";}
-//    console.log(mensajeVMN(utilNeta));
-        /* Manejo de activos */
-            /* Rotación de Cuentas por Cobrar */
-//ARTO = function razonCxC(ingresos, ctasXCob) {return ingresos / ctasXCob;}
-//    console.log(ARTO(ingresos, ctasXCob));
-            /* Días de Cuentas por Cobrar */
-//diasCxC = function díasCxC(ARTO) {return 365 / ARTO;}
-//    console.log(diasCxC(ARTO));
-            /* Rotación de Inventario */
-//ITO = function razonInven(costos, inventario) {return costos / inventario;}
-//    console.log(ITO(costos, inventario));
-            /* Días de Inventario */
-//diasInven = function razonInven(ITO) {return 365 / ITO;}
-//    console.log(diasInven(ITO));
-            /* Rotación de Proveedores */
-//APTO = function razonProvee(costos, proveedores) {return costos / proveedores;}
-//    console.log(APTO(costos, proveedores));
-            /* Días de Proveedores */
-//diasProveed = function razonProvee(APTO) {return 365 /APTO;}
-//    console.log(diasProveed(APTO));
-        /* Deuda y Liquidez */
-            /* Current Ratio */
-//currRatio = function currentRatio(actCirc, pasCtoPlaz) {return actCirc / pasCtoPlaz;}
-//    console.log(currRatio(actCirc, pasCtoPlaz));
-            /* Prueba del Ácido */
-//prueAcido = function pruebaAcido(actCirc, inventario, pasCtoPlaz) {return (actCirc - inventario) / pasCtoPlaz;}
-//    console.log(prueAcido(actCirc, inventario, pasCtoPlaz));
-            /* Cobertura de Intereses */
-//cobInt = function coberInter(utilOper, intereses) {return utilOper / intereses;}
-//    console.log(cobInt(utilOper, intereses));
-            /* Apalancamiento */
-//apalancamiento = function apalanc(activo, capital) {return activo / capital;}
-//   console.log(apalancamiento(activo, capital));
-            /* Margen Neto */
-//let mgNeto = function MargNet(utilNeta, ingresos) {return utilNeta / ingresos;}
-//    console.log(mgNeto(utilNeta, ingresos)) 
-            /* Eficiencia de Activos */
-//let eficAct = function efictActivos(ingresos, activo) {return ingresos / activo;}
-//    console.log(eficAct(ingresos, activo));
-            /* Estructura de capital */
-//let structCap = function structCapital(activo, capital) {return activo / capital;}
-//    console.log(structCap(activo, capital));
-            /* Retorno sobre inversión */
-//let returnCap = function retunCapital(mgNeto, eficAct, structCap) {return mgNeto * eficAct * structCap;}
-//    console.log(returnCap(mgNeto, eficAct, structCap, returnCap));
-
-/* ---------------------------------------------------------------------------------------------
-Análisis multi empresarial */
-/* Análisis multi empresarial -Comparación entre empresas */        /* En desarrollo */
-/* mgnFinanEF = intCob / intPag; */
-
-/* Definición de arrays */
-
-const arrEmpresaCE = [
-    {id:1, renta : 0, manejoAct: 0, apalan: 0, retInv:0},
-    {id:2, renta : 0, manejoAct: 0, apalan: 0, retInv:0},
-    {id:3, renta : 0, manejoAct: 0, apalan: 0, retInv:0}
-];
-
-/* Donde:
-0 - Rentabilidad
-1 - Manejo de activos
-2 - Apalancamiento
-3 - Retorno sobre inversión
-Buscar el elemento que tenga el elemento en cuestion mas recomendable y al final aplicar el ejemplo filter para almacenar el elemento en un nuevo arreglo */
-
-const arrRentab = arrEmpresaCE.map (product => {return product.renta;});
-//console.log(arrRentab);
-
-function mayRenta(arrRentab){
-    var al = arrRentab.length;
-    maximum = arrRentab[al-1];
-    while (al--){
-        if(arrRentab[al] > maximum){
-            maximum = arrRentab[al]
+    // Método para actualizar valores usando destructuring
+    updateActivos(tipo, valores) {
+        if (this.activos[tipo]) {
+            this.activos[tipo] = { ...this.activos[tipo], ...valores };
         }
     }
-            return maximum;
-};
-let rentaMayor = mayRenta(arrRentab);
-let mayorRenta = rentaMayor;          //console.log(rentaMayor)
 
-const arrManAct = arrEmpresaCE.map (product => {return product.manejoAct;});
-//console.log(arrManAct);
-
-function mayManAct(arrManAct){
-    var al = arrManAct.length;
-    maximum = arrManAct[al-1];
-    while (al--){
-        if(arrManAct[al] > maximum){
-            maximum = arrManAct[al]
+    updatePasivos(tipo, valores) {
+        if (this.pasivos[tipo]) {
+            this.pasivos[tipo] = { ...this.pasivos[tipo], ...valores };
         }
     }
-            return maximum;
-};
-let manActMay = mayManAct(arrManAct);
-let mayorActMay = manActMay;            //console.log(manActMay)
 
-const arrApal = arrEmpresaCE.map (product => {return product.apalan;});
-//console.log(arrApal);
+    updateCapital(valores) {
+        this.capital = { ...this.capital, ...valores };
+    }
+}
 
-function minApal(arrApal){
-    var al = arrApal.length;
-    minimum = arrApal[al-1];
-    while (al--){
-        if(arrApal[al] < minimum){
-            minimum = arrApal[al]
+// ===========================================================================================
+// ESTADO DE RESULTADOS - Modernizado con ES6+
+// ===========================================================================================
+
+/**
+ * Clase para manejar el Estado de Resultados
+ */
+class EstadoResultados {
+    constructor(datosIniciales = {}) {
+        const {
+            ingresos = 0,
+            costos = 0,
+            gastos = 0,
+            interesesFinancieros = 0,
+            impuestos = 0
+        } = datosIniciales;
+
+        this.ingresos = ingresos;
+        this.costos = costos;
+        this.gastos = gastos;
+        this.interesesFinancieros = interesesFinancieros;
+        this.impuestos = impuestos;
+    }
+
+    get utilidadBruta() {
+        return this.ingresos - this.costos;
+    }
+
+    get utilidadOperativa() {
+        return this.utilidadBruta - this.gastos;
+    }
+
+    get utilidadAntesImpuestos() {
+        return this.utilidadOperativa - this.interesesFinancieros;
+    }
+
+    get utilidadNeta() {
+        return this.utilidadAntesImpuestos - this.impuestos;
+    }
+
+    // Márgenes calculados con arrow functions
+    get margenes() {
+        const ingresos = this.ingresos || 1; // Evitar división por cero
+        
+        return {
+            costos: this.costos / ingresos,
+            bruto: this.utilidadBruta / ingresos,
+            gastos: this.gastos / ingresos,
+            operativo: this.utilidadOperativa / ingresos,
+            financiero: this.interesesFinancieros / ingresos,
+            antesImpuestos: this.utilidadAntesImpuestos / ingresos,
+            neto: this.utilidadNeta / ingresos
+        };
+    }
+
+    // Análisis de rentabilidad
+    getRentabilityAnalysis() {
+        const { neto } = this.margenes;
+        
+        let status, recommendation;
+        
+        if (neto < 0) {
+            status = "❌ Rentabilidad Negativa";
+            recommendation = "Revisar estructura de costos y gastos";
+        } else if (neto < 0.05) {
+            status = "⚠️ Rentabilidad Baja";
+            recommendation = "Optimizar márgenes operativos";
+        } else if (neto < 0.15) {
+            status = "✅ Rentabilidad Aceptable";
+            recommendation = "Mantener eficiencia operativa";
+        } else {
+            status = "🚀 Rentabilidad Excelente";
+            recommendation = "Considerar estrategias de crecimiento";
+        }
+
+        return {
+            status,
+            recommendation,
+            margenNeto: formatPercentage(neto),
+            utilidadNeta: formatCurrency(this.utilidadNeta)
+        };
+    }
+}
+
+// ===========================================================================================
+// RAZONES FINANCIERAS - Modernizado con ES6+
+// ===========================================================================================
+
+/**
+ * Clase para calcular razones financieras
+ */
+class RazonesFinancieras {
+    constructor(balanceGeneral, estadoResultados) {
+        this.bg = balanceGeneral;
+        this.er = estadoResultados;
+    }
+
+    // Razones de liquidez
+    get liquidez() {
+        const activoCirculante = this.bg.activoCirculante || 1;
+        const pasivoCortoplazo = this.bg.pasivoCortoplazo || 1;
+        const inventario = this.bg.activos.circulante.inventario || 0;
+
+        return {
+            currentRatio: activoCirculante / pasivoCortoplazo,
+            pruebaAcida: (activoCirculante - inventario) / pasivoCortoplazo,
+            interpretation: this.interpretLiquidity(activoCirculante / pasivoCortoplazo)
+        };
+    }
+
+    // Razones de actividad
+    get actividad() {
+        const ingresos = this.er.ingresos || 1;
+        const costos = this.er.costos || 1;
+        const cuentasPorCobrar = this.bg.activos.circulante.cuentasPorCobrar || 1;
+        const inventario = this.bg.activos.circulante.inventario || 1;
+        const proveedores = this.bg.pasivos.cortoplazo.proveedores || 1;
+
+        const rotacionCxC = ingresos / cuentasPorCobrar;
+        const rotacionInventario = costos / inventario;
+        const rotacionProveedores = costos / proveedores;
+
+        return {
+            rotacionCuentasPorCobrar: rotacionCxC,
+            diasCuentasPorCobrar: 365 / rotacionCxC,
+            rotacionInventario: rotacionInventario,
+            diasInventario: 365 / rotacionInventario,
+            rotacionProveedores: rotacionProveedores,
+            diasProveedores: 365 / rotacionProveedores,
+            cicloCaja: (365 / rotacionCxC) + (365 / rotacionInventario) - (365 / rotacionProveedores)
+        };
+    }
+
+    // Razones de apalancamiento
+    get apalancamiento() {
+        const totalActivo = this.bg.totalActivo || 1;
+        const totalPasivo = this.bg.totalPasivo || 0;
+        const totalCapital = this.bg.totalCapital || 1;
+        const utilidadOperativa = this.er.utilidadOperativa || 1;
+        const intereses = this.er.interesesFinancieros || 1;
+
+        return {
+            endeudamiento: totalPasivo / totalActivo,
+            apalancamiento: totalActivo / totalCapital,
+            coberturaIntereses: utilidadOperativa / intereses,
+            interpretation: this.interpretLeverage(totalPasivo / totalActivo)
+        };
+    }
+
+    // Interpretaciones usando métodos privados
+    interpretLiquidity(ratio) {
+        if (ratio < 1) return "⚠️ Liquidez baja - Riesgo de insolvencia";
+        if (ratio < 1.5) return "✅ Liquidez aceptable";
+        if (ratio < 2) return "✅ Liquidez buena";
+        return "💰 Liquidez excelente";
+    }
+
+    interpretLeverage(ratio) {
+        if (ratio < 0.3) return "✅ Bajo endeudamiento - Conservador";
+        if (ratio < 0.5) return "✅ Endeudamiento moderado";
+        if (ratio < 0.7) return "⚠️ Endeudamiento alto";
+        return "❌ Endeudamiento muy alto - Riesgo";
+    }
+
+    // Reporte completo
+    getCompleteReport() {
+        return {
+            empresa: "Análisis Financiero",
+            fecha: new Date().toLocaleDateString('es-MX'),
+            liquidez: this.liquidez,
+            actividad: this.actividad,
+            apalancamiento: this.apalancamiento,
+            rentabilidad: this.er.margenes
+        };
+    }
+}
+
+// ===========================================================================================
+// ANÁLISIS MULTI-EMPRESARIAL - Modernizado con ES6+
+// ===========================================================================================
+
+/**
+ * Clase para comparar múltiples empresas
+ */
+class AnalisisMultiEmpresarial {
+    constructor() {
+        this.empresas = new Map();
+    }
+
+    // Agregar empresa usando Map para mejor performance
+    agregarEmpresa(id, datos) {
+        const empresa = {
+            id,
+            nombre: datos.nombre || `Empresa ${id}`,
+            ...datos,
+            timestamp: new Date()
+        };
+        this.empresas.set(id, empresa);
+        return this;
+    }
+
+    // Obtener empresas usando destructuring y spread operator
+    getEmpresas() {
+        return [...this.empresas.values()];
+    }
+
+    // Ranking por criterio usando funciones de orden superior
+    getRanking(criterio) {
+        const empresas = this.getEmpresas();
+        
+        const rankings = {
+            rentabilidad: (a, b) => (b.margenNeto || 0) - (a.margenNeto || 0),
+            liquidez: (a, b) => (b.currentRatio || 0) - (a.currentRatio || 0),
+            eficiencia: (a, b) => (b.rotacionActivos || 0) - (a.rotacionActivos || 0),
+            valoracion: (a, b) => (a.precioUtilidad || Infinity) - (b.precioUtilidad || Infinity)
+        };
+
+        if (!rankings[criterio]) {
+            throw new Error(`Criterio "${criterio}" no válido`);
+        }
+
+        return empresas.sort(rankings[criterio]);
+    }
+
+    // Análisis estadístico usando reduce
+    getEstadisticas(campo) {
+        const valores = this.getEmpresas()
+            .map(empresa => empresa[campo])
+            .filter(valor => typeof valor === 'number' && !isNaN(valor));
+
+        if (valores.length === 0) return null;
+
+        const estadisticas = valores.reduce((acc, valor) => {
+            acc.suma += valor;
+            acc.min = Math.min(acc.min, valor);
+            acc.max = Math.max(acc.max, valor);
+            return acc;
+        }, { suma: 0, min: Infinity, max: -Infinity });
+
+        return {
+            ...estadisticas,
+            promedio: estadisticas.suma / valores.length,
+            mediana: this.calcularMediana(valores),
+            count: valores.length
+        };
+    }
+
+    // Método privado para calcular mediana
+    calcularMediana(valores) {
+        const sorted = [...valores].sort((a, b) => a - b);
+        const middle = Math.floor(sorted.length / 2);
+        
+        return sorted.length % 2 === 0
+            ? (sorted[middle - 1] + sorted[middle]) / 2
+            : sorted[middle];
+    }
+
+    // Filtros dinámicos usando métodos de array ES6+
+    filtrarEmpresas(filtros = {}) {
+        return this.getEmpresas().filter(empresa => {
+            return Object.entries(filtros).every(([campo, condicion]) => {
+                const valor = empresa[campo];
+                
+                if (typeof condicion === 'function') {
+                    return condicion(valor);
+                }
+                
+                if (typeof condicion === 'object' && condicion !== null) {
+                    const { min, max } = condicion;
+                    return (!min || valor >= min) && (!max || valor <= max);
+                }
+                
+                return valor === condicion;
+            });
+        });
+    }
+
+    // Reporte de comparación mejorado
+    generarReporteComparativo() {
+        const empresas = this.getEmpresas();
+        
+        if (empresas.length === 0) {
+            return { error: "No hay empresas para comparar" };
+        }
+
+        const rankings = {
+            porRentabilidad: this.getRanking('rentabilidad'),
+            porLiquidez: this.getRanking('liquidez'),
+            porEficiencia: this.getRanking('eficiencia'),
+            porValoracion: this.getRanking('valoracion')
+        };
+
+        const estadisticas = {
+            margenNeto: this.getEstadisticas('margenNeto'),
+            currentRatio: this.getEstadisticas('currentRatio'),
+            precioUtilidad: this.getEstadisticas('precioUtilidad')
+        };
+
+        return {
+            resumen: {
+                totalEmpresas: empresas.length,
+                fechaAnalisis: new Date().toLocaleDateString('es-MX')
+            },
+            rankings,
+            estadisticas,
+            recomendaciones: this.generarRecomendaciones(rankings)
+        };
+    }
+
+    // Recomendaciones automáticas
+    generarRecomendaciones(rankings) {
+        const recomendaciones = [];
+        
+        if (rankings.porRentabilidad.length > 0) {
+            const mejorRentabilidad = rankings.porRentabilidad[0];
+            recomendaciones.push({
+                tipo: 'rentabilidad',
+                mensaje: `${mejorRentabilidad.nombre} muestra la mejor rentabilidad con ${formatPercentage(mejorRentabilidad.margenNeto || 0)}`,
+                empresa: mejorRentabilidad.id
+            });
+        }
+
+        if (rankings.porValoracion.length > 0) {
+            const mejorValoracion = rankings.porValoracion[0];
+            if (mejorValoracion.precioUtilidad && mejorValoracion.precioUtilidad < 15) {
+                recomendaciones.push({
+                    tipo: 'valoracion',
+                    mensaje: `${mejorValoracion.nombre} está subvaluada con P/E de ${mejorValoracion.precioUtilidad.toFixed(2)}`,
+                    empresa: mejorValoracion.id
+                });
+            }
+        }
+
+        return recomendaciones;
+    }
+}
+
+// ===========================================================================================
+// VALUACIÓN EMPRESARIAL - Modernizado con ES6+
+// ===========================================================================================
+
+/**
+ * Clase para valuación empresarial usando múltiplos
+ */
+class ValuacionEmpresarial {
+    constructor(datosEmpresa = {}) {
+        this.datos = {
+            numAcciones: 0,
+            precioAccion: 0,
+            ventas12M: 0,
+            utilidades12M: 0,
+            ebitda: 0,
+            deudaNeta: 0,
+            valorLibros: 0,
+            ...datosEmpresa
+        };
+    }
+
+    // Getters para cálculos básicos
+    get valorCapitalizacion() {
+        return this.datos.numAcciones * this.datos.precioAccion;
+    }
+
+    get enterpriseValue() {
+        return this.valorCapitalizacion + this.datos.deudaNeta;
+    }
+
+    // Múltiplos de valuación
+    get multiplos() {
+        const { ventas12M, utilidades12M, ebitda, valorLibros } = this.datos;
+        const valorCap = this.valorCapitalizacion;
+        const ev = this.enterpriseValue;
+
+        return {
+            precioVentas: ventas12M ? valorCap / ventas12M : null,
+            precioUtilidad: utilidades12M ? valorCap / utilidades12M : null,
+            evEbitda: ebitda ? ev / ebitda : null,
+            precioValorLibros: valorLibros ? valorCap / valorLibros : null
+        };
+    }
+
+    // Interpretación de múltiplos
+    interpretarMultiplos() {
+        const { precioUtilidad, evEbitda, precioVentas } = this.multiplos;
+        const interpretaciones = [];
+
+        if (precioUtilidad !== null) {
+            let interpretacion = "";
+            if (precioUtilidad < 10) interpretacion = "📈 Posiblemente subvaluada";
+            else if (precioUtilidad < 20) interpretacion = "✅ Valuación razonable";
+            else if (precioUtilidad < 30) interpretacion = "⚠️ Posiblemente sobrevaluada";
+            else interpretacion = "❌ Significativamente sobrevaluada";
+
+            interpretaciones.push({
+                multiplo: "P/E",
+                valor: precioUtilidad.toFixed(2),
+                interpretacion
+            });
+        }
+
+        if (evEbitda !== null) {
+            let interpretacion = "";
+            if (evEbitda < 8) interpretacion = "📈 Atractiva para compra";
+            else if (evEbitda < 15) interpretacion = "✅ Valuación apropiada";
+            else interpretacion = "⚠️ Podría estar cara";
+
+            interpretaciones.push({
+                multiplo: "EV/EBITDA",
+                valor: evEbitda.toFixed(2),
+                interpretacion
+            });
+        }
+
+        return interpretaciones;
+    }
+
+    // Valuación usando múltiplos de comparables
+    valuarConComparables(multiplosPromedio) {
+        const { ventas12M, utilidades12M, ebitda } = this.datos;
+        const valuaciones = {};
+
+        if (multiplosPromedio.precioVentas && ventas12M) {
+            valuaciones.porVentas = {
+                valorEstimado: ventas12M * multiplosPromedio.precioVentas,
+                precioAccionEstimado: (ventas12M * multiplosPromedio.precioVentas) / this.datos.numAcciones
+            };
+        }
+
+        if (multiplosPromedio.precioUtilidad && utilidades12M) {
+            valuaciones.porUtilidades = {
+                valorEstimado: utilidades12M * multiplosPromedio.precioUtilidad,
+                precioAccionEstimado: (utilidades12M * multiplosPromedio.precioUtilidad) / this.datos.numAcciones
+            };
+        }
+
+        if (multiplosPromedio.evEbitda && ebitda) {
+            const evEstimado = ebitda * multiplosPromedio.evEbitda;
+            valuaciones.porEbitda = {
+                enterpriseValueEstimado: evEstimado,
+                valorEstimado: evEstimado - this.datos.deudaNeta,
+                precioAccionEstimado: (evEstimado - this.datos.deudaNeta) / this.datos.numAcciones
+            };
+        }
+
+        return valuaciones;
+    }
+}
+
+// ===========================================================================================
+// CALCULADORA FINANCIERA MODERNA
+// ===========================================================================================
+
+/**
+ * Clase principal que integra todos los cálculos
+ */
+class CalculadoraFinanciera {
+    constructor() {
+        this.balanceGeneral = new BalanceGeneral();
+        this.estadoResultados = null;
+        this.razonesFinancieras = null;
+        this.analisisMulti = new AnalisisMultiEmpresarial();
+        this.valuacion = null;
+    }
+
+    // Configurar datos de la empresa
+    configurarEmpresa(datosBalance, datosResultados, datosValuacion = {}) {
+        // Configurar balance general
+        if (datosBalance.activos) {
+            Object.entries(datosBalance.activos).forEach(([tipo, valores]) => {
+                this.balanceGeneral.updateActivos(tipo, valores);
+            });
+        }
+
+        if (datosBalance.pasivos) {
+            Object.entries(datosBalance.pasivos).forEach(([tipo, valores]) => {
+                this.balanceGeneral.updatePasivos(tipo, valores);
+            });
+        }
+
+        if (datosBalance.capital) {
+            this.balanceGeneral.updateCapital(datosBalance.capital);
+        }
+
+        // Configurar estado de resultados
+        this.estadoResultados = new EstadoResultados(datosResultados);
+
+        // Configurar razones financieras
+        this.razonesFinancieras = new RazonesFinancieras(
+            this.balanceGeneral,
+            this.estadoResultados
+        );
+
+        // Configurar valuación
+        this.valuacion = new ValuacionEmpresarial(datosValuacion);
+
+        return this;
+    }
+
+    // Generar reporte completo
+    async generarReporteCompleto() {
+        try {
+            const balance = this.balanceGeneral.validateBalance();
+            const rentabilidad = this.estadoResultados.getRentabilityAnalysis();
+            const razones = this.razonesFinancieras.getCompleteReport();
+            const multiplos = this.valuacion?.interpretarMultiplos() || [];
+
+            return {
+                timestamp: new Date().toISOString(),
+                empresa: "Análisis Financiero Completo",
+                balance,
+                rentabilidad,
+                razones,
+                valuacion: {
+                    multiplos,
+                    valorCapitalizacion: formatCurrency(this.valuacion?.valorCapitalizacion || 0),
+                    enterpriseValue: formatCurrency(this.valuacion?.enterpriseValue || 0)
+                },
+                recomendaciones: this.generarRecomendaciones()
+            };
+        } catch (error) {
+            console.error('Error generando reporte:', error);
+            throw new Error(`Error en análisis financiero: ${error.message}`);
         }
     }
-    return minimum;
-};
-let apalMen = minApal(arrApal);
-let menApal = apalMen;                  //console.log(apalMen)
 
-const arrRetInv = arrEmpresaCE.map (product => {return product.retInv;});
-//console.log(arrRetInv);
+    // Generar recomendaciones automáticas
+    generarRecomendaciones() {
+        const recomendaciones = [];
 
-function mayRetInv(arrRetInv){
-    var al = arrRetInv.length;
-    maximum = arrRetInv[al-1];
-    while (al--){
-        if(arrRetInv[al] > maximum){
-            maximum = arrRetInv[al]
+        // Recomendaciones de liquidez
+        const liquidez = this.razonesFinancieras?.liquidez;
+        if (liquidez?.currentRatio < 1) {
+            recomendaciones.push({
+                tipo: 'liquidez',
+                prioridad: 'alta',
+                mensaje: 'Mejorar liquidez urgentemente - Riesgo de insolvencia'
+            });
         }
-    }
-            return maximum;
-};
-let retInvMay = mayRetInv(arrRetInv);
-let mayorRetInv = retInvMay;            
-console.log(retInvMay);
 
-
-
-
-/* ---------------------------------------------------------------------------------------------
-/* Analisis Multi Empresarial - Múltiplos */
-
-/* Valor de Capitalización */
-valorCap = function valorCapit(numAcciones, precioAccion) {return numAcciones * precioAccion;}
-tValCap = valorCap(numAcciones, precioAccion);
-console.log(tValCap);
-/* Precio Utilidad */
-//precioUtil = function precioUtilidad(valorCap, utilDoceM) {return valorCap / utilDoceM;}
-//    console.log(precioUtil(valorCap, utilDoceM));
-/* Enterprise Value */
-//entVal = function enterValue(valorCap, deudaNeta) {return valorCap + deudaNeta;}
-//    console.log(entVal(valorCap, deudaNeta));
-/* EV/EBITDA */
-//evEbitda = function evaEbitda(entVal, ebitda) {return entVal / ebitda;}
-//    console.log(evEbitda(entVal, ebitda));
-    /* P/VL */
-//pVl = function prVl(activo, pasivo, precioAccion) {return precioAccion / (activo - pasivo);}
-//    console.log(pvl(activo, pasivo, precioAccion));
-
-let precioUtil;     /* Precio Utilidad */
-let evEbitda;       /* EV / EBITDA */
-let pVl;            /* P/VL */
-
-
-const arrEmpresaMul = [
-    {id:1, preUti:0, evEB:0, PVL:0},
-    {id:2, preUti:0, evEB:0, PVL:0},
-    {id:3, preUti:0, evEB:0, PVL:0},
-];
-/* Donde:
-0 - Precio Utilidad
-1 - EV/EBITDA
-2 - P/VL
-Buscar el elemento que tenga el elemento en cuestion mas recomendable y al final aplicar el ejemplo filter para almacenar el elemento en un nuevo arreglo */
-
-const arrPreUti = arrEmpresaMul.map (product => {return product.preUti;});
-//console.log(arrPreUti);
-
-function minPreUti(arrPreUti){
-    var al = arrPreUti.length;
-    minimum = arrPreUti[al-1];
-    while (al--){
-        if(arrPreUti[al] < minimum){
-            minimum = arrPreUti[al]
+        // Recomendaciones de rentabilidad
+        const margenNeto = this.estadoResultados?.margenes.neto || 0;
+        if (margenNeto < 0.05) {
+            recomendaciones.push({
+                tipo: 'rentabilidad',
+                prioridad: margenNeto < 0 ? 'alta' : 'media',
+                mensaje: 'Optimizar estructura de costos y gastos operativos'
+            });
         }
-    }
-    return minimum;
-};
-let preUtiMen = minPreUti(arrPreUti);
-let menorPreUtil = preUtiMen;
-//console.log(preUtiMen)
 
-const arrEvEB = arrEmpresaMul.map (product => {return product.evEB;});
-//console.log(arrEvEB);
-
-function minEvEB(arrEvEB){
-    var al = arrEvEB.length;
-    minimum = arrEvEB[al-1];
-    while (al--){
-        if(arrEvEB[al] < minimum){
-            minimum = arrEvEB[al]
+        // Recomendaciones de valuación
+        const pe = this.valuacion?.multiplos.precioUtilidad;
+        if (pe && pe < 10) {
+            recomendaciones.push({
+                tipo: 'inversion',
+                prioridad: 'baja',
+                mensaje: 'Empresa potencialmente subvaluada - Analizar oportunidad de inversión'
+            });
         }
+
+        return recomendaciones;
     }
-    return minimum;
-};
-let evEBMen = minEvEB(arrEvEB);
-let menorEvEB = evEBMen;
-//console.log(evEBMen)
+}
 
-const arrPVL = arrEmpresaMul.map (product => {return product.PVL;});
-//console.log(arrPVL);
+// ===========================================================================================
+// FUNCIONES DE UTILIDAD Y EXPORTACIÓN
+// ===========================================================================================
 
-function minPVL(arrPVL){
-    var al = arrPVL.length;
-    minimum = arrPVL[al-1];
-    while (al--){
-        if(arrPVL[al] < minimum){
-            minimum = arrPVL[al]
-        }
+// Función para crear instancia rápida
+const crearAnalisisFinanciero = (datos) => {
+    const calculadora = new CalculadoraFinanciera();
+    
+    if (datos.balance && datos.resultados) {
+        calculadora.configurarEmpresa(datos.balance, datos.resultados, datos.valuacion);
     }
-    return minimum;
+    
+    return calculadora;
 };
-let PVLMen = minPVL(arrPVL);
-let menorPVL = PVLMen;
-//console.log(PVLMen)
 
-
-
-/* ---------------------------------------------------------------------------------------------
-Análisis multi empresarial - Múltiplos */                       /* En desarrollo */
-/* Desarrollar mas*/
-
-
-/* ---------------------------------------------------------------------------------------------
-Valuación empresarial */
-let numAcciones;    /* Número de acciones */
-let precioAccion;   /* Preccio de la acción */
-let intCob;         /* Intereses cobrados */
-let valorCap;        /* Valor de Capitalización */
-let venDoceM;       /* Ventas de 12 meses */
-let utilDoceM;      /* Utilidades generadas en un período de 12 meses */
-let entVal;         /* Enterprise Value o EV */
-let deudaNeta;
-let ebitda;
-let vl;             /* Valor en libros o VL, conocido también como capital */
-let wacc;           /* WACC o Weighted Average Cost of Capital - CPPC o Costo promedio ponderado de capital */
-let perEq;          /* Ponderación de Capital Contable */
-let perDeu;         /* Ponderación de deuda */
-let deuda;
-let kDeu;           /* Costo de la deuca */
-let kEq;            /* Costo del capital */
-let perTax;         /* Tasa fiscal efectiva de los últimos ejercicios */
-let priceSales;     /* Múltiplo precio a ventas, o Price to sales (P/S). */
-let priceUtil;      /* Múltiplo Precio Utilidad */
-let cambioCapTrab;  /* Cambio Capital de Trabajo */
-let CAPEX;          /* Investigar que es CAPEX */
-
-/* Desarrollar arrays */
-
-/* ---------------------------------------------------------------------------------------------
-Valuación empresarial - Valuando con Precio a Ventas */
-const arrEmpresaVPV = [
-    {id:1, precio:0, numAct:0, marCap:0, venDM:0, priSal:0},
-    {id:2, precio:0, numAct:0, marCap:0, venDM:0, priSal:0},
-    {id:3, precio:0, numAct:0, marCap:0, venDM:0, priSal:0},
-];
-
-
-/*Donde:
-0 - ID
-1 - Precio
-2 - # Acciones (millones)
-3 - Market Cap (Millones) - mayor
-4 - Ventas 12M (millones)
-5 - P/S - menor
-Buscar el elemento que tenga el elemento en cuestion mas recomendable y al final aplicar el ejemplo filter para almacenar el elemento en un nuevo arreglo*/
-
-/* Desarrollar funciones */
-
-//const arrPrecioPV = arrEmpresaVPV.map (product => {return product.precio;});
-//console.log(arrPrecioPV);
-
-//const arrNumActPV = arrEmpresaVPV.map (product => {return product.numAct;});
-//console.log(arrNumActPV);
-
-const arrMarCapPV = arrEmpresaVPV.map (product => {return product.marCap;});
-//console.log(arrMarCapPV);
-
-/* Mayor capitalización */
-function mayMarCap(arrMarCapPV){
-    var al = arrMarCapPV.length;
-    maximum = arrMarCapPV[al-1];
-    while (al--){
-        if(arrMarCapPV[al] > maximum){
-            maximum = arrMarCapPV[al]
-        }
-    }
-            return maximum;
+// Función para análisis comparativo rápido
+const compararEmpresas = (empresasData) => {
+    const analisis = new AnalisisMultiEmpresarial();
+    
+    empresasData.forEach((empresa, index) => {
+        analisis.agregarEmpresa(index + 1, empresa);
+    });
+    
+    return analisis.generarReporteComparativo();
 };
-let marCapMay = mayMarCap(arrMarCapPV);
-let mayorMarCapPV = marCapMay;              //console.log(marCapMay);
 
-const empMayCapPV = products.filtered (product => {
-    return product.marcCap = mayorMarCapPV;
-})
-console.log(empMayCapPV)
+// Exportar clases para uso modular (si se usa con módulos ES6)
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = {
+        BalanceGeneral,
+        EstadoResultados,
+        RazonesFinancieras,
+        AnalisisMultiEmpresarial,
+        ValuacionEmpresarial,
+        CalculadoraFinanciera,
+        crearAnalisisFinanciero,
+        compararEmpresas,
+        formatCurrency,
+        formatPercentage
+    };
+}
 
-//const arrVenDMPV = arrEmpresaVPV.map (product => {return product.venDM;});
-//console.log(arrVenDMPV);
+// Para uso en el navegador
+if (typeof window !== 'undefined') {
+    window.BursatechFinanciero = {
+        BalanceGeneral,
+        EstadoResultados,
+        RazonesFinancieras,
+        AnalisisMultiEmpresarial,
+        ValuacionEmpresarial,
+        CalculadoraFinanciera,
+        crearAnalisisFinanciero,
+        compararEmpresas,
+        formatCurrency,
+        formatPercentage
+    };
+}
 
-const arrPriSalPV = arrEmpresaVPV.map (product => {return product.priSal;});
-//console.log(arrPriSalPV);
+// ===========================================================================================
+// EJEMPLOS DE USO
+// ===========================================================================================
 
-function minPriSal(arrPriSalPV){
-    var al = arrPriSalPV.length;
-    minimum = arrPriSalPV[al-1];
-    while (al--){
-        if(arrPriSalPV[al] < minimum){
-            minimum = arrPVL[al]
-        }
-    }
-    return minimum;
-};
-let priSalMen = minPriSal(arrPriSalPV);
-let menorPriSal = PVLMen;                   //console.log(priSalMen)
+/**
+ * Ejemplo de uso básico:
+ * 
+ * const datosEmpresa = {
+ *   balance: {
+ *     activos: {
+ *       circulante: { efectivo: 100000, cuentasPorCobrar: 50000, inventario: 30000 },
+ *       fijo: { plantaEquipo: 200000, edificios: 150000, inversiones: 25000 }
+ *     },
+ *     pasivos: {
+ *       cortoplazo: { proveedores: 40000, acreedores: 20000, deudaBancaria: 30000 }
+ *     },
+ *     capital: { contribuido: 300000, utilidadesRetenidas: 165000 }
+ *   },
+ *   resultados: {
+ *     ingresos: 500000,
+ *     costos: 300000,
+ *     gastos: 100000,
+ *     interesesFinancieros: 5000,
+ *     impuestos: 28500
+ *   }
+ * };
+ * 
+ * const analisis = crearAnalisisFinanciero(datosEmpresa);
+ * analisis.generarReporteCompleto().then(reporte => console.log(reporte));
+ */
 
-/* Valor de Capitalización */
-//valorCap = function valorCapit(numAcciones, precioAccion) {return numAcciones * precioAccion;}
-//tValCap = valorCap(numAcciones, precioAccion);
-//console.log(tValCap);
-
-priceSales = function vPriceSales(precioAccion, numAcciones, venDoceM) {return ((precioAccion*numAcciones) / venDoceM);}
-let tPriceS = priceSales(precioAccion, numAcciones, venDoceM);
-//console.log(tPriceS);
-
-    /* Promedios artimeticos y ponderados */
-//Pendientes promedios aritmeticos y ponderados.
-//Aoplicar el reduce
-
-/* ---------------------------------------------------------------------------------------------
-Valuación empresarial - Valuando con Precio a Utilidad */                       /* En desarrollo */
-/* Desarrollar arrays */
-const arrEmpresaVPU = [
-    {id:1, precio:0, numAct0, marCap:0, utiDM:0, pu:0},
-    {id:2, precio:0, numAct0, marCap:0, utiDM:0, pu:0},
-    {id:3, precio:0, numAct0, marCap:0, utiDM:0, pu:0},
-];
-
-/* Donde:
-0 - ID
-1 - Precio
-2 - # Acciones (millones)
-3 - Market Cap (Millones) - mayor
-4 - Utilidades 12M (millones)
-5 - P/E - menor
-Buscar el elemento que tenga el elemento en cuestion mas recomendable y al final aplicar el ejemplo filter para almacenar el elemento en un nuevo arreglo */
-
-//const arrPrecioPU = arrEmpresaVPV.map (product => {return product.precio;});
-//console.log(arrPrecioPU);
-
-//const arrNumActPU = arrEmpresaVPV.map (product => {return product.numAct;});
-//console.log(arrNumActPU);
-
-const arrMarCapPU = arrEmpresaVPU.map (product => {return product.marCap;});
-//console.log(arrMarCapPU);
-
-
-function mayMarCapPU(arrMarCapPU){
-    var al = arrMarCapPU.length;
-    maximum = arrMarCapPU[al-1];
-    while (al--){
-        if(arrMarCapPU[al] > maximum){
-            maximum = arrMarCapPU[al]
-        }
-    }
-            return maximum;
-};
-let marCapMayPU = mayMarCapPU(arrMarCapPU);
-let mayorMarCapPU = marCapMayPU;
-console.log(marCapMayPU);
-
-
-//const arrVenDMPU = arrEmpresaVPV.map (product => {return product.venDM;});
-//console.log(arrVenDMPU);
-
-const arrPriSalPU = arrEmpresaVPU.map (product => {return product.pu;});
-//console.log(arrPriSalPU);
-
-function minPU(arrPriSalPU){
-    var al = arrPriSalPU.length;
-    minimum = arrPriSalPU[al-1];
-    while (al--){
-        if(arrPriSalPU[al] < minimum){
-            minimum = arrPriSalPU[al]
-        }
-    }
-    return minimum;
-};
-let PUMen = minPU(arrPriSalPU);
-let menorPU = PUMen;
-//console.log(PUMen)
-
-/* Valor de Capitalización */
-//valorCap = function valorCapit(numAcciones, precioAccion) {return numAcciones * precioAccion;}
-//tValCap = valorCap(numAcciones, precioAccion);
-//console.log(tValCap);
-
-priceUtil =function vpriceUtil(precioAccion, numAcciones, utilDoceM) {return (precioAccion*numAcciones) / utilDoceM;}
-let tPriceUti = priceUtil(precioAccion, numAcciones, utilDoceM);
-
-//console.log(tPriceUti);
-        /* Promedios artimeticos y ponderados */
-//Pendientes promedios aritmeticos y ponderados.
-
-/* ---------------------------------------------------------------------------------------------
-WACC */                                                                             /* Pendiente */
-/* Definición de varialbles*/
-//let FCFF;           /* Flujo libre de efectivo a la firma */
-//let valPerp;        /* Valor perpetuidad */
-//let valG;           /* Valor de g, valor que representa el crecimiento constante */
-    /* Valuación multiempresarial - Tasa de descuento*/
-/* Se aplica la fórmula del WACC, desarrollada ya en este archivo */
-/*  Desarrollar despues la formula de Beta:
-    Beta = COV (%Acción, %Índice) / Var(%Índice); */
-
-/* Desarrollar arrays */
-
-/* Desarrollar funciones */
-
-/* ---------------------------------------------------------------------------------------------
-Valuación multiempresarial - Flujos descontados*/                                       /* Pendiente */
-/* Desarrollar después la formula del Valor Presente */
-
-/* Desarrollar arrays */
-
-/* Desarrollar funciones */
-
-/* Flujo libre de efectivo a la firma (FCFF) */
-//FCFF = function flowfree(ebitda, impuestos, cambCapTrab, CAPEX) {return ebitda - impuestos - cambCapTrab - CAPEX;}
-//    console.log(FCFF(ebitda, impuestos, cambCapTrab, CAPEX));
-/* Desarrollar después la tabla */
-
-/* Valor Perpetuidad */
-//valPerp = function valorPerp (fluOper, wacc, valG) {return fluOper / (wacc - valG);}
-//    console.log(valPerp(fluOper, wacc, valG));
-
-    /* Desarrollar después cuadro del EV PV */
-    /* Desarrollar cuadro del precio teórico */
-
-/* Flujos
-Investigar mas acerca de determinación de flujos de efectivo futuro */
-/* Riesgo */
-//let parDeu = function parDeuda(perDeu, kDeu, perTax) {return (perDeu * kDeu * ( 1-perTax));}
-//console.log(parDeu(perDeu, kDeu, perTax));
-
-//let parEq = function parEqu(perEq, kEq) {return perEq * kEq;}
-//console.log(parEq(perEq, kEq));
-
-//wacc = function taxWacc(parDeu, parEq) {return parDeu + parEq;}
-//console.log(wacc(parDeu, parEq));
-
-/*  Investigar bien la siguiente formula:
-    retFin = rf + beta (retEsper - rf)
-    retFin = rf + beta (market risk premium)*/
+console.log('🚀 Módulo de Finanzas Bursatech v2.0.0 cargado exitosamente');
