@@ -1,248 +1,561 @@
 <!DOCTYPE html>
-<html>
-  <head>
-      <!-- Aquí va información importante pero no visible dentro del navegador -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no"/>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" 
-      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <title>Bursatech - Valuación</title>
-    <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
-    <link rel="stylesheet" type="text/css" href="styles/30204-valuaciov.css" />
-    <script type="text/javascript" src="scripts/finan-funct.js"></script>
-  </head>
+<html lang="es-MX">
+<head>
+    <!-- Meta tags básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    
+    <!-- SEO Meta Tags -->
+    <title>Introducción a la Valuación | Métodos y Conceptos - Bursatech</title>
+    <meta name="description" content="🎯 Introducción completa a la valuación de empresas. Conceptos fundamentales, métodos principales y aplicaciones prácticas para inversores.">
+    <meta name="keywords" content="valuación empresas, introducción valuación, métodos valuación, valor intrínseco, DCF, múltiplos, análisis fundamental">
+    <meta name="author" content="Bursatech">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Introducción a la Valuación - Bursatech">
+    <meta property="og:description" content="Aprende los fundamentos de la valuación de empresas y los métodos más utilizados por profesionales de la inversión.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://bursatech.com/introduccion-valuacion.html">
+    <meta property="og:image" content="https://bursatech.com/images/og-valuacion.jpg">
+    <meta property="og:site_name" content="Bursatech">
+    
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- CSS Files -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/navbar-footer.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/course-page.css">
+    <link rel="stylesheet" href="styles/education-sections.css">
+</head>
 
-  <body>
-      <!-- Esto es lo que se verá en el navegador web -->
-      <!-- Header con barra de navegación -->
-      <section class="fixed-header">
-        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-          <div class="container-fluid">
-            <a class="navbar-brand" href="#">
-              <img src="images/coltech-01.png" alt="Coltech"/>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav mx-auto">
-                <li class="nav-item">
-                      <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="00000-blog.html">Blog</a>
-                </li>
-                <li class="nav-item dropdown">
-                      <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                      <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                        Empezar a invertir
-                      </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                        <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                        <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                        <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">Acciones</a></li>
-                        <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">ETFs</a></li>
-                        <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                        <!-- <li><hr class="dropdown-divider"></li> -->
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+    
+    <!-- Header con navegación -->
+    <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Navegación principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html" aria-label="Bursatech - Inicio">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="index.html" role="menuitem">
+                                <i class="fas fa-home" aria-hidden="true"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="conceptos-basicos.html" role="menuitem">
+                                <i class="fas fa-book" aria-hidden="true"></i> Conceptos Básicos
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-tecnico.html" role="menuitem">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i> Análisis Técnico
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link active" href="analisis-fundamental.html" role="menuitem" aria-current="page">
+                                <i class="fas fa-calculator" aria-hidden="true"></i> Análisis Fundamental
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="calculadora-basica.html" role="menuitem">
+                                <i class="fas fa-tools" aria-hidden="true"></i> Herramientas
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="blog.html" role="menuitem">
+                                <i class="fas fa-blog" aria-hidden="true"></i> Blog
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="contacto.html" role="menuitem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i> Contacto
+                            </a>
+                        </li>
                     </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                      Análisis Técnico
-                    </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Introducción</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                      <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                      <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item dropdown">
-                      <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                        Análisis Fundamental
-                      </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                        <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                        <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                      </ul>
-                </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Ejemplos de interpretación
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                    <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                    <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="#">Contacto</a>
-                </li>
-              </ul>
-              <form class="d-flex">
-                <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                  <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                    <button class="btn btn-outline-success" type="submit">Buscar</button>
-                </form>
-              </form>
+                </div>
             </div>
-          </div>
         </nav>
-      </section>
+    </header>
 
-      <section>
-        <article>
-          <h1>Análisis Fundamental</h1>
-          <h2>Valuación</h2>
-          <p>
-            Uno de los objetivos últimos del análisis fundamental es lograr determinar el valor de un activo financiero. Ya sea a través 
-            de comparables, reglas de pulgar, o mediante un proceso meticuloso para determinar un valor prospectivo, utilizando herramientas 
-            generalmente aceptadas y sentido común.
-          </p>
-          <p>
-            Una de las metodologías ampliamente reconocidas y adoptadas, considera que el valor justo estará determinado por los flujos de 
-            efectivo futuros que una empresa pueda generar, descontados (o traídos a valor presente) a una tasa que refleje el riesgo 
-            adecuado.
-          </p>
-          <p>Conceptualmente aquí tenemos un marco muy claro, con dos elementos a determinar.</p>
-          <p>•	Flujos</p>
-          <p>•	Riesgo</p>
-          <!-- Elaborar imagen de la formula de VP -->
-        </article>
-
-        <article>
-          <h3>Flujos</h3>
-          <p>
-            Determinar los flujos que una empresa logrará generar en el futuro pareciera un acto de adivinación. ¿Cómo saber cuánto va a 
-            vender esta empresa en 10 años, un año, mañana? Es complicado, ahora incorporemos costos, gastos, intereses, impuestos, 
-            políticas de dividendos…
-          </p>
-          <p>
-            Ahora bien, si a cada paso que damos identificamos supuestos lógicos, podemos errar, pero dentro de un marco de pensamiento 
-            ordenado, y regresar sobre nuestros pasos para ajustar nuestro modelo.
-          </p>
-          <p>
-            A medida que las empresas tienen más historia, y logran estabilidad en sus flujos se vuelven más predecibles, y en ocasiones 
-            la labor es menos compleja. Es con las empresas nuevas donde crecer 30 o 300 veces es posible, y los resultados 
-            considerablemente distintos.
-          </p>
-          <p>
-            En tu análisis buscarás poder proyectar direccionalmente elementos desde las ventas, hasta el EBITDA de la empresa, intentando 
-            identificar necesidades de financiamiento, niveles de apalancamiento y puntos de inflexión en los resultados.
-          </p>
-        </article>
-
-        <article>
-          <h3>Riesgo</h3>
-          <p>
-            Los componentes de una tasa suelen incluir, la tasa libre de riesgo, el riesgo de contraparte, el riesgo de plazo, inflación, 
-            cambiario, entre otros. Incluso deben reflejar la probabilidad de no ocurrencia de un evento.
-          </p>
-          <p>
-            Imagina que estás valuando una empresa que asumes verá crecer sus ventas 5 veces en los próximos dos años. La incertidumbre se 
-            reflejará en una tasa más alta de lo esperado, así como por el otro lado, el lograrlo se puede ver como un gran retorno, 
-            reflejado en la misma tasa.
-          </p>
-          <p>
-            En el mundo financiero esta tasa se conoce como WACC o Weighted Average Cost of Capital. Esta tasa refleja la estructura de 
-            capital de la empresa, es decir cómo se están financiando los activos, con deuda o con capital.
-          </p>
-          <p>WAAC = %Deuda * Kd(1-tax%) + %Eq. * Ke</p>
-          <p>Donde:</p>
-          <p>•	Ponderadores: % Eq. Y %Deuda</p>
-          <p>•	Deuda = Deuda con costo (Bancaria, Publica con costo explicito)</p>
-          <p>•	Equity = Capital Contable</p>
-          <p>•	Kd = Costo de la deuda</p>
-          <p>•	Ke = Costo de Capital</p>
-          <p>
-            El Kd lo podemos calcular con los intereses efectivamente pagados sobre la deuda con costo, o el costo de financiamiento al 
-            que pueda acceder la empresa (contratar un crédito).
-          </p>
-          <p>
-            Tax% es la tasa fiscal efectiva de los últimos ejercicios, y reflejará un escudo fiscal que se da de forma natural al 
-            financiarte con deuda, y reducir la base gravable de la empresa.
-          </p>
-          <p>
-            El Ke o costo de capital, implica el uso de otro modelo conocido como Capital Asset Pricing Model, que establece la relación 
-            de retorno de todos los activos financieros ajustados en una curva.
-          </p>
-          <p>La relación entre riesgo (beta) y retorno es lineal, descrito por la siguiente fórmula:</p>
-          <p>Ri = rf + βi (rm - rf)</p>
-          <p>Ri = rf + βi (Market risk premium)</p>
-          <p>Donde:</p>
-          <p>•	ri  es el retorno esperado del capital del proyecto, empresa, idea</p>
-          <p>•	rm es el retorno esperado del mercado</p>
-          <p>
-            Una vez estimados los flujos y determinada la tasa justa, el proceso de valuación debiera ser más mecánico, y con eso 
-            llegaríamos a un valor justo teórico estimado. La diferencia entre ese precio y el de mercado nos dictará si conviene comprar 
-            la acción o esperar a un mejor momento.
-          </p>
-        </article>
-
-        <article>
-          <h3>Conclusión</h3>
-          <p>
-            El análisis fundamental es una herramienta poderosa para entender el fondo de los que estamos comprando al invertir. Y en esta 
-            ocasión fuimos un paso más adelante para contextualizar estrategias de inversión sectoriales.
-          </p>
-          <p>
-            Una vez que aprendimos a utilizar los estados financieros y las razones financieras, vimos que existen parámetros muy 
-            específicos de determinadas industrias, con adaptaciones muy particulares.
-          </p>
-          <p>
-            En nuestro arsenal de herramientas para encontrar valor al momento de invertir, conocimos los múltiplos y su utilidad, ya que 
-            podemos identificar grandes empresas, pero el precio que estemos dispuestos a pagar será una variable importante en nuestro 
-            rendimiento.
-          </p>
-          <p>
-            Por último, logramos ligar la idea de riesgo y rendimiento en el contexto de la valuación, cuál es la relación que existe entre 
-            estos dos para determinar el valor de un activo y tomar decisiones educadas al momento de invertir.
-          </p>
-        </article>
-      </section>
-
-      <!-- Pie de página-->
-      <footer>
-        <section class="pie-pagina">
-          <div class="container">
-            <div class="row">
-              <div class="col">
-                <h3>Compra también por teléfono ¡Lamanos!</h3>
-                <p>55-xxxx-xxxx</p>
-              </div>
-              <div class="col">
-                <h3>Políticas de venta</h3>
-                <p>Políticas de venta</p>
-                <p>Aviso de privacidad</p>
-                <p>Términos y condiciones</p>
-                <p>Sobre nosotros</p>
-              </div>
-              <div class="col">
-                <h3>Servicios al cliente</h3>
-                <p>Política de devoluciones</p>
-                <p>Solicita tu factura</p>
-                <p>Facturación y formas de pago</p>
-                <p>PROFECO</p>
-              </div>
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        <!-- Breadcrumb -->
+        <nav aria-label="Navegación de ruta" class="breadcrumb-container">
+            <div class="container">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="analisis-fundamental.html">Análisis Fundamental</a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">Introducción a Valuación</li>
+                </ol>
             </div>
-          </div>
+        </nav>
+
+        <!-- Hero section -->
+        <section class="course-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <div class="course-badge">
+                                <i class="fas fa-gem"></i>
+                                Valuación de Empresas
+                            </div>
+                            <h1 class="hero-title">Introducción a la Valuación</h1>
+                            <p class="hero-subtitle">
+                                Descubre los fundamentos de la valuación de empresas. Aprende los métodos principales 
+                                y cómo determinar el valor intrínseco de una inversión.
+                            </p>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <div class="stat-number">3</div>
+                                    <div class="stat-label">Métodos Principales</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">35 min</div>
+                                    <div class="stat-label">Duración</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">⭐⭐⭐⭐</div>
+                                    <div class="stat-label">Nivel Avanzado</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Valuación y análisis de inversiones" 
+                                 class="img-fluid rounded shadow-lg"
+                                 loading="eager">
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-      </footer>
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" 
-        integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-  </body>
+
+        <!-- Contenido del curso -->
+        <section class="course-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <!-- Módulo 1: ¿Qué es la Valuación? -->
+                        <div class="content-module">
+                            <div class="module-header">
+                                <div class="module-number">01</div>
+                                <div class="module-title">
+                                    <h2>¿Qué es la Valuación?</h2>
+                                    <p>Conceptos fundamentales y objetivos</p>
+                                </div>
+                            </div>
+                            <div class="module-content">
+                                <p class="content-intro">
+                                    La valuación es el proceso de determinar el valor económico de un activo, 
+                                    empresa o inversión basándose en sus fundamentos financieros y potencial futuro.
+                                </p>
+                                
+                                <div class="concept-grid">
+                                    <div class="concept-card">
+                                        <div class="concept-icon">
+                                            <i class="fas fa-bullseye"></i>
+                                        </div>
+                                        <h4>Valor Intrínseco</h4>
+                                        <p>El valor real de una empresa basado en sus fundamentos financieros</p>
+                                    </div>
+                                    <div class="concept-card">
+                                        <div class="concept-icon">
+                                            <i class="fas fa-chart-line"></i>
+                                        </div>
+                                        <h4>Valor de Mercado</h4>
+                                        <p>El precio al que se negocia actualmente en el mercado</p>
+                                    </div>
+                                    <div class="concept-card">
+                                        <div class="concept-icon">
+                                            <i class="fas fa-balance-scale"></i>
+                                        </div>
+                                        <h4>Diferencial de Valor</h4>
+                                        <p>La diferencia entre valor intrínseco y precio de mercado</p>
+                                    </div>
+                                    <div class="concept-card">
+                                        <div class="concept-icon">
+                                            <i class="fas fa-trophy"></i>
+                                        </div>
+                                        <h4>Oportunidad de Inversión</h4>
+                                        <p>Cuando el precio de mercado está por debajo del valor intrínseco</p>
+                                    </div>
+                                </div>
+
+                                <div class="key-point">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <strong>Concepto Clave:</strong> La valuación nos ayuda a identificar si una empresa 
+                                    está sobrevalorada, subvalorada o correctamente valorada por el mercado.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Módulo 2: Métodos de Valuación -->
+                        <div class="content-module">
+                            <div class="module-header">
+                                <div class="module-number">02</div>
+                                <div class="module-title">
+                                    <h2>Métodos Principales de Valuación</h2>
+                                    <p>Enfoques y aplicaciones</p>
+                                </div>
+                            </div>
+                            <div class="module-content">
+                                <div class="methods-comparison">
+                                    <div class="method-card dcf">
+                                        <div class="method-header">
+                                            <div class="method-icon">
+                                                <i class="fas fa-water"></i>
+                                            </div>
+                                            <h4>Flujos Descontados (DCF)</h4>
+                                            <span class="method-type">Valuación Absoluta</span>
+                                        </div>
+                                        <div class="method-content">
+                                            <p><strong>Concepto:</strong> Valor presente de flujos de efectivo futuros</p>
+                                            <div class="method-pros">
+                                                <h5><i class="fas fa-check-circle"></i> Ventajas:</h5>
+                                                <ul>
+                                                    <li>Basado en fundamentos</li>
+                                                    <li>Independiente del mercado</li>
+                                                    <li>Considera crecimiento futuro</li>
+                                                </ul>
+                                            </div>
+                                            <div class="method-cons">
+                                                <h5><i class="fas fa-exclamation-triangle"></i> Desventajas:</h5>
+                                                <ul>
+                                                    <li>Sensible a supuestos</li>
+                                                    <li>Requiere proyecciones</li>
+                                                    <li>Complejo de calcular</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="method-card multiples">
+                                        <div class="method-header">
+                                            <div class="method-icon">
+                                                <i class="fas fa-copy"></i>
+                                            </div>
+                                            <h4>Múltiplos Comparables</h4>
+                                            <span class="method-type">Valuación Relativa</span>
+                                        </div>
+                                        <div class="method-content">
+                                            <p><strong>Concepto:</strong> Comparación con empresas similares</p>
+                                            <div class="method-pros">
+                                                <h5><i class="fas fa-check-circle"></i> Ventajas:</h5>
+                                                <ul>
+                                                    <li>Rápido de calcular</li>
+                                                    <li>Refleja mercado actual</li>
+                                                    <li>Fácil de entender</li>
+                                                </ul>
+                                            </div>
+                                            <div class="method-cons">
+                                                <h5><i class="fas fa-exclamation-triangle"></i> Desventajas:</h5>
+                                                <ul>
+                                                    <li>Dependiente del mercado</li>
+                                                    <li>Requiere comparables</li>
+                                                    <li>No considera singularidades</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="method-card asset">
+                                        <div class="method-header">
+                                            <div class="method-icon">
+                                                <i class="fas fa-building"></i>
+                                            </div>
+                                            <h4>Valor en Libros</h4>
+                                            <span class="method-type">Valuación por Activos</span>
+                                        </div>
+                                        <div class="method-content">
+                                            <p><strong>Concepto:</strong> Valor basado en activos netos</p>
+                                            <div class="method-pros">
+                                                <h5><i class="fas fa-check-circle"></i> Ventajas:</h5>
+                                                <ul>
+                                                    <li>Conservador</li>
+                                                    <li>Basado en tangibles</li>
+                                                    <li>Útil para liquidación</li>
+                                                </ul>
+                                            </div>
+                                            <div class="method-cons">
+                                                <h5><i class="fas fa-exclamation-triangle"></i> Desventajas:</h5>
+                                                <ul>
+                                                    <li>No considera intangibles</li>
+                                                    <li>Valores históricos</li>
+                                                    <li>Ignora rentabilidad</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Módulo 3: Proceso de Valuación -->
+                        <div class="content-module">
+                            <div class="module-header">
+                                <div class="module-number">03</div>
+                                <div class="module-title">
+                                    <h2>Proceso de Valuación</h2>
+                                    <p>Pasos sistemáticos para valuar</p>
+                                </div>
+                            </div>
+                            <div class="module-content">
+                                <div class="process-steps">
+                                    <div class="step-item">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h4>Análisis de la Empresa</h4>
+                                            <p>Comprende el negocio, industria y modelo de ingresos</p>
+                                            <ul>
+                                                <li>Modelo de negocio</li>
+                                                <li>Ventajas competitivas</li>
+                                                <li>Análisis de industria</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h4>Análisis Financiero</h4>
+                                            <p>Evalúa la salud financiera y tendencias históricas</p>
+                                            <ul>
+                                                <li>Estados financieros</li>
+                                                <li>Ratios financieros</li>
+                                                <li>Análisis de tendencias</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h4>Proyecciones Financieras</h4>
+                                            <p>Estima el desempeño financiero futuro</p>
+                                            <ul>
+                                                <li>Proyección de ingresos</li>
+                                                <li>Márgenes y gastos</li>
+                                                <li>Flujos de efectivo</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h4>Aplicación del Método</h4>
+                                            <p>Aplica el método de valuación más apropiado</p>
+                                            <ul>
+                                                <li>DCF para empresas estables</li>
+                                                <li>Múltiplos para comparación</li>
+                                                <li>Combinación de métodos</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-item">
+                                        <div class="step-number">5</div>
+                                        <div class="step-content">
+                                            <h4>Análisis de Sensibilidad</h4>
+                                            <p>Evalúa cómo cambios en supuestos afectan la valuación</p>
+                                            <ul>
+                                                <li>Escenarios optimista/pesimista</li>
+                                                <li>Rangos de valor</li>
+                                                <li>Factores críticos</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Navegación del curso -->
+                        <nav class="course-navigation" aria-label="Navegación del curso">
+                            <div class="nav-buttons">
+                                <a href="valuacion-empresas.html" class="btn btn-outline-primary btn-nav">
+                                    <i class="fas fa-arrow-left"></i>
+                                    Anterior: Valuación de Empresas
+                                </a>
+                                <a href="metodos-valuacion.html" class="btn btn-primary btn-nav">
+                                    Siguiente: Métodos de Valuación
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </nav>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <div class="col-lg-4">
+                        <div class="course-sidebar">
+                            <!-- Progreso del curso -->
+                            <div class="progress-card">
+                                <h4><i class="fas fa-chart-pie"></i> Progreso del Curso</h4>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 70%"></div>
+                                </div>
+                                <p class="progress-text">70% completado</p>
+                            </div>
+
+                            <!-- Conceptos clave -->
+                            <div class="concepts-card">
+                                <h4><i class="fas fa-key"></i> Conceptos Clave</h4>
+                                <ul class="concepts-list">
+                                    <li>
+                                        <strong>Valor Intrínseco:</strong> Valor real basado en fundamentos
+                                    </li>
+                                    <li>
+                                        <strong>DCF:</strong> Valuación por flujos descontados
+                                    </li>
+                                    <li>
+                                        <strong>Múltiplos:</strong> Comparación relativa con pares
+                                    </li>
+                                    <li>
+                                        <strong>Margen de Seguridad:</strong> Diferencia entre precio y valor
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Recursos adicionales -->
+                            <div class="resources-card">
+                                <h4><i class="fas fa-download"></i> Recursos</h4>
+                                <ul class="resources-list">
+                                    <li>
+                                        <a href="#" class="resource-link">
+                                            <i class="fas fa-file-excel"></i>
+                                            Modelo DCF Excel
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="resource-link">
+                                            <i class="fas fa-calculator"></i>
+                                            Calculadora de Múltiplos
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="resource-link">
+                                            <i class="fas fa-book"></i>
+                                            Guía de Valuación
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bursatech" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">
+                                Tu plataforma líder en educación financiera y análisis bursátil. 
+                                Aprende, practica y domina las finanzas.
+                            </p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="row">
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Cursos</h4>
+                                        <nav aria-label="Enlaces de cursos">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="conceptos-basicos.html" class="footer-link">Conceptos Básicos</a></li>
+                                                <li><a href="analisis-tecnico.html" class="footer-link">Análisis Técnico</a></li>
+                                                <li><a href="analisis-fundamental.html" class="footer-link">Análisis Fundamental</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Herramientas</h4>
+                                        <nav aria-label="Enlaces de herramientas">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="calculadora-basica.html" class="footer-link">Calculadora Básica</a></li>
+                                                <li><a href="herramienta-multi-empresas.html" class="footer-link">Análisis Multi-empresarial</a></li>
+                                                <li><a href="evaluacion-empresas.html" class="footer-link">Evaluación Avanzada</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Soporte</h4>
+                                        <nav aria-label="Enlaces de soporte">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                                                <li><a href="blog.html" class="footer-link">Blog</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">
+                                    &copy; 2024 Bursatech. Todos los derechos reservados.
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="social-links">
+                                    <a href="#" class="social-link" aria-label="Facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="Twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="YouTube">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script src="scripts/course-progress.js" defer></script>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>
