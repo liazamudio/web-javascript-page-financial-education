@@ -52,9 +52,9 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Definición -->
+  <!-- Definición AF -->
   <url>
-    <loc>https://bursatech.com/definicion.html</loc>
+    <loc>https://bursatech.com/definicion-af.html</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -84,9 +84,9 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Análisis Multi-empresas -->
+  <!-- Análisis Multi-empresarial -->
   <url>
-    <loc>https://bursatech.com/analisis-multi-empresas.html</loc>
+    <loc>https://bursatech.com/analisis-multi-empresarial.html</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -100,33 +100,33 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Comparativa Empresarial -->
+  <!-- Comparación de Empresas -->
   <url>
-    <loc>https://bursatech.com/comparativa-empresarial.html</loc>
+    <loc>https://bursatech.com/comparacion-empresas.html</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
-  <!-- Múltiplos -->
+  <!-- Múltiplos de Valuación -->
   <url>
-    <loc>https://bursatech.com/multiplos.html</loc>
+    <loc>https://bursatech.com/multiplos-valuacion.html</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
-  <!-- Valuación Valor -->
+  <!-- Introducción a Valuación -->
   <url>
-    <loc>https://bursatech.com/valuacion-valor.html</loc>
+    <loc>https://bursatech.com/introduccion-valuacion.html</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
-  <!-- Valuación Empresarial -->
+  <!-- Valuación de Empresas -->
   <url>
-    <loc>https://bursatech.com/valuacion-empresarial.html</loc>
+    <loc>https://bursatech.com/valuacion-empresas.html</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -156,9 +156,9 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Flujo de Descuento -->
+  <!-- Flujos Descontados -->
   <url>
-    <loc>https://bursatech.com/flujo-descuento.html</loc>
+    <loc>https://bursatech.com/flujos-descontados.html</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -180,9 +180,9 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Herramienta de Valuación -->
+  <!-- Evaluación de Empresas -->
   <url>
-    <loc>https://bursatech.com/herramienta-valuacion.html</loc>
+    <loc>https://bursatech.com/evaluacion-empresas.html</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
