@@ -1,9 +1,9 @@
-/** soporte.css */
+﻿/** soporte.css */
 @import url("https://fonts.googleapis.com/css?family=Alegreya:900|Open+Sans|Slabo+27px&display=swap");
 
 
 body {
-    background-color: #fffbf7;
+    background-color: #fffbf7; color: var(--color-text-primary);
 }
 h1 {
     color: #46484c;
@@ -16,7 +16,7 @@ p {
 }
 button {
     color: #fff;
-    background-color: #025157;
+    background-color: #025157; color: var(--color-text-primary);
 }
 
 li {
@@ -43,7 +43,7 @@ li {
 }
 .actions button {
     color: white;
-    background-color: #67b54b;
+    background-color: #67b54b; color: var(--color-text-primary);
     padding-left: 14px;
     padding-right: 14px;
     padding-top: 12px;
@@ -58,3 +58,4 @@ li {
     margin: 200px auto; /* Checar el tema de los margenes */
     align-items: center;
 }
+

@@ -1,5 +1,5 @@
-body {
-    background-color: #fffbf7;
+﻿body {
+    background-color: #fffbf7; color: var(--color-text-primary);
 }
 h1 {
     color: navy;
@@ -12,7 +12,7 @@ p {
 }
 button {
     color: #fff;
-    background-color: #025157;
+    background-color: #025157; color: var(--color-text-primary);
 }
 
 li {
@@ -39,7 +39,7 @@ li {
 }
 .actions button {
     color: white;
-    background-color: #67b54b;
+    background-color: #67b54b; color: var(--color-text-primary);
     padding-left: 14px;
     padding-right: 14px;
     padding-top: 12px;
@@ -93,7 +93,7 @@ li {
     }
 
 .email-boton:hover {
-  background-color: blue;
+  background-color: var(--color-primary); color: var(--color-white);
 }
 
 .explanatory-video {
@@ -115,7 +115,7 @@ li {
 }
 
 .features {
-    background-color: blue;
+    background-color: var(--color-primary); color: var(--color-white);
     padding: 5% 10%;
     display: grid;
     grid-template: repeat(3, 330px) / repeat(3, 1fr);
@@ -125,7 +125,7 @@ li {
     margin-bottom: 30px;
     margin-left: 15px;
     margin-right: 15px;
-    background-color: #fff;
+    background-color: #fff; color: var(--color-text-primary);
     border: 1px solid #dadada;
     border-radius: 5px;
     display: flex;
@@ -220,7 +220,7 @@ li {
   }
 
 .email-boletin:hover {
-  background-color: blue;
+  background-color: var(--color-primary); color: var(--color-white);
 }
 
 .features-wacc {

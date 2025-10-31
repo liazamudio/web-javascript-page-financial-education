@@ -1,8 +1,8 @@
-/** blog.css */
+﻿/** blog.css */
 @import url("https://fonts.googleapis.com/css?family=Alegreya:900|Open+Sans|Slabo+27px&display=swap");
 
 body {
-    background-color: #fffbf7;
+    background-color: #fffbf7; color: var(--color-text-primary);
 }
 h1 {
     color:navy;
@@ -15,7 +15,7 @@ p {
 }
 button {
     color: #fff;
-    background-color: #025157;
+    background-color: #025157; color: var(--color-text-primary);
 }
 
 li {
@@ -42,7 +42,7 @@ li {
 }
 .actions button {
     color: white;
-    background-color: #67b54b;
+    background-color: #67b54b; color: var(--color-text-primary);
     padding-left: 14px;
     padding-right: 14px;
     padding-top: 12px;
@@ -74,6 +74,7 @@ li {
 }
 
 .email-boton:hover {
-    background-color: blue;
+    background-color: var(--color-primary); color: var(--color-white);
 }
+
 
