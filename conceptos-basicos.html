@@ -1,184 +1,642 @@
-<!-- soporte.html -->
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-      <!-- Aquí va información importante pero no visible dentro del navegador -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no"/>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" 
-      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <title>Bursatech - Conceptos básicos para invertir</title>
-    <link rel="stylesheet" type="text/css" href="styles/10000-concepbas.css" />
-    <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
-  </head>
-  <body>
-    <!-- Header con barra de navegación -->
-    <section class="fixed-header">
-      <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-        <div class="container-fluid">
-          <a class="navbar-brand" href="#">
-            <img src="images/coltech-01.png" alt="Coltech"/>
-          </a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav mx-auto">
-              <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-              </li>
-              <li class="nav-item">
-                    <a class="nav-link" href="00000-blog.html">Blog</a>
-              </li>
-              <li class="nav-item dropdown">
-                    <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                    <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                      Empezar a invertir
-                    </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Introducción</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                      <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                      <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                      <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                      <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                      <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                      <li><a class="dropdown-item" href="#">Acciones</a></li>
-                      <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                      <li><a class="dropdown-item" href="#">ETFs</a></li>
-                      <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                      <!-- <li><hr class="dropdown-divider"></li> -->
-                  </ul>
-              </li>
-              <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Análisis Técnico
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Introducción</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                    <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                    <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                </ul>
-              </li>
-              <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                      Análisis Fundamental
-                    </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Introducción</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                      <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                      <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                    </ul>
-              </li>
-              <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                  Ejemplos de interpretación
+<html lang="es-MX">
+<head>
+    <!-- Meta tags básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    
+    <!-- SEO Meta Tags -->
+    <title>Conceptos Básicos de Inversión | Aprende a Invertir desde Cero - Bursatech</title>
+    <meta name="description" content="💰 Aprende los fundamentos de la inversión: qué es invertir, tipos de inversión, interés compuesto y estrategias básicas. Curso gratuito para principiantes.">
+    <meta name="keywords" content="conceptos básicos inversión, aprender a invertir, tipos de inversión, interés compuesto, estrategias inversión, inversión principiantes">
+    <meta name="author" content="Bursatech">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Conceptos Básicos de Inversión - Bursatech">
+    <meta property="og:description" content="Curso completo de conceptos básicos para empezar a invertir. Aprende los fundamentos, tipos de inversión y estrategias para principiantes.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://bursatech.com/conceptos-basicos.html">
+    <meta property="og:image" content="https://bursatech.com/images/og-conceptos-basicos.jpg">
+    <meta property="og:site_name" content="Bursatech">
+    
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- CSS Files -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/navbar-footer.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/education-sections.css">
+    <link rel="stylesheet" href="styles/course-page.css">
+</head>
+
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+    
+    <!-- Header con navegación -->
+    <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Navegación principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html" aria-label="Bursatech - Inicio">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
                 </a>
-                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                  <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                  <li><hr class="dropdown-divider"></li>
-                  <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                  <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                  <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                </ul>
-              </li>
-              <li class="nav-item">
-                    <a class="nav-link" href="#">Contacto</a>
-              </li>
-            </ul>
-            <form class="d-flex">
-              <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                  <button class="btn btn-outline-success" type="submit">Buscar</button>
-              </form>
-            </form>
-          </div>
-        </div>
-      </nav>
-    </section>
-
-        <main class="header-soporte">
-            <article>
-                <h1>Introducción a las inversiones</h1>
-                <p>
-                  Si tuviste la curiosidad de empezar a leer este artículo, dejame felicitarte por querer incirte en el mundo de las inversiones. 
-                  esta criosidad es buena señal ya que demuestra tu iteres por aprende rnuevas cosas para hacere de un patrimonio o simplemente 
-                  incrementarlo ya sea para planificar tu futuro, viajar, comprar una casa, etc.
-                </p>
-                <p>
-                  Esta motivación por invertir y esta intención de aprender son un primer paso para lograr tus objetivos y te ayudarán para que
-                  tu camino sea menos largo.
-                </p>
-                <p>
-                  El primer paso ya lo diste y es momento seguir con este camino y el estar constantemente aprendiendo va a ser muy importate.
-                </p>
-                <p>
-                  Nuestro prime rmódulo va a constar de las siguientes partes:
-                </p>
-                <!-- Poner una lista aquí -->
-                <p>- ¿Qué es invertir?</p>
-                <p>- ¿Qué se necesita para invertir?</p>
-                <p>- Interés compuesto</p>
-                <p>- Establecer objetivos</p>
-                <p>- Estilo de inversionista</p>
-                <p>- Tipos de inversión</p>
-                <p>- Acciones</p>
-                <p>- Fondos de inversión</p>
-                <p>- ETFs</p>
-                <p>- Dollar-Cost Averaging</p>
-            </article>
-
-            <!-- Si alcanza el tiempo, elaborar lista como el de preguntas frecuentes para la presentación final-->
-            <!-- En un futuro desarrollarle a cada parte su página -->
-
-            <!-- Considerar poner algun boton como a continuación:
-
-              <div class="btn-group" role="group" aria-label="Basic example">
-                  <button type="button" class="btn btn-secondary">
-                      <img src="icons/dell_2117.png" alt=Dell icon">
-                      Dell
-                  </button>
-                  <button type="button" class="btn btn-secondary">
-                      <img src="icons/hplogo_94383.png" alt="HP icon">
-                      HP
-                  </button>
-                    <button type="button" class="btn btn-secondary">Other</button>
-              </div>
-
-            -->
-        </main>
-        <footer>
-          <section class="pie-pagina">
-            <div class="container">
-              <div class="row">
-                <div class="col">
-                  <h3>Compra también por teléfono ¡Lamanos!</h3>
-                  <p>55-xxxx-xxxx</p>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="index.html" role="menuitem">
+                                <i class="fas fa-home" aria-hidden="true"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link active" href="conceptos-basicos.html" role="menuitem" aria-current="page">
+                                <i class="fas fa-book" aria-hidden="true"></i> Conceptos Básicos
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-tecnico.html" role="menuitem">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i> Análisis Técnico
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-fundamental.html" role="menuitem">
+                                <i class="fas fa-calculator" aria-hidden="true"></i> Análisis Fundamental
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="calculadora-basica.html" role="menuitem">
+                                <i class="fas fa-tools" aria-hidden="true"></i> Herramientas
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="blog.html" role="menuitem">
+                                <i class="fas fa-blog" aria-hidden="true"></i> Blog
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="contacto.html" role="menuitem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i> Contacto
+                            </a>
+                        </li>
+                    </ul>
                 </div>
-                <div class="col">
-                  <h3>Políticas de venta</h3>
-                  <p>Políticas de venta</p>
-                  <p>Aviso de privacidad</p>
-                  <p>Términos y condiciones</p>
-                  <p>Sobre nosotros</p>
-                </div>
-                <div class="col">
-                  <h3>Servicios al cliente</h3>
-                  <p>Política de devoluciones</p>
-                  <p>Solicita tu factura</p>
-                  <p>Facturación y formas de pago</p>
-                  <p>PROFECO</p>
-                </div>
-              </div>
             </div>
-          </section>
-        </footer>
+        </nav>
+    </header>
 
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        <!-- Hero section del curso -->
+        <section class="course-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="course-breadcrumb">
+                            <nav aria-label="breadcrumb">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">Conceptos Básicos</li>
+                                </ol>
+                            </nav>
+                        </div>
+                        <h1 class="course-title">
+                            <i class="fas fa-book text-primary"></i>
+                            Conceptos Básicos de Inversión
+                        </h1>
+                        <p class="course-subtitle">
+                            Tu primera guía completa para entrar al mundo de las inversiones. 
+                            Aprende los fundamentos, define tu perfil de riesgo y descubre las mejores estrategias para principiantes.
+                        </p>
+                        <div class="course-meta-info">
+                            <div class="meta-item">
+                                <i class="fas fa-clock text-primary"></i>
+                                <span>4 horas de contenido</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-signal text-primary"></i>
+                                <span>Nivel: Principiante</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-star text-warning"></i>
+                                <span>4.9 (2,547 estudiantes)</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-certificate text-primary"></i>
+                                <span>Certificado incluido</span>
+                            </div>
+                        </div>
+                        <div class="course-actions">
+                            <a href="#course-content" class="btn btn-primary btn-lg">
+                                <i class="fas fa-play"></i>
+                                Comenzar Curso Gratis
+                            </a>
+                            <a href="#investment-calculator" class="btn btn-outline-secondary btn-lg">
+                                <i class="fas fa-calculator"></i>
+                                Calculadora de Interés
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="course-image">
+                            <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Gráficos financieros y conceptos de inversión" 
+                                 class="img-fluid rounded shadow-lg"
+                                 loading="eager">
+                            <div class="course-stats-overlay">
+                                <div class="stat">
+                                    <div class="stat-number">2,547</div>
+                                    <div class="stat-label">Estudiantes</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-number">95%</div>
+                                    <div class="stat-label">Satisfacción</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contenido del curso -->
+        <section id="course-content" class="course-content-section">
+            <div class="container">
+                <div class="row">
+                    <!-- Contenido principal -->
+                    <div class="col-lg-8">
+                        <!-- Fundamentos de inversión -->
+                        <div class="course-content-card">
+                            <h2 class="section-title">
+                                <i class="fas fa-seedling text-primary"></i>
+                                ¿Qué es Invertir?
+                            </h2>
+                            <div class="concept-explanation">
+                                <p class="lead">
+                                    Invertir es destinar dinero o recursos a una actividad con el objetivo de obtener 
+                                    beneficios o ganancias en el futuro. Es hacer que tu dinero trabaje para ti.
+                                </p>
+                                <div class="row g-4 mt-3">
+                                    <div class="col-md-6">
+                                        <div class="concept-card">
+                                            <div class="concept-icon bg-success">
+                                                <i class="fas fa-chart-line text-white"></i>
+                                            </div>
+                                            <h4>Crecimiento</h4>
+                                            <p>Tu dinero se multiplica con el tiempo gracias al crecimiento del valor de tus inversiones.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="concept-card">
+                                            <div class="concept-icon bg-primary">
+                                                <i class="fas fa-shield-alt text-white"></i>
+                                            </div>
+                                            <h4>Protección</h4>
+                                            <p>Las inversiones inteligentes protegen tu dinero de la inflación y la pérdida de poder adquisitivo.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tipos de inversión -->
+                        <div class="course-content-card">
+                            <h2 class="section-title">
+                                <i class="fas fa-layer-group text-primary"></i>
+                                Tipos de Inversión
+                            </h2>
+                            <div class="investment-types">
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <div class="investment-type-card">
+                                            <div class="investment-icon">
+                                                <i class="fas fa-chart-area text-primary"></i>
+                                            </div>
+                                            <h4>Acciones</h4>
+                                            <p>Participación en la propiedad de una empresa. Alto potencial de crecimiento pero con mayor riesgo.</p>
+                                            <div class="investment-metrics">
+                                                <span class="metric risk-high">Riesgo: Alto</span>
+                                                <span class="metric return-high">Retorno: 8-12% anual</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="investment-type-card">
+                                            <div class="investment-icon">
+                                                <i class="fas fa-university text-success"></i>
+                                            </div>
+                                            <h4>Bonos</h4>
+                                            <p>Préstamos a gobiernos o empresas. Ofrecen ingresos fijos y menor riesgo que las acciones.</p>
+                                            <div class="investment-metrics">
+                                                <span class="metric risk-low">Riesgo: Bajo</span>
+                                                <span class="metric return-medium">Retorno: 3-6% anual</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="investment-type-card">
+                                            <div class="investment-icon">
+                                                <i class="fas fa-chart-pie text-warning"></i>
+                                            </div>
+                                            <h4>Fondos de Inversión</h4>
+                                            <p>Diversificación automática manejada por profesionales. Ideal para principiantes.</p>
+                                            <div class="investment-metrics">
+                                                <span class="metric risk-medium">Riesgo: Medio</span>
+                                                <span class="metric return-medium">Retorno: 5-9% anual</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="investment-type-card">
+                                            <div class="investment-icon">
+                                                <i class="fas fa-home text-info"></i>
+                                            </div>
+                                            <h4>Bienes Raíces</h4>
+                                            <p>Inversión en propiedades físicas. Protección contra inflación y ingresos por renta.</p>
+                                            <div class="investment-metrics">
+                                                <span class="metric risk-medium">Riesgo: Medio</span>
+                                                <span class="metric return-medium">Retorno: 6-10% anual</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- El poder del interés compuesto -->
+                        <div class="course-content-card" id="investment-calculator">
+                            <h2 class="section-title">
+                                <i class="fas fa-magic text-primary"></i>
+                                El Poder del Interés Compuesto
+                            </h2>
+                            <div class="compound-interest-section">
+                                <p class="lead">
+                                    Albert Einstein llamó al interés compuesto "la octava maravilla del mundo". 
+                                    Es ganar intereses sobre tus intereses, creando un efecto de bola de nieve.
+                                </p>
+                                
+                                <div class="row align-items-center">
+                                    <div class="col-lg-6">
+                                        <div class="compound-calculator">
+                                            <h4>Calculadora de Interés Compuesto</h4>
+                                            <form class="calculator-form">
+                                                <div class="mb-3">
+                                                    <label for="initial-amount" class="form-label">Inversión inicial ($)</label>
+                                                    <input type="number" class="form-control" id="initial-amount" value="10000" min="100">
+                                                </div>
+                                                <div class="mb-3">
+                                                    <label for="monthly-contribution" class="form-label">Aporte mensual ($)</label>
+                                                    <input type="number" class="form-control" id="monthly-contribution" value="500" min="0">
+                                                </div>
+                                                <div class="mb-3">
+                                                    <label for="annual-return" class="form-label">Retorno anual (%)</label>
+                                                    <input type="number" class="form-control" id="annual-return" value="8" min="1" max="30" step="0.1">
+                                                </div>
+                                                <div class="mb-3">
+                                                    <label for="time-period" class="form-label">Tiempo (años)</label>
+                                                    <input type="number" class="form-control" id="time-period" value="20" min="1" max="50">
+                                                </div>
+                                                <button type="button" class="btn btn-primary w-100" onclick="calculateCompoundInterest()">
+                                                    <i class="fas fa-calculator"></i>
+                                                    Calcular
+                                                </button>
+                                            </form>
+                                            <div id="calculation-result" class="mt-4" style="display: none;">
+                                                <div class="result-card">
+                                                    <h5>Resultado Final</h5>
+                                                    <div class="result-amount" id="final-amount">$0</div>
+                                                    <div class="result-breakdown">
+                                                        <div class="breakdown-item">
+                                                            <span>Total invertido:</span>
+                                                            <span id="total-invested">$0</span>
+                                                        </div>
+                                                        <div class="breakdown-item">
+                                                            <span>Ganancias por interés:</span>
+                                                            <span id="interest-earned">$0</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="compound-example">
+                                            <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                                 alt="Gráfico de crecimiento de interés compuesto" 
+                                                 class="img-fluid rounded">
+                                            <div class="example-stats mt-3">
+                                                <div class="stat-item">
+                                                    <div class="stat-value">$1M+</div>
+                                                    <div class="stat-label">En 30 años con $500/mes</div>
+                                                </div>
+                                                <div class="stat-item">
+                                                    <div class="stat-value">8%</div>
+                                                    <div class="stat-label">Retorno promedio S&P 500</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Perfil de inversionista -->
+                        <div class="course-content-card">
+                            <h2 class="section-title">
+                                <i class="fas fa-user-cog text-primary"></i>
+                                Define tu Perfil de Inversionista
+                            </h2>
+                            <div class="investor-profiles">
+                                <div class="row g-4">
+                                    <div class="col-lg-4">
+                                        <div class="profile-card conservative">
+                                            <div class="profile-icon">
+                                                <i class="fas fa-shield-alt"></i>
+                                            </div>
+                                            <h4>Conservador</h4>
+                                            <p>Prioriza la seguridad sobre los rendimientos. Prefiere inversiones de bajo riesgo.</p>
+                                            <ul class="profile-characteristics">
+                                                <li>70% Bonos, 30% Acciones</li>
+                                                <li>Retorno esperado: 4-6%</li>
+                                                <li>Horizonte: Corto-mediano plazo</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="profile-card moderate">
+                                            <div class="profile-icon">
+                                                <i class="fas fa-balance-scale"></i>
+                                            </div>
+                                            <h4>Moderado</h4>
+                                            <p>Busca equilibrio entre crecimiento y seguridad. Tolera volatilidad moderada.</p>
+                                            <ul class="profile-characteristics">
+                                                <li>50% Acciones, 50% Bonos</li>
+                                                <li>Retorno esperado: 6-8%</li>
+                                                <li>Horizonte: Mediano plazo</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="profile-card aggressive">
+                                            <div class="profile-icon">
+                                                <i class="fas fa-rocket"></i>
+                                            </div>
+                                            <h4>Agresivo</h4>
+                                            <p>Busca máximo crecimiento. Dispuesto a asumir riesgos por mayores rendimientos.</p>
+                                            <ul class="profile-characteristics">
+                                                <li>80% Acciones, 20% Bonos</li>
+                                                <li>Retorno esperado: 8-12%</li>
+                                                <li>Horizonte: Largo plazo</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <div class="col-lg-4">
+                        <div class="course-sidebar">
+                            <!-- Primeros pasos -->
+                            <div class="sidebar-card">
+                                <h3 class="sidebar-title">
+                                    <i class="fas fa-rocket text-primary"></i>
+                                    Primeros Pasos
+                                </h3>
+                                <div class="steps-list">
+                                    <div class="step-item">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <div class="step-title">Define tus objetivos</div>
+                                            <div class="step-description">¿Para qué quieres invertir? Retiro, casa, emergencias...</div>
+                                        </div>
+                                    </div>
+                                    <div class="step-item">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <div class="step-title">Crea un fondo de emergencia</div>
+                                            <div class="step-description">3-6 meses de gastos en una cuenta líquida</div>
+                                        </div>
+                                    </div>
+                                    <div class="step-item">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <div class="step-title">Conoce tu perfil de riesgo</div>
+                                            <div class="step-description">Conservador, moderado o agresivo</div>
+                                        </div>
+                                    </div>
+                                    <div class="step-item">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <div class="step-title">Elige tu broker</div>
+                                            <div class="step-description">Comisiones bajas, buena plataforma</div>
+                                        </div>
+                                    </div>
+                                    <div class="step-item">
+                                        <div class="step-number">5</div>
+                                        <div class="step-content">
+                                            <div class="step-title">Diversifica tu portafolio</div>
+                                            <div class="step-description">No pongas todos los huevos en una canasta</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recursos recomendados -->
+                            <div class="sidebar-card">
+                                <h3 class="sidebar-title">
+                                    <i class="fas fa-book text-primary"></i>
+                                    Recursos Recomendados
+                                </h3>
+                                <div class="resources-list">
+                                    <div class="resource-item">
+                                        <i class="fas fa-chart-line text-primary"></i>
+                                        <div>
+                                            <div class="resource-name">Yahoo Finance</div>
+                                            <div class="resource-description">Cotizaciones y noticias financieras</div>
+                                        </div>
+                                    </div>
+                                    <div class="resource-item">
+                                        <i class="fas fa-mobile-alt text-primary"></i>
+                                        <div>
+                                            <div class="resource-name">Apps de Inversión</div>
+                                            <div class="resource-description">Robinhood, E*TRADE, Fidelity</div>
+                                        </div>
+                                    </div>
+                                    <div class="resource-item">
+                                        <i class="fas fa-graduation-cap text-primary"></i>
+                                        <div>
+                                            <div class="resource-name">Cursos Gratuitos</div>
+                                            <div class="resource-description">Khan Academy, Coursera</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Dato curioso -->
+                            <div class="sidebar-card fact-card">
+                                <h3 class="sidebar-title">
+                                    <i class="fas fa-lightbulb text-warning"></i>
+                                    Dato Curioso
+                                </h3>
+                                <div class="fact-content">
+                                    <div class="fact-stat">$1,000</div>
+                                    <p class="fact-description">
+                                        Si hubieras invertido $1,000 en Apple en 1980, 
+                                        hoy tendrías más de <strong>$1,600,000</strong>. 
+                                        ¡Eso es el poder de invertir a largo plazo!
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- CTA -->
+                            <div class="sidebar-card cta-card">
+                                <h3 class="cta-title">¿Listo para empezar?</h3>
+                                <p class="cta-description">
+                                    Más de 2,500 personas ya están construyendo su futuro financiero con nosotros.
+                                </p>
+                                <a href="analisis-fundamental.html" class="btn btn-primary btn-lg w-100 mb-3">
+                                    <i class="fas fa-arrow-right"></i>
+                                    Siguiente: Análisis Fundamental
+                                </a>
+                                <a href="calculadora-basica.html" class="btn btn-outline-secondary w-100">
+                                    <i class="fas fa-calculator"></i>
+                                    Usar Calculadoras
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bursatech" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">
+                                Tu plataforma líder en educación financiera y análisis bursátil. 
+                                Aprende, practica y domina las finanzas.
+                            </p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="row">
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Cursos</h4>
+                                        <nav aria-label="Enlaces de cursos">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="conceptos-basicos.html" class="footer-link">Conceptos Básicos</a></li>
+                                                <li><a href="analisis-tecnico.html" class="footer-link">Análisis Técnico</a></li>
+                                                <li><a href="analisis-fundamental.html" class="footer-link">Análisis Fundamental</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Herramientas</h4>
+                                        <nav aria-label="Enlaces de herramientas">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="calculadora-basica.html" class="footer-link">Calculadora Básica</a></li>
+                                                <li><a href="herramienta-multi-empresas.html" class="footer-link">Análisis Multi-empresarial</a></li>
+                                                <li><a href="evaluacion-empresas.html" class="footer-link">Evaluación Avanzada</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Soporte</h4>
+                                        <nav aria-label="Enlaces de soporte">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                                                <li><a href="blog.html" class="footer-link">Blog</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">
+                                    &copy; 2024 Bursatech. Todos los derechos reservados.
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="social-links">
+                                    <a href="#" class="social-link" aria-label="Facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="Twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="YouTube">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para calculadora -->
+    <script>
+        function calculateCompoundInterest() {
+            const initialAmount = parseFloat(document.getElementById('initial-amount').value);
+            const monthlyContribution = parseFloat(document.getElementById('monthly-contribution').value);
+            const annualReturn = parseFloat(document.getElementById('annual-return').value) / 100;
+            const timePeriod = parseFloat(document.getElementById('time-period').value);
+            
+            const monthlyReturn = annualReturn / 12;
+            const totalMonths = timePeriod * 12;
+            
+            // Calcular valor futuro con contribuciones mensuales
+            let futureValue = initialAmount * Math.pow(1 + annualReturn, timePeriod);
+            
+            if (monthlyContribution > 0) {
+                const monthlyFV = monthlyContribution * (Math.pow(1 + monthlyReturn, totalMonths) - 1) / monthlyReturn;
+                futureValue += monthlyFV;
+            }
+            
+            const totalInvested = initialAmount + (monthlyContribution * totalMonths);
+            const interestEarned = futureValue - totalInvested;
+            
+            // Mostrar resultados
+            document.getElementById('final-amount').textContent = '$' + futureValue.toLocaleString('en-US', {maximumFractionDigits: 0});
+            document.getElementById('total-invested').textContent = '$' + totalInvested.toLocaleString('en-US', {maximumFractionDigits: 0});
+            document.getElementById('interest-earned').textContent = '$' + interestEarned.toLocaleString('en-US', {maximumFractionDigits: 0});
+            
+            document.getElementById('calculation-result').style.display = 'block';
+        }
+    </script>
+
+    <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-  </body>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>

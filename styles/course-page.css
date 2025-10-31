@@ -1,0 +1,912 @@
+/* Estilos para páginas de cursos */
+
+/* Course Hero Section */
+.course-hero {
+    background: linear-gradient(135deg, var(--color-background) 0%, #e0f2fe 100%);
+    padding: var(--spacing-20) var(--spacing-8);
+    margin-top: 80px; /* Ajuste para navbar fija */
+    position: relative;
+    overflow: hidden;
+}
+
+.course-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%231e40af' fill-opacity='0.02'%3E%3Cpath d='m36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+    z-index: -1;
+}
+
+.course-breadcrumb {
+    margin-bottom: var(--spacing-4);
+}
+
+.breadcrumb {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: ">";
+    color: var(--color-text-muted);
+}
+
+.breadcrumb-item a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+    text-decoration: underline;
+}
+
+.course-title {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-4);
+    line-height: 1.2;
+}
+
+.course-subtitle {
+    font-size: var(--font-size-xl);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: var(--spacing-8);
+}
+
+.course-meta-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-6);
+    margin-bottom: var(--spacing-8);
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    color: var(--color-text-primary);
+    font-size: var(--font-size-sm);
+}
+
+.meta-item i {
+    font-size: var(--font-size-base);
+}
+
+.course-actions {
+    display: flex;
+    gap: var(--spacing-4);
+    flex-wrap: wrap;
+}
+
+.course-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.course-stats-overlay {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    background: white;
+    padding: var(--spacing-4);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    gap: var(--spacing-6);
+    z-index: 2;
+}
+
+.course-stats-overlay .stat {
+    text-align: center;
+}
+
+.course-stats-overlay .stat-number {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary);
+    line-height: 1;
+}
+
+.course-stats-overlay .stat-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Course Content Section */
+.course-content-section {
+    padding: var(--spacing-20) 0;
+    background: var(--color-white);
+}
+
+.course-content-card {
+    background: var(--color-background);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-8);
+    margin-bottom: var(--spacing-8);
+    border: 1px solid #e5e7eb;
+    box-shadow: var(--shadow-sm);
+}
+
+.section-title {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-6);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+}
+
+.section-title i {
+    font-size: var(--font-size-xl);
+}
+
+/* Learning Objectives */
+.learning-objectives {
+    margin-bottom: var(--spacing-4);
+}
+
+.objective-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    padding: var(--spacing-3);
+    background: white;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-3);
+    border: 1px solid #e5e7eb;
+    transition: all var(--transition-base);
+}
+
+.objective-item:hover {
+    box-shadow: var(--shadow-sm);
+    transform: translateX(5px);
+}
+
+.objective-item i {
+    font-size: var(--font-size-lg);
+}
+
+.objective-item span {
+    color: var(--color-text-primary);
+    font-weight: var(--font-weight-medium);
+}
+
+/* Course Modules */
+.course-modules {
+    margin-bottom: var(--spacing-4);
+}
+
+.module-item {
+    background: white;
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-6);
+    border: 1px solid #e5e7eb;
+    overflow: hidden;
+    transition: all var(--transition-base);
+}
+
+.module-item:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.module-header {
+    background: var(--color-primary);
+    color: white;
+    padding: var(--spacing-4) var(--spacing-6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.module-title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+}
+
+.module-title i {
+    font-size: var(--font-size-base);
+}
+
+.module-duration {
+    font-size: var(--font-size-sm);
+    opacity: 0.9;
+}
+
+.module-lessons {
+    padding: var(--spacing-4);
+}
+
+.lesson-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    padding: var(--spacing-3) var(--spacing-4);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-2);
+    transition: all var(--transition-base);
+    text-decoration: none;
+    color: var(--color-text-primary);
+    border: 1px solid transparent;
+}
+
+.lesson-item:hover {
+    background: var(--color-background);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-color: var(--color-primary);
+    transform: translateX(8px);
+}
+
+.lesson-item i {
+    color: var(--color-primary);
+    font-size: var(--font-size-sm);
+}
+
+.lesson-item span:first-of-type {
+    flex: 1;
+    font-weight: var(--font-weight-medium);
+}
+
+.lesson-duration {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    background: #f3f4f6;
+    padding: var(--spacing-1) var(--spacing-2);
+    border-radius: var(--radius-sm);
+}
+
+/* Final Project */
+.final-project {
+    display: flex;
+    gap: var(--spacing-8);
+    align-items: flex-start;
+}
+
+.project-description {
+    flex: 2;
+}
+
+.project-description h3 {
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-4);
+    font-size: var(--font-size-xl);
+}
+
+.project-description p {
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: var(--spacing-6);
+}
+
+.project-deliverables h4 {
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-3);
+    font-size: var(--font-size-lg);
+}
+
+.project-deliverables ul {
+    list-style: none;
+    padding: 0;
+}
+
+.project-deliverables li {
+    position: relative;
+    padding-left: var(--spacing-6);
+    margin-bottom: var(--spacing-2);
+    color: var(--color-text-primary);
+}
+
+.project-deliverables li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--color-success);
+    font-weight: var(--font-weight-bold);
+}
+
+.project-image {
+    flex: 1;
+}
+
+.project-image img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+/* Sidebar */
+.course-sidebar {
+    position: sticky;
+    top: 100px;
+}
+
+.sidebar-card {
+    background: var(--color-background);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-6);
+    margin-bottom: var(--spacing-6);
+    border: 1px solid #e5e7eb;
+    box-shadow: var(--shadow-sm);
+}
+
+.sidebar-title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-4);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+}
+
+/* Tools List */
+.tools-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+}
+
+.tool-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    padding: var(--spacing-4);
+    background: white;
+    border-radius: var(--radius-lg);
+    border: 1px solid #e5e7eb;
+    transition: all var(--transition-base);
+    text-decoration: none;
+    color: var(--color-text-primary);
+}
+
+.tool-item:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+    text-decoration: none;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.tool-item i {
+    font-size: var(--font-size-xl);
+    color: var(--color-primary);
+    width: 40px;
+    text-align: center;
+}
+
+.tool-name {
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-1);
+}
+
+.tool-description {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+/* Certification */
+.certification-info img {
+    width: 100%;
+    height: auto;
+}
+
+.certification-features {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2);
+}
+
+.certification-features .feature {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-primary);
+}
+
+/* CTA Card */
+.cta-card {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: white;
+    text-align: center;
+}
+
+.cta-title {
+    color: white;
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-4);
+}
+
+.cta-description {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--spacing-6);
+    line-height: var(--line-height-relaxed);
+}
+
+.guarantee {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-2);
+    color: rgba(255, 255, 255, 0.9);
+    font-size: var(--font-size-sm);
+}
+
+.guarantee i {
+    color: var(--color-accent);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .course-hero {
+        padding: var(--spacing-16) var(--spacing-4);
+        text-align: center;
+    }
+    
+    .course-title {
+        font-size: var(--font-size-3xl);
+    }
+    
+    .course-meta-info {
+        justify-content: center;
+        gap: var(--spacing-4);
+    }
+    
+    .course-actions {
+        justify-content: center;
+    }
+    
+    .course-stats-overlay {
+        position: static;
+        margin-top: var(--spacing-4);
+        align-self: center;
+    }
+    
+    .final-project {
+        flex-direction: column;
+        gap: var(--spacing-6);
+    }
+    
+    .course-sidebar {
+        position: static;
+        margin-top: var(--spacing-8);
+    }
+    
+    .module-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-2);
+    }
+    
+    .lesson-item {
+        flex-wrap: wrap;
+    }
+    
+    .lesson-duration {
+        order: 3;
+        flex-basis: 100%;
+        margin-top: var(--spacing-2);
+        align-self: flex-start;
+    }
+}
+
+@media (max-width: 576px) {
+    .course-content-card {
+        padding: var(--spacing-4);
+    }
+    
+    .sidebar-card {
+        padding: var(--spacing-4);
+    }
+    
+    .objective-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-2);
+    }
+    
+    .tool-item {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--spacing-2);
+    }
+}
+
+/* === Estilos específicos para Conceptos Básicos === */
+
+/* Conceptos básicos - estilos específicos */
+.concept-explanation {
+    margin-top: 1rem;
+}
+
+.concept-card {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.concept-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.concept-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 1.5rem;
+}
+
+.concept-card h4 {
+    color: var(--color-text);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.concept-card p {
+    color: var(--color-text-light);
+    margin: 0;
+}
+
+/* Tipos de inversión */
+.investment-types {
+    margin-top: 1rem;
+}
+
+.investment-type-card {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.investment-type-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.investment-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.investment-type-card h4 {
+    color: var(--color-text);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.investment-type-card p {
+    color: var(--color-text-light);
+    margin-bottom: 1.5rem;
+}
+
+.investment-metrics {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.metric {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.risk-high {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.risk-medium {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+.risk-low {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.return-high {
+    background-color: #ede9fe;
+    color: #7c3aed;
+}
+
+.return-medium {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+/* Calculadora de interés compuesto */
+.compound-interest-section {
+    margin-top: 1rem;
+}
+
+.compound-calculator {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    padding: 2rem;
+}
+
+.calculator-form .form-label {
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.calculator-form .form-control {
+    border-radius: 0.5rem;
+    border: 1px solid var(--color-border);
+    padding: 0.75rem 1rem;
+}
+
+.result-card {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    color: white;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.result-amount {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.result-breakdown {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.breakdown-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.compound-example {
+    text-align: center;
+}
+
+.example-stats {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+}
+
+/* Perfiles de inversionista */
+.investor-profiles {
+    margin-top: 1rem;
+}
+
+.profile-card {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.conservative {
+    border-left: 4px solid #10b981;
+}
+
+.moderate {
+    border-left: 4px solid #f59e0b;
+}
+
+.aggressive {
+    border-left: 4px solid #ef4444;
+}
+
+.profile-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.conservative .profile-icon {
+    background-color: #10b981;
+}
+
+.moderate .profile-icon {
+    background-color: #f59e0b;
+}
+
+.aggressive .profile-icon {
+    background-color: #ef4444;
+}
+
+.profile-card h4 {
+    color: var(--color-text);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.profile-card p {
+    color: var(--color-text-light);
+    margin-bottom: 1.5rem;
+}
+
+.profile-characteristics {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.profile-characteristics li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+}
+
+.profile-characteristics li:last-child {
+    border-bottom: none;
+}
+
+/* Sidebar - Primeros pasos */
+.steps-list {
+    margin-top: 1rem;
+}
+
+.step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.step-number {
+    width: 30px;
+    height: 30px;
+    background-color: var(--color-primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.step-content {
+    flex: 1;
+}
+
+.step-title {
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 0.25rem;
+}
+
+.step-description {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+}
+
+/* Recursos recomendados */
+.resources-list {
+    margin-top: 1rem;
+}
+
+.resource-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.resource-item:last-child {
+    border-bottom: none;
+}
+
+.resource-item i {
+    font-size: 1.2rem;
+    width: 24px;
+    text-align: center;
+}
+
+.resource-name {
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 0.25rem;
+}
+
+.resource-description {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+}
+
+/* Dato curioso */
+.fact-card {
+    background: linear-gradient(135deg, #fef3c7, #fed7aa);
+    border: none;
+}
+
+.fact-content {
+    text-align: center;
+}
+
+.fact-stat {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.fact-description {
+    color: var(--color-text);
+    margin: 0;
+    line-height: 1.6;
+}

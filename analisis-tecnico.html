@@ -1,105 +1,597 @@
 <!DOCTYPE html>
-<html>
-  <head>
-      <!-- Aquí va información importante pero no visible dentro del navegador -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no"/>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" 
-      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <title>Bursatech - Análisis Técnico</title>
-    <link rel="stylesheet" type="text/css" href="styles/navbar-footer.css" />
-    <link rel="stylesheet" type="text/css" href="styles/20000-anatec.css" />
-  </head>
-  <body>
-    <!-- Header con barra de navegación -->
-    <section class="fixed-header">
-      <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-        <div class="container-fluid">
-          <a class="navbar-brand" href="#">
-            <img src="images/coltech-01.png" alt="Coltech"/>
-          </a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav mx-auto">
-              <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-              </li>
-              <li class="nav-item">
-                    <a class="nav-link" href="00000-blog.html">Blog</a>
-              </li>
-              <li class="nav-item dropdown">
-                    <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                    <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                      Empezar a invertir
-                    </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Introducción</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                      <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                      <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                      <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                      <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                      <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                      <li><a class="dropdown-item" href="#">Acciones</a></li>
-                      <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                      <li><a class="dropdown-item" href="#">ETFs</a></li>
-                      <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                      <!-- <li><hr class="dropdown-divider"></li> -->
-                  </ul>
-              </li>
-              <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Análisis Técnico
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Introducción</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                    <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                    <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
-                </ul>
-              </li>
-              <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                      Análisis Fundamental
-                    </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Introducción</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                      <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                      <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
-                    </ul>
-              </li>
-              <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                  Ejemplos de interpretación
+<html lang="es-MX">
+<head>
+    <!-- Meta tags básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    
+    <!-- SEO Meta Tags -->
+    <title>Análisis Técnico Profesional | Trading y Gráficos - Bursatech</title>
+    <meta name="description" content="📈 Domina el análisis técnico desde cero. Patrones, indicadores, velas japonesas y gestión de riesgo. Curso completo para traders e inversionistas.">
+    <meta name="keywords" content="análisis técnico, trading, gráficos, indicadores técnicos, velas japonesas, patrones, RSI, MACD, soporte resistencia">
+    <meta name="author" content="Bursatech">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Análisis Técnico Profesional - Bursatech">
+    <meta property="og:description" content="Aprende a leer gráficos como un profesional. Curso completo de análisis técnico con estrategias probadas y gestión de riesgo.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://bursatech.com/analisis-tecnico.html">
+    <meta property="og:image" content="https://bursatech.com/images/og-analisis-tecnico.jpg">
+    <meta property="og:site_name" content="Bursatech">
+    
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- CSS Files -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/navbar-footer.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/education-sections.css">
+    <link rel="stylesheet" href="styles/course-page.css">
+</head>
+
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+    
+    <!-- Header con navegación -->
+    <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Navegación principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html" aria-label="Bursatech - Inicio">
+                    <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
                 </a>
-                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                  <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                  <li><hr class="dropdown-divider"></li>
-                  <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                  <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                  <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                </ul>
-              </li>
-              <li class="nav-item">
-                    <a class="nav-link" href="#">Contacto</a>
-              </li>
-            </ul>
-            <form class="d-flex">
-              <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                  <button class="btn btn-outline-success" type="submit">Buscar</button>
-              </form>
-            </form>
-          </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="index.html" role="menuitem">
+                                <i class="fas fa-home" aria-hidden="true"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="conceptos-basicos.html" role="menuitem">
+                                <i class="fas fa-book" aria-hidden="true"></i> Conceptos Básicos
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link active" href="analisis-tecnico.html" role="menuitem" aria-current="page">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i> Análisis Técnico
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="analisis-fundamental.html" role="menuitem">
+                                <i class="fas fa-calculator" aria-hidden="true"></i> Análisis Fundamental
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="calculadora-basica.html" role="menuitem">
+                                <i class="fas fa-tools" aria-hidden="true"></i> Herramientas
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="blog.html" role="menuitem">
+                                <i class="fas fa-blog" aria-hidden="true"></i> Blog
+                            </a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="contacto.html" role="menuitem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i> Contacto
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        <!-- Hero section del curso -->
+        <section class="course-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="course-breadcrumb">
+                            <nav aria-label="breadcrumb">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">Análisis Técnico</li>
+                                </ol>
+                            </nav>
+                        </div>
+                        <h1 class="course-title">
+                            <i class="fas fa-chart-line text-primary"></i>
+                            Análisis Técnico Profesional
+                        </h1>
+                        <p class="course-subtitle">
+                            Aprende a leer gráficos, identificar patrones y dominar indicadores técnicos. 
+                            Desarrolla tu timing perfecto para entrar y salir del mercado con confianza.
+                        </p>
+                        <div class="course-meta-info">
+                            <div class="meta-item">
+                                <i class="fas fa-clock text-primary"></i>
+                                <span>6 horas de contenido</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-signal text-primary"></i>
+                                <span>Nivel: Principiante</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-star text-warning"></i>
+                                <span>4.8 (1,892 estudiantes)</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-certificate text-primary"></i>
+                                <span>Certificado incluido</span>
+                            </div>
+                        </div>
+                        <div class="course-actions">
+                            <a href="#course-content" class="btn btn-primary btn-lg">
+                                <i class="fas fa-play"></i>
+                                Comenzar Curso Gratis
+                            </a>
+                            <a href="#course-modules" class="btn btn-outline-secondary btn-lg">
+                                <i class="fas fa-list"></i>
+                                Ver Temario
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="course-image">
+                            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Gráficos de trading y análisis técnico" 
+                                 class="img-fluid rounded shadow-lg"
+                                 loading="eager">
+                            <div class="course-stats-overlay">
+                                <div class="stat">
+                                    <div class="stat-number">1,892</div>
+                                    <div class="stat-label">Estudiantes</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-number">92%</div>
+                                    <div class="stat-label">Completan</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contenido del curso -->
+        <section id="course-content" class="course-content-section">
+            <div class="container">
+                <div class="row">
+                    <!-- Contenido principal -->
+                    <div class="col-lg-8">
+                        <div class="course-content-card">
+                            <h2 class="section-title">
+                                <i class="fas fa-bullseye text-primary"></i>
+                                Lo que dominarás
+                            </h2>
+                            <div class="learning-objectives">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="objective-item">
+                                            <i class="fas fa-check-circle text-success"></i>
+                                            <span>Lectura de gráficos y timeframes</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="objective-item">
+                                            <i class="fas fa-check-circle text-success"></i>
+                                            <span>Patrones de velas japonesas</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="objective-item">
+                                            <i class="fas fa-check-circle text-success"></i>
+                                            <span>Niveles de soporte y resistencia</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="objective-item">
+                                            <i class="fas fa-check-circle text-success"></i>
+                                            <span>Indicadores técnicos (RSI, MACD, MA)</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="objective-item">
+                                            <i class="fas fa-check-circle text-success"></i>
+                                            <span>Estrategias de entrada y salida</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="objective-item">
+                                            <i class="fas fa-check-circle text-success"></i>
+                                            <span>Gestión de riesgo y money management</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Estrategias destacadas -->
+                        <div class="course-content-card">
+                            <h2 class="section-title">
+                                <i class="fas fa-chess text-primary"></i>
+                                Estrategias que Aprenderás
+                            </h2>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="strategy-card">
+                                        <div class="strategy-icon">
+                                            <i class="fas fa-chart-line text-primary"></i>
+                                        </div>
+                                        <h3>Trend Following</h3>
+                                        <p>Aprende a identificar y seguir tendencias principales del mercado para maximizar ganancias a largo plazo.</p>
+                                        <div class="strategy-stats">
+                                            <span class="stat"><i class="fas fa-trophy"></i> 75% Win Rate</span>
+                                            <span class="stat"><i class="fas fa-clock"></i> Mediano plazo</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="strategy-card">
+                                        <div class="strategy-icon">
+                                            <i class="fas fa-crosshairs text-success"></i>
+                                        </div>
+                                        <h3>Scalping</h3>
+                                        <p>Técnicas de trading de alta frecuencia para obtener ganancias pequeñas pero consistentes en cortos períodos.</p>
+                                        <div class="strategy-stats">
+                                            <span class="stat"><i class="fas fa-bolt"></i> Alta frecuencia</span>
+                                            <span class="stat"><i class="fas fa-clock"></i> 1-5 minutos</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="strategy-card">
+                                        <div class="strategy-icon">
+                                            <i class="fas fa-arrows-alt-h text-warning"></i>
+                                        </div>
+                                        <h3>Range Trading</h3>
+                                        <p>Estrategias para operar en mercados laterales aprovechando rebotes en soportes y resistencias.</p>
+                                        <div class="strategy-stats">
+                                            <span class="stat"><i class="fas fa-balance-scale"></i> Equilibrio</span>
+                                            <span class="stat"><i class="fas fa-clock"></i> Intradía</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="strategy-card">
+                                        <div class="strategy-icon">
+                                            <i class="fas fa-bolt text-danger"></i>
+                                        </div>
+                                        <h3>Breakout Trading</h3>
+                                        <p>Aprende a identificar y aprovechar rupturas de niveles clave para captuar movimientos explosivos.</p>
+                                        <div class="strategy-stats">
+                                            <span class="stat"><i class="fas fa-rocket"></i> Alto potencial</span>
+                                            <span class="stat"><i class="fas fa-clock"></i> Swing trading</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Módulos del curso -->
+                        <div class="course-content-card" id="course-modules">
+                            <h2 class="section-title">
+                                <i class="fas fa-list text-primary"></i>
+                                Temario del Curso
+                            </h2>
+                            <div class="course-modules">
+                                <div class="module-item">
+                                    <div class="module-header">
+                                        <h3 class="module-title">
+                                            <i class="fas fa-chart-bar text-primary"></i>
+                                            Módulo 1: Fundamentos de Gráficos
+                                        </h3>
+                                        <span class="module-duration">1.5 horas</span>
+                                    </div>
+                                    <div class="module-lessons">
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>Introducción al análisis técnico</span>
+                                            <span class="lesson-duration">12 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>Tipos de gráficos: Líneas, barras y velas</span>
+                                            <span class="lesson-duration">18 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>Timeframes y su importancia</span>
+                                            <span class="lesson-duration">15 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas file-alt text-primary"></i>
+                                            <span>Ejercicio: Configurar tu plataforma de trading</span>
+                                            <span class="lesson-duration">25 min</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="module-item">
+                                    <div class="module-header">
+                                        <h3 class="module-title">
+                                            <i class="fas fa-yin-yang text-primary"></i>
+                                            Módulo 2: Velas Japonesas
+                                        </h3>
+                                        <span class="module-duration">2 horas</span>
+                                    </div>
+                                    <div class="module-lessons">
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>Anatomía de una vela japonesa</span>
+                                            <span class="lesson-duration">20 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>Patrones de reversión: Doji, Hammer, Shooting Star</span>
+                                            <span class="lesson-duration">35 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>Patrones de continuación: Marubozu, Belt Hold</span>
+                                            <span class="lesson-duration">25 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas fa-chart-line text-primary"></i>
+                                            <span>Práctica: Identificar patrones en gráficos reales</span>
+                                            <span class="lesson-duration">40 min</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="module-item">
+                                    <div class="module-header">
+                                        <h3 class="module-title">
+                                            <i class="fas fa-layer-group text-primary"></i>
+                                            Módulo 3: Indicadores Técnicos
+                                        </h3>
+                                        <span class="module-duration">2.5 horas</span>
+                                    </div>
+                                    <div class="module-lessons">
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>Medias móviles simples y exponenciales</span>
+                                            <span class="lesson-duration">30 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>RSI: Índice de Fuerza Relativa</span>
+                                            <span class="lesson-duration">25 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>MACD: Convergencia y Divergencia</span>
+                                            <span class="lesson-duration">30 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas fa-video text-primary"></i>
+                                            <span>Bandas de Bollinger y volatilidad</span>
+                                            <span class="lesson-duration">25 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <i class="fas fa-chart-area text-primary"></i>
+                                            <span>Combinando indicadores: Estrategias prácticas</span>
+                                            <span class="lesson-duration">40 min</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <div class="col-lg-4">
+                        <div class="course-sidebar">
+                            <!-- Herramientas para trading -->
+                            <div class="sidebar-card">
+                                <h3 class="sidebar-title">
+                                    <i class="fas fa-tools text-primary"></i>
+                                    Herramientas de Trading
+                                </h3>
+                                <div class="tools-list">
+                                    <div class="tool-item">
+                                        <i class="fas fa-chart-line"></i>
+                                        <div>
+                                            <div class="tool-name">TradingView Gratis</div>
+                                            <div class="tool-description">Plataforma de gráficos profesional</div>
+                                        </div>
+                                    </div>
+                                    <div class="tool-item">
+                                        <i class="fas fa-calculator"></i>
+                                        <div>
+                                            <div class="tool-name">Calculadora de Riesgo</div>
+                                            <div class="tool-description">Calcula position size y stop loss</div>
+                                        </div>
+                                    </div>
+                                    <div class="tool-item">
+                                        <i class="fas fa-file-excel"></i>
+                                        <div>
+                                            <div class="tool-name">Journal de Trading</div>
+                                            <div class="tool-description">Plantilla Excel para seguimiento</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Indicadores destacados -->
+                            <div class="sidebar-card">
+                                <h3 class="sidebar-title">
+                                    <i class="fas fa-chart-bar text-primary"></i>
+                                    Indicadores Clave
+                                </h3>
+                                <div class="indicators-showcase">
+                                    <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         alt="Indicadores técnicos en gráfico de trading" 
+                                         class="img-fluid rounded mb-3">
+                                    <div class="indicator-list">
+                                        <div class="indicator-item">
+                                            <span class="indicator-name">RSI</span>
+                                            <span class="indicator-type">Momentum</span>
+                                        </div>
+                                        <div class="indicator-item">
+                                            <span class="indicator-name">MACD</span>
+                                            <span class="indicator-type">Tendencia</span>
+                                        </div>
+                                        <div class="indicator-item">
+                                            <span class="indicator-name">MA 20/50</span>
+                                            <span class="indicator-type">Tendencia</span>
+                                        </div>
+                                        <div class="indicator-item">
+                                            <span class="indicator-name">Bollinger</span>
+                                            <span class="indicator-type">Volatilidad</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Estadísticas del curso -->
+                            <div class="sidebar-card">
+                                <h3 class="sidebar-title">
+                                    <i class="fas fa-trophy text-primary"></i>
+                                    Estadísticas del Curso
+                                </h3>
+                                <div class="course-stats">
+                                    <div class="stat-row">
+                                        <span class="stat-label">Estudiantes activos:</span>
+                                        <span class="stat-value">1,892</span>
+                                    </div>
+                                    <div class="stat-row">
+                                        <span class="stat-label">Promedio de calificación:</span>
+                                        <span class="stat-value">4.8/5 ⭐</span>
+                                    </div>
+                                    <div class="stat-row">
+                                        <span class="stat-label">Tasa de finalización:</span>
+                                        <span class="stat-value">92%</span>
+                                    </div>
+                                    <div class="stat-row">
+                                        <span class="stat-label">Tiempo promedio:</span>
+                                        <span class="stat-value">6 horas</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CTA -->
+                            <div class="sidebar-card cta-card">
+                                <h3 class="cta-title">¿Listo para tradear?</h3>
+                                <p class="cta-description">
+                                    Únete a más de 1,800 traders que ya están aplicando análisis técnico profesional.
+                                </p>
+                                <a href="#course-content" class="btn btn-primary btn-lg w-100 mb-3">
+                                    <i class="fas fa-play"></i>
+                                    Empezar Gratis
+                                </a>
+                                <div class="guarantee">
+                                    <i class="fas fa-shield-alt text-success"></i>
+                                    <span>Sin riesgo, 100% gratis</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bursatech" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <img src="images/coltech-01.png" alt="Logo Bursatech" class="footer-logo">
+                            <p class="footer-description">
+                                Tu plataforma líder en educación financiera y análisis bursátil. 
+                                Aprende, practica y domina las finanzas.
+                            </p>
+                        </div>
+                        <div class="footer-links">
+                            <div class="row">
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Cursos</h4>
+                                        <nav aria-label="Enlaces de cursos">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="conceptos-basicos.html" class="footer-link">Conceptos Básicos</a></li>
+                                                <li><a href="analisis-tecnico.html" class="footer-link">Análisis Técnico</a></li>
+                                                <li><a href="analisis-fundamental.html" class="footer-link">Análisis Fundamental</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Herramientas</h4>
+                                        <nav aria-label="Enlaces de herramientas">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="calculadora-basica.html" class="footer-link">Calculadora Básica</a></li>
+                                                <li><a href="herramienta-multi-empresas.html" class="footer-link">Análisis Multi-empresarial</a></li>
+                                                <li><a href="evaluacion-empresas.html" class="footer-link">Evaluación Avanzada</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-6">
+                                    <div class="footer-section">
+                                        <h4 class="footer-subtitle">Soporte</h4>
+                                        <nav aria-label="Enlaces de soporte">
+                                            <ul class="footer-links list-unstyled">
+                                                <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                                                <li><a href="blog.html" class="footer-link">Blog</a></li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <p class="copyright">
+                                    &copy; 2024 Bursatech. Todos los derechos reservados.
+                                </p>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="social-links">
+                                    <a href="#" class="social-link" aria-label="Facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="Twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-link" aria-label="YouTube">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </nav>
-    </section>
-    <!-- Esto es lo que se verá en el navegador web -->
-  </body>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script src="scripts/analytics.js" defer></script>
+</body>
 </html>
