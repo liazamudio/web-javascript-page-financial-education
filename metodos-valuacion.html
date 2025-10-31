@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> - Bursatech</title>
-    <meta name="description" content="Herramientas profesionales de análisis financiero y valuación empresarial.">
+    <title>Métodos de Valuación Empresarial - Bursatech</title>
+    <meta name="description" content="Aprende los principales métodos de valuación empresarial: flujos descontados, múltiplos y métodos comparativos para valuar empresas correctamente.">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="styles/variables.css">
@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="stylesheet" href="styles/course-page.css">
     <link rel="stylesheet" href="styles/calculator-tools.css">
+    <link rel="stylesheet" href="styles/methods-valuacion.css">
 </head>
 <body>
     <header role="banner" class="fixed-header">
@@ -125,12 +126,12 @@
                     <div class="col-lg-6">
                         <div class="hero-content">
                             <div class="course-badge"><i class="fas fa-chart-bar"></i> Análisis Fundamental</div>
-                            <h1 class="hero-title"></h1>
-                            <p class="hero-subtitle">Herramientas profesionales de análisis financiero y valuación empresarial para tomar mejores decisiones de inversión.</p>
+                            <h1 class="hero-title">Métodos de Valuación Empresarial</h1>
+                            <p class="hero-subtitle">Domina las principales técnicas de valuación: flujos descontados (DCF), múltiplos comparables y métodos de valoración relativa para determinar el valor justo de las empresas.</p>
                             <div class="hero-stats">
-                                <div class="stat-item"><div class="stat-number">10+</div><div class="stat-label">Herramientas</div></div>
-                                <div class="stat-item"><div class="stat-number">30 min</div><div class="stat-label">Duración</div></div>
-                                <div class="stat-item"><div class="stat-number"></div><div class="stat-label">Nivel Avanzado</div></div>
+                                <div class="stat-item"><div class="stat-number">5</div><div class="stat-label">Métodos</div></div>
+                                <div class="stat-item"><div class="stat-number">45 min</div><div class="stat-label">Duración</div></div>
+                                <div class="stat-item"><div class="stat-number">📈</div><div class="stat-label">Nivel Avanzado</div></div>
                             </div>
                         </div>
                     </div>
@@ -142,32 +143,168 @@
                 </div>
             </div>
         </section>
-        <section class="tool-section">
+        <section class="content-section py-5">
             <div class="container">
                 <div class="row">
                     <div class="col-12">
-                        <h2 class="section-title text-center mb-5"><i class="fas fa-tools text-primary"></i> Herramientas de </h2>
+                        <h2 class="section-title text-center mb-5"><i class="fas fa-chart-bar text-primary"></i> Métodos de Valuación Empresarial</h2>
                     </div>
                 </div>
-                <div class="row">
-                    <div class="col-lg-8 mx-auto">
-                        <div class="calculator-card">
-                            <h3><i class="fas fa-calculator"></i> </h3>
-                            <p>Herramientas profesionales para análisis y evaluación empresarial.</p>
-                            <div class="tool-content">
-                                <div class="row">
-                                    <div class="col-md-6 mb-3">
-                                        <label class="form-label">Empresa</label>
-                                        <input type="text" class="form-control" placeholder="Nombre de la empresa">
-                                    </div>
-                                    <div class="col-md-6 mb-3">
-                                        <label class="form-label">Ticker</label>
-                                        <input type="text" class="form-control" placeholder="AAPL">
-                                    </div>
+                
+                <!-- Introducción -->
+                <div class="row mb-5">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="content-card">
+                            <h3><i class="fas fa-lightbulb text-warning"></i> ¿Qué son los Métodos de Valuación?</h3>
+                            <p class="lead">Los métodos de valuación empresarial son técnicas analíticas que nos permiten determinar el valor económico de una empresa. Estos métodos son fundamentales para:</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check text-success"></i> Decisiones de inversión y compra de acciones</li>
+                                <li><i class="fas fa-check text-success"></i> Fusiones y adquisiciones empresariales</li>
+                                <li><i class="fas fa-check text-success"></i> Evaluación del desempeño gerencial</li>
+                                <li><i class="fas fa-check text-success"></i> Planificación financiera estratégica</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Método 1: Flujos Descontados -->
+                <div class="row mb-4">
+                    <div class="col-lg-6 mb-4">
+                        <div class="method-card h-100">
+                            <div class="method-header bg-primary text-white">
+                                <h4><i class="fas fa-money-bill-wave"></i> Flujos Descontados (DCF)</h4>
+                                <span class="difficulty-badge">Avanzado</span>
+                            </div>
+                            <div class="method-body">
+                                <p><strong>Concepto:</strong> Valúa una empresa basándose en sus flujos de efectivo futuros esperados, descontados a su valor presente.</p>
+                                <div class="formula-box">
+                                    <strong>Fórmula:</strong><br>
+                                    <code>Valor = Σ FCF / (1 + WACC)ⁿ + Valor Terminal</code>
                                 </div>
-                                <div class="text-center">
-                                    <button type="button" class="btn btn-primary btn-lg" onclick="calculateResults()">
-                                        <i class="fas fa-chart-area"></i> Calcular
+                                <ul class="method-features">
+                                    <li>✓ Método más fundamental y teóricamente sólido</li>
+                                    <li>✓ Considera perspectivas futuras de la empresa</li>
+                                    <li>✗ Sensible a supuestos y proyecciones</li>
+                                    <li>✗ Requiere experiencia para aplicar correctamente</li>
+                                </ul>
+                                <a href="flujos-descontados.html" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-arrow-right"></i> Aprender DCF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Método 2: Múltiplos Comparables -->
+                    <div class="col-lg-6 mb-4">
+                        <div class="method-card h-100">
+                            <div class="method-header bg-success text-white">
+                                <h4><i class="fas fa-chart-line"></i> Múltiplos Comparables</h4>
+                                <span class="difficulty-badge">Intermedio</span>
+                            </div>
+                            <div class="method-body">
+                                <p><strong>Concepto:</strong> Compara la empresa con otras similares usando ratios financieros como P/E, P/B, EV/EBITDA.</p>
+                                <div class="formula-box">
+                                    <strong>Ejemplos:</strong><br>
+                                    <code>P/E, P/B, EV/EBITDA, P/S</code>
+                                </div>
+                                <ul class="method-features">
+                                    <li>✓ Fácil de entender y aplicar</li>
+                                    <li>✓ Refleja condiciones actuales del mercado</li>
+                                    <li>✗ Puede perpetuar sobre/subvaluaciones</li>
+                                    <li>✗ Requiere empresas verdaderamente comparables</li>
+                                </ul>
+                                <a href="multiplos-valuacion.html" class="btn btn-success btn-sm">
+                                    <i class="fas fa-arrow-right"></i> Aprender Múltiplos
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Método 3: Valuación Relativa -->
+                <div class="row mb-4">
+                    <div class="col-lg-6 mb-4">
+                        <div class="method-card h-100">
+                            <div class="method-header bg-info text-white">
+                                <h4><i class="fas fa-balance-scale"></i> Valuación Relativa</h4>
+                                <span class="difficulty-badge">Intermedio</span>
+                            </div>
+                            <div class="method-body">
+                                <p><strong>Concepto:</strong> Determina el valor comparando con transacciones previas de empresas similares o del mismo sector.</p>
+                                <div class="formula-box">
+                                    <strong>Base:</strong><br>
+                                    <code>Valor = Métrica × Múltiplo del Sector</code>
+                                </div>
+                                <ul class="method-features">
+                                    <li>✓ Basado en transacciones reales</li>
+                                    <li>✓ Útil para fusiones y adquisiciones</li>
+                                    <li>✗ Datos históricos pueden no ser relevantes</li>
+                                    <li>✗ Limitado por disponibilidad de datos</li>
+                                </ul>
+                                <a href="valuacion-relativa.html" class="btn btn-info btn-sm">
+                                    <i class="fas fa-arrow-right"></i> Aprender Valuación Relativa
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Método 4: Valor en Libros Ajustado -->
+                    <div class="col-lg-6 mb-4">
+                        <div class="method-card h-100">
+                            <div class="method-header bg-warning text-dark">
+                                <h4><i class="fas fa-book"></i> Valor en Libros Ajustado</h4>
+                                <span class="difficulty-badge">Básico</span>
+                            </div>
+                            <div class="method-body">
+                                <p><strong>Concepto:</strong> Ajusta el valor contable de los activos netos para reflejar su valor de mercado actual.</p>
+                                <div class="formula-box">
+                                    <strong>Fórmula:</strong><br>
+                                    <code>Valor = Activos Ajustados - Pasivos</code>
+                                </div>
+                                <ul class="method-features">
+                                    <li>✓ Útil para empresas con muchos activos tangibles</li>
+                                    <li>✓ Proporciona un "piso" de valor</li>
+                                    <li>✗ No considera activos intangibles</li>
+                                    <li>✗ Ignora la capacidad de generar ganancias</li>
+                                </ul>
+                                <a href="analisis-fundamental.html" class="btn btn-warning btn-sm">
+                                    <i class="fas fa-arrow-right"></i> Ver Análisis Básico
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recomendaciones -->
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="recommendation-card">
+                            <h3><i class="fas fa-star text-warning"></i> Recomendaciones para Usar Métodos de Valuación</h3>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h5><i class="fas fa-thumbs-up text-success"></i> Mejores Prácticas</h5>
+                                    <ul>
+                                        <li>Usar múltiples métodos para triangular el valor</li>
+                                        <li>Ajustar por riesgos específicos de la empresa</li>
+                                        <li>Considerar el contexto macroeconómico</li>
+                                        <li>Actualizar valuaciones regularmente</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h5><i class="fas fa-exclamation-triangle text-warning"></i> Precauciones</h5>
+                                    <ul>
+                                        <li>Ningún método es perfecto por sí solo</li>
+                                        <li>Los supuestos pueden cambiar rápidamente</li>
+                                        <li>La precisión depende de la calidad de los datos</li>
+                                        <li>Considerar factores cualitativos también</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
                                     </button>
                                 </div>
                             </div>
