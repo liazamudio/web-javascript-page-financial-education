@@ -1,0 +1,95 @@
+/* Estilos de accesibilidad */
+
+/* Skip links para navegación por teclado */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 6px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 0 0 4px 4px;
+    z-index: 1000;
+    transition: top 0.3s;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Screen reader only content */
+.sr-only {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+.sr-only-focusable:focus {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0.25rem 0.5rem !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    clip: auto !important;
+    white-space: normal !important;
+}
+
+/* Focus styles mejorados */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #025157;
+    outline-offset: 2px;
+}
+
+/* Lazy loading placeholder */
+.lazy-iframe {
+    background: #f0f0f0;
+    display: block;
+}
+
+/* Footer navigation styles */
+footer nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer nav ul li {
+    margin-bottom: 0.5rem;
+}
+
+footer nav ul li a {
+    color: #fffbf7;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+footer nav ul li a:hover,
+footer nav ul li a:focus {
+    text-decoration: underline;
+}
+
+/* Mejorar contraste de colores */
+.text-muted {
+    color: #6c757d !important;
+}
+
+/* Indicadores de estado para formularios */
+input[aria-required="true"]:invalid {
+    border-color: #dc3545;
+}
+
+input[aria-required="true"]:valid {
+    border-color: #28a745;
+}

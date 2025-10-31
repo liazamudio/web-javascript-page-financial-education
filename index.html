@@ -1,383 +1,459 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head> <!-- Información importante pero que no es visible-->
-      <meta
-        name="viewport"
-        content="width=device-width,initial-scale=1.0,user-scalable=no"
-        />
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no">
+      <meta name="description" content="Aprende análisis fundamental y técnico. Guías completas sobre inversiones, finanzas y análisis empresarial para tomar mejores decisiones de inversión.">
+      <meta name="keywords" content="finanzas, inversiones, análisis fundamental, análisis técnico, bolsa, acciones, valuación empresarial">
+      <meta name="author" content="Bursatech">
+      <meta name="robots" content="index, follow">
+      
+      <!-- Open Graph Meta Tags -->
+      <meta property="og:title" content="Bursatech - Finanzas a tu alcance">
+      <meta property="og:description" content="Aprende análisis fundamental y técnico con nuestras guías completas sobre inversiones y finanzas">
+      <meta property="og:type" content="website">
+      <meta property="og:url" content="https://bursatech.com">
+      <meta property="og:image" content="images/og-bursatech.jpg">
+      <meta property="og:site_name" content="Bursatech">
+      
+      <!-- Twitter Card Meta Tags -->
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:title" content="Bursatech - Finanzas a tu alcance">
+      <meta name="twitter:description" content="Aprende análisis fundamental y técnico">
+      <meta name="twitter:image" content="images/twitter-card-bursatech.jpg">
+      
+      <!-- Security Headers -->
+      <meta http-equiv="X-Content-Type-Options" content="nosniff">
+      <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+      <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+      
       <title>Bursatech - Finanzas a tu alcance</title>
+      
+      <!-- Preload critical CSS -->
+      <link rel="preload" href="styles/navbar-footer.css" as="style">
+      <link rel="preload" href="styles/styles.css" as="style">
+      
       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
       <link rel="stylesheet" href="styles/navbar-footer.css" />
       <link rel="stylesheet" href="styles/styles.css" />
+      <link rel="stylesheet" href="styles/responsive.css" />
+      <link rel="stylesheet" href="styles/accessibility.css" />
+      
+      <!-- Schema.org JSON-LD -->
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "Bursatech",
+        "description": "Plataforma educativa especializada en finanzas e inversiones",
+        "url": "https://bursatech.com",
+        "logo": "https://bursatech.com/images/coltech-01.png",
+        "sameAs": []
+      }
+      </script>
     </head>
 
     <body><!-- Esto es lo que verá el navegador web -->
-              <!-- Header con barra de navegación -->
-      <section class="fixed-header">
-        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+      <!-- Skip link para accesibilidad -->
+      <a href="#main-content" class="skip-link sr-only sr-only-focusable">Saltar al contenido principal</a>
+      
+      <!-- Header con barra de navegación -->
+      <header role="banner" class="fixed-header">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Navegación principal">
           <div class="container-fluid">
-            <a class="navbar-brand" href="#">
-              <img src="images/coltech-01.png" alt="Coltech"/>
+            <a class="navbar-brand" href="#" aria-label="Bursatech - Inicio">
+              <img src="images/coltech-01.png" alt="Logo Bursatech" width="120" height="auto"/>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Alternar navegación">
               <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav mx-auto">
-                <li class="nav-item">
-                      <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+              <ul class="navbar-nav mx-auto" role="menubar">
+                <li class="nav-item" role="none">
+                      <a class="nav-link active" aria-current="page" href="#" role="menuitem">Inicio</a>
                 </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="00000-blog.html">Blog</a>
+                <li class="nav-item" role="none">
+                      <a class="nav-link" href="00000-blog.html" role="menuitem">Blog</a>
                 </li>
-                <li class="nav-item dropdown">
-                      <!-- <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Sin página de introducción -->
-                      <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+                <li class="nav-item dropdown" role="none">
+                      <a class="nav-link dropdown-toggle" href="10000-concepbas.html" id="navbarDropdownInversion" role="menuitem" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true"> 
                         Empezar a invertir
                       </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="#">¿Qué es invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">¿Qué se necesita para invertir?</a></li>
-                        <li><a class="dropdown-item" href="#">Interés compuesto</a></li>
-                        <li><a class="dropdown-item" href="#">Establecer objetivos</a></li>
-                        <li><a class="dropdown-item" href="#">Estilo de inversionista</a></li>
-                        <li><a class="dropdown-item" href="#">Tipos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">Acciones</a></li>
-                        <li><a class="dropdown-item" href="#">Fondos de inversión</a></li>
-                        <li><a class="dropdown-item" href="#">ETFs</a></li>
-                        <li><a class="dropdown-item" href="#">Dollar-Cost Averaging</a></li>
-                        <!-- <li><hr class="dropdown-divider"></li> -->
+                      <ul class="dropdown-menu" aria-labelledby="navbarDropdownInversion" role="menu">
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">Introducción</a></li>
+                        <li role="none"><hr class="dropdown-divider"></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">¿Qué es invertir?</a></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">¿Qué se necesita para invertir?</a></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">Interés compuesto</a></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">Establecer objetivos</a></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">Estilo de inversionista</a></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">Tipos de inversión</a></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">Acciones</a></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">Fondos de inversión</a></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">ETFs</a></li>
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">Dollar-Cost Averaging</a></li>
                     </ul>
                 </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+                <li class="nav-item dropdown" role="none">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownTecnico" role="menuitem" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true"> 
                       Análisis Técnico
                     </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Introducción</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="#">Conceptos básicos</a></li>
-                      <li><a class="dropdown-item" href="#">Análisis de comportamientos</a></li>
-                      <li><a class="dropdown-item" href="#">Fortalezas y debilidades de las tendencias.</a></li>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownTecnico" role="menu">
+                      <li role="none"><a class="dropdown-item" href="#" role="menuitem">Introducción</a></li>
+                      <li role="none"><hr class="dropdown-divider"></li>
+                      <li role="none"><a class="dropdown-item" href="#" role="menuitem">Conceptos básicos</a></li>
+                      <li role="none"><a class="dropdown-item" href="#" role="menuitem">Análisis de comportamientos</a></li>
+                      <li role="none"><a class="dropdown-item" href="#" role="menuitem">Fortalezas y debilidades de las tendencias.</a></li>
                   </ul>
                 </li>
-                <li class="nav-item dropdown">
-                      <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+                <li class="nav-item dropdown" role="none">
+                      <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownFundamental" role="menuitem" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true"> 
                         Análisis Fundamental
                       </a>
-                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Introducción</a></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="30100-conbas.html">Conceptos básicos</a></li>
-                        <li><a class="dropdown-item" href="30200-anamuem.html">Análisis empresarial</a></li>
-                        <li><a class="dropdown-item" href="30300-valemp.html">Valuación empresarial</a></li>
+                      <ul class="dropdown-menu" aria-labelledby="navbarDropdownFundamental" role="menu">
+                        <li role="none"><a class="dropdown-item" href="#" role="menuitem">Introducción</a></li>
+                        <li role="none"><hr class="dropdown-divider"></li>
+                        <li role="none"><a class="dropdown-item" href="30100-conbas.html" role="menuitem">Conceptos básicos</a></li>
+                        <li role="none"><a class="dropdown-item" href="30200-anamuem.html" role="menuitem">Análisis empresarial</a></li>
+                        <li role="none"><a class="dropdown-item" href="30300-valemp.html" role="menuitem">Valuación empresarial</a></li>
                       </ul>
                 </li>
 
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+                <li class="nav-item dropdown" role="none">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownEjemplos" role="menuitem" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true"> 
                     Ejemplos de interpretación
                   </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                    <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                    <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdownEjemplos" role="menu">
+                    <li role="none"><a class="dropdown-item" href="#" role="menuitem">Análisis Fundamental</a></li>
+                    <li role="none"><hr class="dropdown-divider"></li>
+                    <li role="none"><a class="dropdown-item" href="30401-ebasAF.html" role="menuitem">Básicos</a></li>
+                    <li role="none"><a class="dropdown-item" href="30402-eaname.html" role="menuitem">Análisis empresarial</a></li>
+                    <li role="none"><a class="dropdown-item" href="30403-evalemp.html" role="menuitem">Valuación empresarial</a></li>
                   </ul>
                 </li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
-                    Ejemplos de interpretación
-                  </a>
-                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#">Análisis Fundamental</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="30401-ebasAF.html">Básicos</a></li>
-                    <li><a class="dropdown-item" href="30402-eaname.html">Análisis empresarial</a></li>
-                    <li><a class="dropdown-item" href="30403-evalemp.html">Valuación empresarial</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item">
-                      <a class="nav-link" href="#">Contacto</a>
+                <li class="nav-item" role="none">
+                      <a class="nav-link" href="400000-contacto.html" role="menuitem">Contacto</a>
                 </li>
               </ul>
-              <form class="d-flex">
-                <form class="form-inline my-2 my-lg-0 actions justify-content-end">
-                  <input class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Search">
-                    <button class="btn btn-outline-success" type="submit">Buscar</button>
-                </form>
+              <form class="d-flex" role="search" aria-label="Buscar en el sitio">
+                <label for="search-input" class="sr-only">¿Qué producto buscas?</label>
+                <input id="search-input" class="form-control me-2" type="search" placeholder="¿Qué producto buscas?" aria-label="Buscar">
+                <button class="btn btn-outline-success" type="submit">Buscar</button>
               </form>
             </div>
           </div>
         </nav>
-      </section>
-          <!-- Promocional con imagen y video -->
-      <section class="promo">
-        <article class="publish">
-          <h3>Mantente al día</h3>
-          <img src="images/man_working_on_two_notebooks_2.jpg" alt="imagen capterra"/>
-          <p>
-            Contamos con lo <strong> mas innovador en tecnología</strong> y nosotros lo ponemso a tu alcance.
-          </p>
-          <p> ¿Deseas conocer todas las novedades que tenemos?</p>
-          <form>
-            <div>
-              <input type="text" placeholder="Ingrese su email" />
-              <button class="email-boton">Enviar</button>
+      </header>
+      
+      <!-- Contenido principal -->
+      <main id="main-content" role="main">
+        <!-- Sección promocional con imagen y video -->
+        <section class="promo" aria-labelledby="promo-title">
+          <article class="publish">
+            <h1 id="promo-title">Mantente al día</h1>
+            <img src="images/man_working_on_two_notebooks_2.jpg" alt="Persona trabajando con finanzas en computadoras portátiles" loading="lazy"/>
+            <p>
+              Contamos con lo <strong>más innovador en tecnología</strong> y nosotros lo ponemos a tu alcance.
+            </p>
+            <p>¿Deseas conocer todas las novedades que tenemos?</p>
+            <form aria-label="Suscripción al boletín">
+              <div>
+                <label for="email-promo" class="sr-only">Ingrese su email</label>
+                <input id="email-promo" type="email" placeholder="Ingrese su email" aria-required="true" />
+                <button class="email-boton" type="submit">Enviar</button>
+              </div>
+            </form>
+          </article>
+          <article class="explanatory-video"><!-- Contenedor de video -->
+            <iframe
+              width="400" height="225" 
+              src="about:blank"
+              data-src="https://www.youtube.com/embed/A50f3O9eF9A" 
+              title="Video educativo sobre finanzas" 
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen
+              loading="lazy"
+              class="lazy-iframe">
+            </iframe>
+            <img
+              src="https://yt3.ggpht.com/KOsf0wOxVD5T11-JUFD2mUB_K576RLQiiiJOAQ1yucvP_o604Pnb7wT9-rlyXxQIOOv6MrnGhA=s88-c-k-c0x00ffffff-no-rj"
+              alt="Logo HP Latam"
+              loading="lazy"
+            />
+          </article>
+        </section>
+        
+        <!-- Carrusel con categorías -->
+        <section class="carrusel-categorias" aria-labelledby="productos-title">
+          <h2 id="productos-title" class="sr-only">Nuestros productos</h2>
+          <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" aria-label="Carrusel de productos">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1 - Sillas gaming"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2 - Impresoras multifuncionales"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3 - Tablets"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4 - Laptops"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5 - Teléfonos celulares"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5" aria-label="Slide 6 - Smart TV"></button>
             </div>
-          </form>
-        </article>
-        <article class="explanatory-video"><!-- Contenedor de video -->
-            <!-- Por si se quieren agregar videos mp4 o webm
-          <video controls
-            poster="https://cdn.videvo.net/videvo_files/video/premium/video0036/thumbnails/computer_code00_small.jpg">
-            <source type="video/webm"
-              src="https://cdn.videvo.net/videvo_files/video/premium/video0036/small_watermarked/computer_code00_preview.webm"/>
-            <source type="video/mp4"
-              src="https://cdn.videvo.net/videvo_files/video/premium/video0036/small_watermarked/computer_code00_preview.mp4"/>
-          </video> -->
-            <!-- Por si se quiere agregar videos de Youtube-->
-          <iframe
-            width="400" height="225" src="https://www.youtube.com/embed/A50f3O9eF9A" title="YouTube video player" frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-          </iframe>
-          <img
-            src="https://yt3.ggpht.com/KOsf0wOxVD5T11-JUFD2mUB_K576RLQiiiJOAQ1yucvP_o604Pnb7wT9-rlyXxQIOOv6MrnGhA=s88-c-k-c0x00ffffff-no-rj"
-            alt="HP Latam"
-          />
-        </article>
-      </section>
-            <!-- Carrusel con categorias -->
-      <section class="carrusel-categorias">
-        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
-          <div class="carousel-indicators">
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5" aria-label="Slide 6"></button>
-          </div>
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <img src="images/productos/sillagamer-01.jpg" class="card-img-top" alt="...">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 class="card-title">Sillas gaming</h5>
-                <p class="card-text"></p>
-                <a href="#" class="btn btn-primary">Mas información</a>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="images/productos/sillagamer-01.jpg" class="card-img-top" alt="Silla gaming ergonómica" loading="lazy">
+                <div class="carousel-caption d-none d-md-block">
+                  <h3 class="card-title">Sillas gaming</h3>
+                  <p class="card-text">Comodidad y ergonomía para largas sesiones</p>
+                  <a href="#" class="btn btn-primary">Más información</a>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="images/productos/multifuncional.jpg" class="d-block w-100" alt="Impresora multifuncional para oficina" loading="lazy">
+                <div class="carousel-caption d-none d-md-block">
+                  <h3>Impresoras multifuncionales</h3>
+                  <p class="card-text">Soluciones completas para tu oficina</p>
+                  <a href="#" class="btn btn-primary">Más información</a>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="images/productos/table-01.jpg" class="d-block w-100" alt="Tablet moderna para trabajo y entretenimiento" loading="lazy">
+                <div class="carousel-caption d-none d-md-block">
+                  <h3>Tablets</h3>
+                  <p class="card-text">Portabilidad y potencia en un solo dispositivo</p>
+                  <a href="#" class="btn btn-primary">Más información</a>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="images/productos/laptop-01.jpg" class="d-block w-100" alt="Laptop de alto rendimiento" loading="lazy">
+                <div class="carousel-caption d-none d-md-block">
+                  <h3>Laptops</h3>
+                  <p class="card-text">Rendimiento profesional donde lo necesites</p>
+                  <a href="#" class="btn btn-primary">Más información</a>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="images/productos/celular-01.jpg" class="d-block w-100" alt="Smartphone última generación" loading="lazy">
+                <div class="carousel-caption d-none d-md-block">
+                  <h3>Teléfonos celulares</h3>
+                  <p class="card-text">Tecnología móvil de vanguardia</p>
+                  <a href="#" class="btn btn-primary">Más información</a>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="images/productos/smarttv-01.jpg" class="d-block w-100" alt="Smart TV con tecnología 4K" loading="lazy">
+                <div class="carousel-caption d-none d-md-block">
+                  <h3>Smart TV</h3>
+                  <p class="card-text">Entretenimiento inteligente para tu hogar</p>
+                  <a href="#" class="btn btn-primary">Más información</a>
+                </div>
               </div>
             </div>
-            <div class="carousel-item">
-              <img src="images/productos/multifuncional.jpg" class="d-block w-100" alt="2">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Impresoras multifuncionales</h5>
-                <p class="card-text"></p>
-                <a href="#" class="btn btn-primary">Mas información</a>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+        </section>
+        
+        <!-- Grid con cards de beneficios -->
+        <section class="features" aria-labelledby="beneficios-title">
+          <h2 id="beneficios-title" class="sr-only">Nuestros beneficios</h2>
+          <article class="feature-card">
+            <div class="feature-content">
+              <figure>
+                <img src="images/beneficios/envio-domicilio.png" alt="" loading="lazy" />
+              </figure>
+              <h3>Envíos a domicilio</h3>
+              <p>Entrega inmediata y gratis en artículos seleccionados</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-content">
+              <figure>
+                <img src="images/beneficios/entregas-mexico.png" alt="" loading="lazy" />
+              </figure>
+                <h3>Entregas a todo México</h3>
+                <p>Servicio de envío con cobertura nacional.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-content">
+              <figure>
+                <img src="images/beneficios/soporte-linea.png" alt="" loading="lazy" />
+              </figure>
+              <h3>Soporte en línea 24/7</h3>
+              <p>Contamos con diversos canales de comunicación.</p>
+              <a href="400000-contacto.html" aria-label="Ir a página de contacto">Contáctenos</a>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-content">
+              <figure>
+                <img src="images/beneficios/devol-garant.png" alt="" loading="lazy" />
+              </figure>
+              <h3>Devoluciones garantizadas</h3>
+              <p>Todos los productos cuentan con garantía por parte del fabricante.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-content">
+              <figure>
+                <img src="images/beneficios/compra-segura.png" alt="" loading="lazy" />
+              </figure>
+              <h3>Compra de forma segura</h3>
+              <p>Contamos con formas de pago 100% seguras.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-content">
+              <figure>
+                <img src="images/beneficios/mejores marcas.jpg" alt="" loading="lazy" />
+              </figure>
+              <h3>Las mejores marcas</h3>
+              <p>Contamos en nuestro catálogo con las mejores marcas del mercado.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-content">
+              <figure>
+                <img src="images/beneficios/best-seller.png" alt="" loading="lazy" />
+              </figure>
+              <h3>Productos más vendidos</h3>
+              <p>Conoce cuáles son las marcas más vendidas.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-content">
+              <figure>
+                <img src="images/beneficios/mejores ofertas.jpg" alt="" loading="lazy" />
+              </figure>
+              <h3>Ofertas destacadas</h3>
+              <p>Continuamente te traemos las mejores ofertas</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-content">
+              <figure>
+                <img src="images/beneficios/ultimo-llegar.png" alt="" loading="lazy" />
+              </figure>
+              <h3>Lo que acaba de llegar</h3>
+              <p>Te traemos los productos más novedosos.</p>
+            </div>
+          </article>
+        </section>
+        
+        <!-- Testimonios -->
+        <section class="carrusel-testimonios" aria-labelledby="testimonios-title">
+          <h2 id="testimonios-title" class="sr-only">Testimonios de clientes</h2>
+          <div class="card-group">
+            <article class="card border rounded p-3">
+              <img src="images/testimonios/woman-ge2de9de23_640.png" class="card-img-top" alt="Cliente satisfecha" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">Los productos siempre llegan en tiempo y sin daño</h3>
+                <p class="card-text">Algunas veces están un poco más baratos en otros sitios, sin embargo tardan más.</p>
+                <p class="card-text"><small class="text-muted">17/06/2022 a las 12:09</small></p>
               </div>
-            </div>
-            <div class="carousel-item">
-              <img src="images/productos/table-01.jpg" class="d-block w-100" alt="3">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Tables</h5>
-                <p class="card-text"></p>
-                <a href="#" class="btn btn-primary">Mas información</a>
+            </article>
+            <article class="card">
+              <img src="images/testimonios/man-gf6ec3dc62_640.png" class="card-img-top" alt="Cliente satisfecho" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">Servicio eficiente</h3>
+                <p class="card-text">Hasta ahora funciona correctamente, el precio me pareció muy barato, lo que me hizo desconfiar, pero hasta ahora ha funcionado conforme a lo descrito en las especificaciones.</p>
+                <p class="card-text"><small class="text-muted">06/06/2022 a las 17:59</small></p>
               </div>
-            </div>
-            <div class="carousel-item">
-              <img src="images/productos/laptop-01.jpg" class="d-block w-100" alt="4">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Laptops</h5>
-                <p class="card-text"></p>
-                <a href="#" class="btn btn-primary">Mas información</a>
+            </article>
+            <article class="card">
+              <img src="images/testimonios/student-gdc949fad6_640.png" class="card-img-top" alt="Estudiante satisfecho" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">Buen servicio y confiable</h3>
+                <p class="card-text">Hice un pedido, pagué y revisé y había un error en una especificación, cancelé el pedido y me reembolsaron lo pagado sin demoras. Posteriormente hice el pedido correcto y llegó muy rápido.</p>
+                <p class="card-text"><small class="text-muted">05/06/2022 a las 14:18</small></p>
               </div>
-            </div>
-            <div class="carousel-item">
-              <img src="images/productos/celular-01.jpg" class="d-block w-100" alt="...">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Teléfonos celulares</h5>
-                <p class="card-text"></p>
-                <a href="#" class="btn btn-primary">Mas información</a>
+            </article>
+          </div>
+        </section>
+        
+        <!-- Suscripción al boletín de noticias -->
+        <section class="promo2" aria-labelledby="newsletter-title">
+          <article class="publish2">
+            <h2 id="newsletter-title">Suscríbete a nuestro boletín</h2>
+            <form aria-label="Suscripción al boletín de noticias">
+              <div>
+                <label for="email-newsletter" class="sr-only">Ingrese su email</label>
+                <input id="email-newsletter" type="email" placeholder="Ingrese su email" aria-required="true" />
+                <button class="email-boletin" type="submit">Enviar</button>
               </div>
-            </div>
-            <div class="carousel-item">
-              <img src="images/productos/smarttv-01.jpg" class="d-block w-100" alt="...">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Smart TV</h5>
-                <p class="card-text"></p>
-                <a href="#" class="btn btn-primary">Mas información</a>
-              </div>
-            </div>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-          </button>
-        </div>
-      </section>
-            <!-- Grid con cards de beneficios -->
-      <section class="features">
-        <article class="feature-card">
-          <div class="feature-content">
-            <figure>
-              <img src="images/beneficios/envio-domicilio.png" alt="Domicilio" />
-            </figure>
-            <h3>Envios a domicilio.</h3>
-            <p>Entrega inmediata y gGratis en artículos seleccionados</p>
-          </div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-content">
-            <figure>
-              <img src="images/beneficios/entregas-mexico.png" alt="Entregas nacionales" />
-            </figure>
-              <h3>Entregas a todo México.</h3>
-              <p>Servicio de envío con cobertura nacional.</p>
-          </div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-content">
-            <figure>
-              <img src="images/beneficios/soporte-linea.png" alt="Soporte en línea" />
-            </figure>
-            <h3>Soporte en línea 24/7</h3>
-            <p>Contamos con diversos canales de comunicación.</p>
-            <a href="">Contactenos</a>
-          </div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-content">
-            <figure>
-              <img src="images/beneficios/devol-garant.png" alt="Garantía" />
-            </figure>
-            <h3>Devoluciones garantizadas</h3>
-            <p>Todos los productos cuentan con garantía por parte del fabricante.</p>
-          </div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-content">
-            <figure>
-              <img src="images/beneficios/compra-segura.png" alt="Compra segura" />
-            </figure>
-            <h3>Compra de forma segura.</h3>
-            <p>Contamos con formas de pago 100% seguras.</p>
-          </div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-content">
-            <figure>
-              <img src="images/beneficios/mejores marcas.jpg" alt="Las mejores marcas" />
-            </figure>
-            <h3>Las mejores marcas.</h3>
-            <p>Contamos en nuestro catálogo con las mejores marcas del mercado.</p>
-          </div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-content">
-            <figure>
-              <img src="images/beneficios/best-seller.png" alt="Los más vendidos" />
-            </figure>
-            <h3>Productos mas vendidos.</h3>
-            <p>Sepa cuales son las marcas mas vendidas.</p>
-          </div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-content">
-            <figure>
-              <img src="images/beneficios/mejores ofertas.jpg" alt="mas mejores ofertas" />
-            </figure>
-            <h3>Ofertas hot.</h3>
-            <p>Continuamente te traemos las mejores ofertas</p>
-          </div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-content">
-            <figure>
-              <img src="images/beneficios/ultimo-llegar.png" alt="Novedades" />
-            </figure>
-            <h3>Lo que acaba de llegar.</h3>
-            <p>Le traemos los productos mas novedosos.</p>
-          </div>
-        </article>
-      </section>
-            <!-- Testimonios -->
-      <section class="carrusel-testimonios">
-        <div class="card-group">
-          <div class="card border rounded p-3">
-            <img src="images/testimonios/woman-ge2de9de23_640.png" class="card-img-top" alt="...">
-            <div class="card-body">
-              <h5 class="card-title">Los productos siempre llegan en tiempo y sin daño.</h5>
-              <p class="card-text">Algunas veces están un poco más baratos en otros sitios, sin embargo tardan más.</p>
-              <p class="card-text"><small class="text-muted">17/06/2022 a las 12:09</small></p>
-            </div>
-          </div>
-          <div class="card">
-            <img src="images/testimonios/man-gf6ec3dc62_640.png" class="card-img-top" alt="...">
-            <div class="card-body">
-              <h5 class="card-title">Servicio eficiente</h5>
-              <p class="card-text">Hasta ahora funciona correctamente, el precio me pareció muy barato, lo que me hizo desconfiar, pero hasta ahora ha funcionado conforme a lo descrito en las especificaciones.</p>
-              <p class="card-text"><small class="text-muted">06/06/2022 a las 17:59</small></p>
-            </div>
-          </div>
-          <div class="card">
-            <img src="images/testimonios/student-gdc949fad6_640.png" class="card-img-top" alt="...">
-            <div class="card-body">
-              <h5 class="card-title">Buen servicio y confiable</h5>
-              <p class="card-text">Hice un pedido, pagué y revisé y habia un error en una especificación, cancelé el pedido y me reembolsaron lo pagado sin demoras.
-                Posteriormente hice el pedido correcto y llegó muy rápido..</p>
-              <p class="card-text"><small class="text-muted">05/06/2022 a las 14:18</small></p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="promo2"> <!-- Suscripción al bolentin de noticias -->
-        <article class="publish2">
-          <p>Suscríbete a nuestro boletín</p>
-          <form>
-            <div>
-              <input type="text" placeholder="Ingrese su email" />
-              <button class="email-boletin">Enviar</button>
-            </div>
-          </form>
-        </article>
-      </section>
-              <!-- Footer -->
-      <footer>
+            </form>
+          </article>
+        </section>
+      </main>
+      
+      <!-- Footer -->
+      <footer role="contentinfo">
         <section class="pie-pagina">
           <div class="container">
             <div class="row">
               <div class="col">
-                <h3>Compra también por teléfono ¡Lamanos!</h3>
-                <p>55-xxxx-xxxx</p>
+                <h3>Compra también por teléfono ¡Llámanos!</h3>
+                <p><a href="tel:+525555551234" aria-label="Llamar al 55-5555-1234">55-5555-1234</a></p>
               </div>
               <div class="col">
                 <h3>Políticas de venta</h3>
-                <p>Políticas de venta</p>
-                <p>Aviso de privacidad</p>
-                <p>Términos y condiciones</p>
-                <p>Sobre nosotros</p>
+                <nav aria-label="Enlaces de políticas">
+                  <ul>
+                    <li><a href="#" aria-label="Ver políticas de venta">Políticas de venta</a></li>
+                    <li><a href="#" aria-label="Ver aviso de privacidad">Aviso de privacidad</a></li>
+                    <li><a href="#" aria-label="Ver términos y condiciones">Términos y condiciones</a></li>
+                    <li><a href="#" aria-label="Conocer más sobre nosotros">Sobre nosotros</a></li>
+                  </ul>
+                </nav>
               </div>
               <div class="col">
                 <h3>Servicios al cliente</h3>
-                <p>Política de devoluciones</p>
-                <p>Solicita tu factura</p>
-                <p>Facturación y formas de pago</p>
-                <p>PROFECO</p>
+                <nav aria-label="Enlaces de servicio al cliente">
+                  <ul>
+                    <li><a href="#" aria-label="Ver política de devoluciones">Política de devoluciones</a></li>
+                    <li><a href="#" aria-label="Solicitar factura">Solicita tu factura</a></li>
+                    <li><a href="#" aria-label="Ver formas de pago">Facturación y formas de pago</a></li>
+                    <li><a href="#" aria-label="Información PROFECO">PROFECO</a></li>
+                  </ul>
+                </nav>
               </div>
             </div>
           </div>
         </section>
       </footer>
+      
+      <!-- Scripts -->
       <script
         src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
         crossorigin="anonymous">
+      </script>
+      
+      <!-- Lazy loading script -->
+      <script>
+        // Lazy loading para iframes
+        document.addEventListener('DOMContentLoaded', function() {
+          const lazyIframes = document.querySelectorAll('.lazy-iframe');
+          
+          const iframeObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                const iframe = entry.target;
+                iframe.src = iframe.dataset.src;
+                iframe.classList.remove('lazy-iframe');
+                iframeObserver.unobserve(iframe);
+              }
+            });
+          });
+          
+          lazyIframes.forEach(iframe => {
+            iframeObserver.observe(iframe);
+          });
+        });
       </script>
     </body>
 </html>
