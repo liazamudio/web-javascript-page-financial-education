@@ -1,205 +1,76 @@
-# Bursatech - Plataforma de Educación Financiera v2.0
+# Bursatech
 
-[![Estado del Proyecto](https://img.shields.io/badge/estado-activo-brightgreen.svg)](https://github.com/bursatech/bursatech)
-[![Versión](https://img.shields.io/badge/version-2.0.0-blue.svg)](https://github.com/bursatech/bursatech/releases)
-[![Licencia](https://img.shields.io/badge/licencia-MIT-green.svg)](https://opensource.org/licenses/MIT)
+Plataforma educativa 100% estática que enseña análisis fundamental, análisis técnico, valuación empresarial y JavaScript aplicado a finanzas mediante contenido interactivo, calculadoras y simuladores — dirigida a personas que están aprendiendo a invertir o a programar herramientas financieras.
 
-## 📚 Descripción
+<!-- COMPLETAR: no se encontró un GIF o captura de pantalla del sitio en el repositorio (la carpeta images/ solo contiene assets de un template previo de e-commerce, no relacionados con el producto actual). Agregar una captura real de index.html o de una calculadora en uso. -->
+![demo](ruta-a-gif-o-screenshot.gif)
 
-Bursatech es una plataforma líder en educación financiera que ofrece cursos especializados en análisis fundamental, análisis técnico y programación JavaScript aplicada a finanzas. Nuestro objetivo es democratizar el conocimiento financiero y ayudar a las personas a tomar mejores decisiones de inversión.
+## Problema / Motivación
 
-## 🚀 Características Principales
+El sitio agrupa en un solo lugar teoría de inversión (conceptos básicos, análisis técnico y fundamental) con herramientas prácticas (calculadoras de razones financieras, DCF, comparación multiempresa) y una guía de JavaScript aplicada a finanzas, para que el aprendizaje no se quede solo en teoría.
 
-### 📊 Cursos Especializados
-- **Conceptos Básicos**: Introducción a las inversiones y fundamentos financieros
-- **Análisis Técnico**: Interpretación de gráficos, tendencias e indicadores
-- **Análisis Fundamental**: Estados financieros, razones financieras y valuación empresarial
-- **JavaScript para Finanzas**: Programación aplicada a cálculos y análisis financieros
+<!-- COMPLETAR: motivación original del proyecto (¿es un proyecto de curso/portafolio, un producto real, o ambos?) y el problema específico que buscabas resolver — no es inferible solo del código. -->
 
-### 🧮 Herramientas Interactivas
-- Calculadora de razones financieras
-- Análisis multi-empresarial comparativo
-- Valuación empresarial avanzada (DCF, múltiplos)
-- Simuladores de inversión
+## Demo
 
-### 💡 Tecnologías Modernas
-- **Frontend**: HTML5 semántico, CSS Grid/Flexbox, ES6+ JavaScript
-- **Performance**: Service Worker, lazy loading, Core Web Vitals optimizados
-- **Accesibilidad**: ARIA completo, navegación por teclado, lectores de pantalla
-- **SEO**: Datos estructurados, sitemap, meta tags optimizados
-- **PWA**: Manifest, iconos, shortcuts, modo offline
+<!-- COMPLETAR: no hay una URL de demo en vivo verificable desde el código. robots.txt y sitemap.xml apuntan a https://bursatech.com, pero no se pudo confirmar que ese dominio esté sirviendo esta versión del sitio. Confirma y enlaza la URL real, o adjunta capturas de pantalla. -->
+🔗 [Link a versión en vivo](url)
 
-## 📁 Estructura del Proyecto
+## Stack técnico
 
-```
-bursatech/
-├── 📄 index.html                  # Página principal
-├── 📄 manifest.json              # PWA manifest
-├── 📄 sitemap.xml                # Mapa del sitio
-├── 📄 robots.txt                 # Directrices para crawlers
-├── 📄 sw.js                      # Service Worker
-├── 📄 .htaccess                  # Configuración Apache
-│
-├── 📂 styles/                    # Estilos CSS
-│   ├── variables.css             # Tokens de diseño y variables CSS
-│   ├── styles.css                # Estilos principales
-│   ├── navbar-footer.css         # Navegación y pie de página
-│   ├── responsive.css            # Diseño responsive mobile-first
-│   └── accessibility.css         # Mejoras de accesibilidad
-│
-├── 📂 scripts/                   # JavaScript modules
-│   ├── finan-funct.js           # Funciones financieras ES6+
-│   ├── performance.js           # Optimizador de performance
-│   └── seo-structured-data.js   # Datos estructurados JSON-LD
-│
-├── 📂 images/                    # Assets de imágenes
-│   ├── coltech-01.png           # Logo principal
-│   ├── beneficios/              # Imágenes de beneficios
-│   ├── productos/               # Imágenes de productos
-│   └── testimonios/             # Fotos de testimonios
-│
-├── 📂 icons/                     # Iconos PWA y favicons
-│   ├── favicon-16x16.png
-│   ├── favicon-32x32.png
-│   ├── apple-touch-icon.png
-│   └── android-chrome-*.png
-│
-├── 📂 guiaProgJS/               # Guía de JavaScript
-│   ├── ejemplos.html            # Ejemplos interactivos
-│   ├── definiciones.js          # Definiciones y conceptos
-│   ├── pruebas.js              # Ejercicios prácticos
-│   └── pruebas2.js             # Ejercicios avanzados
-│
-└── 📂 pages/                    # Páginas del curso
-    ├── 00000-blog.html          # Blog financiero
-    ├── 10000-concepbas.html     # Conceptos básicos
-    ├── 20000-anatec.html        # Análisis técnico
-    ├── 30000-anafun.html        # Análisis fundamental
-    ├── 30100-conbas.html        # Conceptos básicos AF
-    ├── 30401-ebasAF.html        # Calculadora básica
-    ├── 30402-eaname.html        # Análisis multi-empresarial
-    ├── 30403-evalemp.html       # Valuación empresarial
-    └── 400000-contacto.html     # Página de contacto
+- **Frontend**: HTML5 semántico + ARIA, CSS3 (Grid, Flexbox, variables nativas), JavaScript ES6+ vanilla (clases, async/await, Intersection Observer API) — sin framework ni bundler
+- **Librerías UI**: Bootstrap 5.1.3 y Font Awesome 6.0.0, cargadas vía CDN (jsDelivr / cdnjs)
+- **Backend**: No aplica — no hay servidor de aplicación, API ni build step; todo corre en el navegador. El formulario de contacto (`scripts/contact-form.js`) solo valida en el cliente, no envía datos a ningún endpoint
+- **Base de datos**: No aplica
+- **Infraestructura/Deploy**: Pensado para hosting estático servido por Apache (incluye `.htaccess` con reglas de cache, compresión GZIP/Brotli y cabeceras de seguridad). Incluye funcionalidad PWA (`manifest.json`, `sw.js`) con instalación y modo offline
+  <!-- COMPLETAR: no se encontró configuración de CI/CD (sin .github/workflows, netlify.toml, vercel.json ni Dockerfile). Indicar dónde y cómo se despliega actualmente el sitio. -->
+
+## Características principales
+
+- Cursos interactivos: conceptos básicos de inversión, análisis técnico, análisis fundamental y JavaScript para finanzas (`guiaProgJS/`)
+- Calculadoras financieras: razones financieras, valuación por múltiplos, flujos descontados (DCF) y tasa de descuento
+- Análisis multiempresarial: comparación y evaluación de varias empresas en paralelo
+- PWA instalable con soporte offline (Service Worker con estrategias Cache First / Network First / Stale While Revalidate)
+- SEO técnico: datos estructurados JSON-LD, sitemap.xml, meta tags y Open Graph
+- Accesibilidad: roles ARIA, navegación por teclado, soporte para `prefers-contrast` y `prefers-reduced-motion`
+
+## Cómo correrlo localmente
+
+El proyecto no tiene dependencias ni proceso de build: es HTML/CSS/JS servido tal cual. Se necesita un servidor estático local (abrir los archivos directamente con `file://` rompe el Service Worker y las rutas absolutas).
+
+```bash
+# 1. Clonar el repositorio
+git clone https://github.com/liazamudio/web-javascript-page-financial-education.git
+cd web-javascript-page-financial-education
+
+# 2. Levantar un servidor estático (elige uno)
+
+# Con Python 3
+python -m http.server 8000
+
+# Con Node.js
+npx live-server --port=8000
+
+# Con PHP
+php -S localhost:8000
 ```
 
-## 🛠️ Tecnologías Utilizadas
+Abrir `http://localhost:8000` en el navegador. No se requieren variables de entorno: no existe archivo `.env.example` ni ninguna clave/API consumida por el frontend.
 
-### Core Technologies
-- **HTML5**: Estructura semántica con ARIA roles
-- **CSS3**: Variables nativas, Grid, Flexbox, animaciones
-- **JavaScript ES6+**: Clases, arrow functions, async/await, modules
+## Decisiones técnicas relevantes
 
-### Frameworks & Libraries
-- **Bootstrap 5.1.3**: Sistema de grid y componentes UI
-- **Font Awesome 6.0**: Iconografía moderna
-- **Intersection Observer API**: Lazy loading optimizado
+<!-- COMPLETAR: por qué se eligió un stack 100% vanilla (sin React/Vue ni bundler) en vez de un framework, por qué Bootstrap vía CDN en lugar de un design system propio, y qué trade-offs se aceptaron (por ejemplo: sin build step implica despliegue simple pero sin code-splitting ni optimización automática de assets). Esta información depende de las decisiones del autor y no es inferible solo del código. -->
 
-### Performance & SEO
-- **Service Worker**: Cache strategies y modo offline
-- **JSON-LD**: Datos estructurados para rich snippets
-- **Core Web Vitals**: Monitoreo de métricas de performance
-- **PWA**: Progressive Web App features
+## Estado del proyecto
 
-## 🚀 Instalación y Uso
+**Activo.** Historial de commits con actividad hasta 2026-08-13 (último commit: "Se agregó el archivo de LICENSE"). El CHANGELOG.md lista funcionalidades planificadas para v2.1.0 y v2.2.0 (autenticación de usuarios, modo oscuro/claro, integración con APIs financieras en tiempo real) que aún no están implementadas en el código.
 
-### Requisitos Previos
-- Servidor web (Apache/Nginx recomendado)
-- Navegador moderno con soporte para ES6+
-- Conexión a internet para CDNs (Bootstrap, Font Awesome)
+<!-- COMPLETAR: confirmar si el roadmap de CHANGELOG.md (v2.1.0 / v2.2.0) sigue vigente o si el proyecto está pausado/archivado — es una decisión del autor, no verificable desde el código. -->
 
-### Instalación Local
+## Autor / Rol
 
-1. **Clonar el repositorio**
-   ```bash
-   git clone https://github.com/bursatech/bursatech.git
-   cd bursatech
-   ```
+<!-- COMPLETAR: el historial de git muestra dos identidades de autor (Alex Zamudio <liazamudio@gmail.com> y Alexandro Zamudio <al02749086@tecmilenio.mx>), posiblemente la misma persona con configuraciones distintas de Git. Confirmar el nombre a mostrar y, si el desarrollo fue en equipo, especificar el rol (full-stack, frontend, etc.). -->
 
-2. **Configurar servidor local**
-   ```bash
-   # Con Python
-   python -m http.server 8000
-   
-   # Con Node.js (usando live-server)
-   npx live-server
-   
-   # Con PHP
-   php -S localhost:8000
-   ```
+## Licencia
 
-3. **Abrir en navegador**
-   ```
-   http://localhost:8000
-   ```
-
-## 📈 Performance
-
-### Métricas Optimizadas
-- **LCP (Largest Contentful Paint)**: < 2.5s
-- **FID (First Input Delay)**: < 100ms
-- **CLS (Cumulative Layout Shift)**: < 0.1
-- **Time to Interactive**: < 3.5s
-
-### Optimizaciones Implementadas
-- ✅ Service Worker con cache strategies
-- ✅ Lazy loading de imágenes e iframes
-- ✅ Compresión GZIP/Brotli
-- ✅ Preload de recursos críticos
-- ✅ DNS prefetch para CDNs
-- ✅ Optimización de fonts loading
-
-## ♿ Accesibilidad
-
-### Características de Accesibilidad
-- **WCAG 2.1 AA**: Cumplimiento de estándares
-- **Navegación por teclado**: Soporte completo
-- **Lectores de pantalla**: ARIA labels y roles
-- **Alto contraste**: Soporte para prefers-contrast
-- **Reducción de movimiento**: prefers-reduced-motion
-- **Focus indicators**: Indicadores visuales claros
-
-## 🔍 SEO
-
-### Optimizaciones SEO
-- **Meta tags completos**: Title, description, keywords
-- **Open Graph**: Compartido optimizado en redes sociales
-- **Twitter Cards**: Rich snippets para Twitter
-- **Datos estructurados**: Organization, Course, FAQ schemas
-- **Sitemap XML**: Indexación completa
-- **Robots.txt**: Directrices para crawlers
-
-## 📱 Progressive Web App
-
-### Características PWA
-- **Instalable**: Como aplicación nativa
-- **Offline**: Funcionalidad sin conexión
-- **Responsive**: Adaptable a todos los dispositivos
-- **Shortcuts**: Acceso directo a secciones
-- **Icons**: Set completo de iconos adaptativos
-
-## 🤝 Contribución
-
-### Proceso de Contribución
-1. Fork del repositorio
-2. Crear rama feature (`git checkout -b feature/nueva-funcionalidad`)
-3. Commit cambios (`git commit -m 'Agregar nueva funcionalidad'`)
-4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
-5. Crear Pull Request
-
-## 📞 Soporte
-
-### Contacto
-- **Email**: info@bursatech.com
-- **Teléfono**: +52 55-5555-1234
-- **Website**: https://bursatech.com
-
-## 📄 Licencia
-
-Este proyecto está licenciado bajo la Licencia MIT.
-
----
-
-<div align="center">
-  <p><strong>🚀 Finanzas a tu alcance - Bursatech 2024</strong></p>
-  <p>Hecho con ❤️ para la educación financiera</p>
-</div>
+MIT — ver [LICENSE](LICENSE).
